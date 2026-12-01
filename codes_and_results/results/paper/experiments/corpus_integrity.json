@@ -1,0 +1,199 @@
+{
+  "audits": {
+    "ours_English": {
+      "name": "ours_English",
+      "corpus": "ours",
+      "language": "English",
+      "total_source_files": 10,
+      "num_shards": 4,
+      "completed_shards": [
+        3
+      ],
+      "missing_shards": [
+        0,
+        1,
+        2
+      ],
+      "completed_files": 1,
+      "file_coverage": 0.1,
+      "docs_scanned": 1541594,
+      "file_coverage_scale": 10.0,
+      "pairwise_shard_rate_correlations": [],
+      "pairwise_rho_min": null,
+      "pairwise_rho_median": null,
+      "pairwise_rho_max": null,
+      "partial_elapsed_seconds": {
+        "3": 68604.0
+      }
+    },
+    "slimpajama_English": {
+      "name": "slimpajama_English",
+      "corpus": "slimpajama",
+      "language": "English",
+      "total_source_files": 310,
+      "num_shards": 24,
+      "completed_shards": [
+        0,
+        1,
+        2,
+        21,
+        22,
+        23
+      ],
+      "missing_shards": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "completed_files": 76,
+      "file_coverage": 0.24516129032258063,
+      "docs_scanned": 38790081,
+      "file_coverage_scale": 4.078947368421053,
+      "pairwise_shard_rate_correlations": [
+        {
+          "shard_a": 0,
+          "shard_b": 1,
+          "rho_rate": 0.9999800246246168
+        },
+        {
+          "shard_a": 0,
+          "shard_b": 2,
+          "rho_rate": 0.9999910315380932
+        },
+        {
+          "shard_a": 0,
+          "shard_b": 21,
+          "rho_rate": 0.9999914153509313
+        },
+        {
+          "shard_a": 0,
+          "shard_b": 22,
+          "rho_rate": 0.9999817529274415
+        },
+        {
+          "shard_a": 0,
+          "shard_b": 23,
+          "rho_rate": 0.9999771223912683
+        },
+        {
+          "shard_a": 1,
+          "shard_b": 2,
+          "rho_rate": 0.9999894932099501
+        },
+        {
+          "shard_a": 1,
+          "shard_b": 21,
+          "rho_rate": 0.9999895099963817
+        },
+        {
+          "shard_a": 1,
+          "shard_b": 22,
+          "rho_rate": 0.9999835805018451
+        },
+        {
+          "shard_a": 1,
+          "shard_b": 23,
+          "rho_rate": 0.9999800169486259
+        },
+        {
+          "shard_a": 2,
+          "shard_b": 21,
+          "rho_rate": 0.9999997685156687
+        },
+        {
+          "shard_a": 2,
+          "shard_b": 22,
+          "rho_rate": 0.9999912452914042
+        },
+        {
+          "shard_a": 2,
+          "shard_b": 23,
+          "rho_rate": 0.9999894554761074
+        },
+        {
+          "shard_a": 21,
+          "shard_b": 22,
+          "rho_rate": 0.999991335248806
+        },
+        {
+          "shard_a": 21,
+          "shard_b": 23,
+          "rho_rate": 0.9999892760987633
+        },
+        {
+          "shard_a": 22,
+          "shard_b": 23,
+          "rho_rate": 0.9999835620547363
+        }
+      ],
+      "pairwise_rho_min": 0.9999771223912683,
+      "pairwise_rho_median": 0.9999894554761074,
+      "pairwise_rho_max": 0.9999997685156687,
+      "partial_elapsed_seconds": {
+        "0": 672.0,
+        "1": 1170.3,
+        "2": 93725.1,
+        "21": 83006.2,
+        "22": 1180.0,
+        "23": 974.4
+      }
+    }
+  },
+  "ours_coverage_corrected_sensitivity": {
+    "scale": 10.0,
+    "method": "exact_repaired_counts",
+    "count_diagnostics": {
+      "rho_exact_vs_scaled_partial": 0.9999966931711232,
+      "median_exact_to_partial_ratio": 9.970914349991965,
+      "ratio_p05": 8.125048732943469,
+      "ratio_p95": 12.130952380952381,
+      "exact_docs_scanned": 15415946
+    },
+    "rows": [
+      {
+        "model": "ours-1.6b",
+        "n": 375,
+        "rho_current": 0.5152718416602334,
+        "rho_coverage_corrected": 0.5258204500622694,
+        "delta": 0.010548608402035975
+      },
+      {
+        "model": "ours-7b",
+        "n": 375,
+        "rho_current": 0.5904408616953788,
+        "rho_coverage_corrected": 0.6497847107317025,
+        "delta": 0.059343849036323726
+      },
+      {
+        "model": "ours-13b",
+        "n": 375,
+        "rho_current": 0.5717557839170858,
+        "rho_coverage_corrected": 0.6249958679692942,
+        "delta": 0.05324008405220837
+      },
+      {
+        "model": "bloom",
+        "n": 375,
+        "rho_current": 0.5720756002337168,
+        "rho_coverage_corrected": 0.6266215177741162,
+        "delta": 0.05454591754039939
+      }
+    ],
+    "warning": "Coverage correction assumes equal/random file partitioning and does not replace a full rescan. The English stance sample itself still comes from one file."
+  }
+}

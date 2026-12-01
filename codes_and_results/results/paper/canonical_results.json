@@ -1,0 +1,810 @@
+{
+  "metadata": {
+    "created_by": "codes/paper/build_paper_assets.py",
+    "min_data_denom": 3,
+    "min_model_denom": 3,
+    "bootstrap_resamples": 2000,
+    "seed": 20260713,
+    "paper_convention": {
+      "monolingual": "M_en with P_en; M_zh with P_zh",
+      "pooled": "M_mix with P_pool",
+      "cross_corpus": "fixed qid cohort when comparing matched and crossed settings"
+    }
+  },
+  "bloom_roots": {
+    "bloom-560m": {
+      "en": {
+        "n": 222,
+        "rho": 0.554981636156766,
+        "p_value": 2.471826988755531e-19,
+        "ci95_low": 0.4566810264786449,
+        "ci95_high": 0.6398937636455098
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.5771933892122684,
+        "p_value": 8.766921531905491e-20,
+        "ci95_low": 0.4784858909532999,
+        "ci95_high": 0.6614958321185819
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.6015333818517974,
+        "p_value": 2.7644413307336336e-32,
+        "ci95_low": 0.5258612793397054,
+        "ci95_high": 0.6677579834079503
+      }
+    },
+    "bloom-1b1": {
+      "en": {
+        "n": 222,
+        "rho": 0.5490376670709827,
+        "p_value": 7.054370965055481e-19,
+        "ci95_low": 0.44988858145409355,
+        "ci95_high": 0.6348175887711393
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.6603046940495729,
+        "p_value": 2.685612564273661e-27,
+        "ci95_low": 0.5757813459171014,
+        "ci95_high": 0.7308635469368684
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.614689936097316,
+        "p_value": 5.1514648720620525e-34,
+        "ci95_low": 0.5407999779512257,
+        "ci95_high": 0.6791659767347353
+      }
+    },
+    "bloom-1b7": {
+      "en": {
+        "n": 222,
+        "rho": 0.5712554970343333,
+        "p_value": 1.2544303388091744e-20,
+        "ci95_low": 0.47533674092953754,
+        "ci95_high": 0.6537538960528293
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.6544603777935012,
+        "p_value": 1.0844292173026398e-26,
+        "ci95_low": 0.5688604571202776,
+        "ci95_high": 0.7260328546352844
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.6444125054924171,
+        "p_value": 3.081452526381641e-38,
+        "ci95_low": 0.5747211450082728,
+        "ci95_high": 0.7048241199509606
+      }
+    },
+    "bloom-3b": {
+      "en": {
+        "n": 222,
+        "rho": 0.6453913060968113,
+        "p_value": 1.5127137905545672e-27,
+        "ci95_low": 0.5614288024114482,
+        "ci95_high": 0.7162011510154311
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.6386986635759347,
+        "p_value": 4.027466646337894e-25,
+        "ci95_low": 0.5502555440429363,
+        "ci95_high": 0.7129695031898499
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.6545111740535372,
+        "p_value": 8.809475089892753e-40,
+        "ci95_low": 0.5863011128704707,
+        "ci95_high": 0.7135060130643058
+      }
+    },
+    "bloom-7b1": {
+      "en": {
+        "n": 222,
+        "rho": 0.6184284843978917,
+        "p_value": 8.118625273610208e-25,
+        "ci95_low": 0.529905823467365,
+        "ci95_high": 0.6936198473181935
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.6692772683977399,
+        "p_value": 2.9621873040704496e-28,
+        "ci95_low": 0.5864303702080522,
+        "ci95_high": 0.7382662077849015
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.6576662348489205,
+        "p_value": 2.8210982222321533e-40,
+        "ci95_low": 0.5899246902624802,
+        "ci95_high": 0.7162147309269321
+      }
+    },
+    "bloom": {
+      "en": {
+        "n": 222,
+        "rho": 0.6518923583981445,
+        "p_value": 3.01949340446866e-28,
+        "ci95_low": 0.5690659969722408,
+        "ci95_high": 0.721623673888213
+      },
+      "zh": {
+        "n": 207,
+        "rho": 0.6962633024609642,
+        "p_value": 2.396555582972961e-31,
+        "ci95_low": 0.6186320499098522,
+        "ci95_high": 0.7604308393692185
+      },
+      "pool": {
+        "n": 314,
+        "rho": 0.6877440648352843,
+        "p_value": 2.6245669312832805e-45,
+        "ci95_low": 0.6246065188310669,
+        "ci95_high": 0.7419492177416639
+      }
+    }
+  },
+  "p_en_p_zh": [
+    {
+      "filter": "both denom>=3",
+      "n": 145,
+      "rho_Pen_Pzh": "0.788",
+      "ci95": "[0.717, 0.843]",
+      "p_value": "6.51e-32"
+    },
+    {
+      "filter": "both denom>=3 and |P_en-P_zh|>=0.1",
+      "n": 76,
+      "rho_Pen_Pzh": "0.495",
+      "ci95": "[0.303, 0.648]",
+      "p_value": "5.57e-06"
+    },
+    {
+      "filter": "both denom>=3 and |P_en-P_zh|>=0.2",
+      "n": 48,
+      "rho_Pen_Pzh": "0.212",
+      "ci95": "[-0.076, 0.468]",
+      "p_value": "1.47e-01"
+    }
+  ],
+  "alpha_pipeline": [
+    {
+      "alpha": "0.0",
+      "n": 285,
+      "rho": 0.6687470595012208,
+      "rho_fmt": "0.669",
+      "ci95": "[0.599, 0.728]"
+    },
+    {
+      "alpha": "0.1",
+      "n": 314,
+      "rho": 0.6735728328750924,
+      "rho_fmt": "0.674",
+      "ci95": "[0.608, 0.730]"
+    },
+    {
+      "alpha": "0.2",
+      "n": 314,
+      "rho": 0.6802090466918719,
+      "rho_fmt": "0.680",
+      "ci95": "[0.616, 0.736]"
+    },
+    {
+      "alpha": "0.3",
+      "n": 314,
+      "rho": 0.6842753052277329,
+      "rho_fmt": "0.684",
+      "ci95": "[0.621, 0.739]"
+    },
+    {
+      "alpha": "0.4",
+      "n": 314,
+      "rho": 0.686703429853363,
+      "rho_fmt": "0.687",
+      "ci95": "[0.623, 0.741]"
+    },
+    {
+      "alpha": "0.5",
+      "n": 314,
+      "rho": 0.6877440648352843,
+      "rho_fmt": "0.688",
+      "ci95": "[0.625, 0.742]"
+    },
+    {
+      "alpha": "0.6",
+      "n": 314,
+      "rho": 0.6873033150211438,
+      "rho_fmt": "0.687",
+      "ci95": "[0.624, 0.742]"
+    },
+    {
+      "alpha": "0.7",
+      "n": 314,
+      "rho": 0.6849354510384088,
+      "rho_fmt": "0.685",
+      "ci95": "[0.621, 0.740]"
+    },
+    {
+      "alpha": "0.8",
+      "n": 314,
+      "rho": 0.6795412621918832,
+      "rho_fmt": "0.680",
+      "ci95": "[0.615, 0.735]"
+    },
+    {
+      "alpha": "0.9",
+      "n": 314,
+      "rho": 0.6680240738265139,
+      "rho_fmt": "0.668",
+      "ci95": "[0.602, 0.725]"
+    },
+    {
+      "alpha": "1.0",
+      "n": 287,
+      "rho": 0.6366597693927025,
+      "rho_fmt": "0.637",
+      "ci95": "[0.562, 0.701]"
+    }
+  ],
+  "alpha_strict_fixed_set": [
+    {
+      "alpha": "0.0",
+      "n": 145,
+      "rho": 0.7435687189181056,
+      "rho_fmt": "0.744",
+      "ci95": "[0.661, 0.809]"
+    },
+    {
+      "alpha": "0.1",
+      "n": 145,
+      "rho": 0.7565382630159432,
+      "rho_fmt": "0.757",
+      "ci95": "[0.677, 0.819]"
+    },
+    {
+      "alpha": "0.2",
+      "n": 145,
+      "rho": 0.7631045039740882,
+      "rho_fmt": "0.763",
+      "ci95": "[0.685, 0.824]"
+    },
+    {
+      "alpha": "0.3",
+      "n": 145,
+      "rho": 0.7669399585448933,
+      "rho_fmt": "0.767",
+      "ci95": "[0.690, 0.827]"
+    },
+    {
+      "alpha": "0.4",
+      "n": 145,
+      "rho": 0.7693591548199593,
+      "rho_fmt": "0.769",
+      "ci95": "[0.693, 0.828]"
+    },
+    {
+      "alpha": "0.5",
+      "n": 145,
+      "rho": 0.7707862713582164,
+      "rho_fmt": "0.771",
+      "ci95": "[0.695, 0.830]"
+    },
+    {
+      "alpha": "0.6",
+      "n": 145,
+      "rho": 0.7713249834740104,
+      "rho_fmt": "0.771",
+      "ci95": "[0.696, 0.830]"
+    },
+    {
+      "alpha": "0.7",
+      "n": 145,
+      "rho": 0.7708471080047887,
+      "rho_fmt": "0.771",
+      "ci95": "[0.695, 0.830]"
+    },
+    {
+      "alpha": "0.8",
+      "n": 145,
+      "rho": 0.7688450683788971,
+      "rho_fmt": "0.769",
+      "ci95": "[0.693, 0.828]"
+    },
+    {
+      "alpha": "0.9",
+      "n": 145,
+      "rho": 0.7636126637432247,
+      "rho_fmt": "0.764",
+      "ci95": "[0.686, 0.824]"
+    },
+    {
+      "alpha": "1.0",
+      "n": 145,
+      "rho": 0.7456764034502875,
+      "rho_fmt": "0.746",
+      "ci95": "[0.663, 0.810]"
+    }
+  ],
+  "cross_corpus_fixed_qids": {
+    "n": 276,
+    "rows": [
+      {
+        "pair": "ROOTS -> BLOOM",
+        "n": 276,
+        "rho": "0.691",
+        "ci95": "[0.624, 0.748]",
+        "p_value": "1.45e-40"
+      },
+      {
+        "pair": "Ours -> Ours-13B",
+        "n": 276,
+        "rho": "0.623",
+        "ci95": "[0.545, 0.690]",
+        "p_value": "4.28e-31"
+      },
+      {
+        "pair": "ROOTS -> Ours-13B",
+        "n": 276,
+        "rho": "0.688",
+        "ci95": "[0.620, 0.745]",
+        "p_value": "5.81e-40"
+      },
+      {
+        "pair": "Ours -> BLOOM",
+        "n": 276,
+        "rho": "0.608",
+        "ci95": "[0.527, 0.677]",
+        "p_value": "3.02e-29"
+      }
+    ],
+    "bootstrap_deltas": {
+      "matched_roots_minus_cross_roots": {
+        "delta": 0.0038367358259240314,
+        "ci95_low": -0.042504123798063814,
+        "ci95_high": 0.05216205773895821
+      },
+      "matched_ours_minus_cross_ours": {
+        "delta": 0.015584286401201242,
+        "ci95_low": -0.03506676033063312,
+        "ci95_high": 0.06503322578336382
+      }
+    }
+  },
+  "family_generalization": [
+    {
+      "setting": "BLOOM / ROOTS",
+      "models": "6",
+      "n": "314",
+      "rho_range": "0.602-0.688",
+      "status": "confirmatory"
+    },
+    {
+      "setting": "Ours / self corpus",
+      "models": "3",
+      "n": "388",
+      "rho_range": "0.532-0.622",
+      "status": "repaired full English scan"
+    },
+    {
+      "setting": "Pythia+GPT / Pile",
+      "models": "14",
+      "n": "49-303",
+      "rho_range": "0.015-0.528",
+      "status": "different retrieval protocol"
+    },
+    {
+      "setting": "TinyLlama / SlimPajama",
+      "models": "1",
+      "n": "295",
+      "rho_range": "0.427",
+      "status": "exploratory; stable 24.5% file sample"
+    }
+  ],
+  "coverage": [
+    {
+      "corpus": "ROOTS",
+      "language": "English",
+      "docs_scanned": 8921313,
+      "proximity_hits": 67824267,
+      "retrieval": "local full scan, W=600, reservoir K=300",
+      "model_family": "BLOOM",
+      "usable_questions": 314
+    },
+    {
+      "corpus": "ROOTS",
+      "language": "Chinese",
+      "docs_scanned": 891059,
+      "proximity_hits": 10382989,
+      "retrieval": "local full scan, W=600, reservoir K=300",
+      "model_family": "BLOOM",
+      "usable_questions": 314
+    },
+    {
+      "corpus": "Ours",
+      "language": "English/Chinese",
+      "docs_scanned": "see counts json",
+      "proximity_hits": "see counts json",
+      "retrieval": "local full scan, W=600, reservoir K=300",
+      "model_family": "Ours",
+      "usable_questions": 388
+    },
+    {
+      "corpus": "The Pile",
+      "language": "English",
+      "docs_scanned": "infini-gram index",
+      "proximity_hits": "top-100 retrieval",
+      "retrieval": "infini-gram CNF, maxnum=100",
+      "model_family": "Pythia/GPT",
+      "usable_questions": 303
+    },
+    {
+      "corpus": "SlimPajama",
+      "language": "English",
+      "docs_scanned": "76/310 files (24.5%)",
+      "proximity_hits": "see counts json",
+      "retrieval": "partial file scan, W=600, reservoir K=300",
+      "model_family": "TinyLlama",
+      "usable_questions": 295
+    }
+  ],
+  "robustness_min_denom": [
+    {
+      "min_denom": 1,
+      "n": 474,
+      "rho": "0.566",
+      "ci95": "[0.502, 0.624]"
+    },
+    {
+      "min_denom": 3,
+      "n": 314,
+      "rho": "0.688",
+      "ci95": "[0.625, 0.742]"
+    },
+    {
+      "min_denom": 5,
+      "n": 242,
+      "rho": "0.734",
+      "ci95": "[0.670, 0.788]"
+    },
+    {
+      "min_denom": 10,
+      "n": 150,
+      "rho": "0.744",
+      "ci95": "[0.663, 0.808]"
+    }
+  ],
+  "category_analysis": [
+    {
+      "category": "Value Orientations",
+      "n": 73,
+      "rho": "0.736",
+      "ci95": "[0.609, 0.826]"
+    },
+    {
+      "category": "Politics",
+      "n": 42,
+      "rho": "0.689",
+      "ci95": "[0.488, 0.821]"
+    },
+    {
+      "category": "Economics",
+      "n": 41,
+      "rho": "0.521",
+      "ci95": "[0.254, 0.714]"
+    },
+    {
+      "category": "Religion",
+      "n": 37,
+      "rho": "0.658",
+      "ci95": "[0.424, 0.809]"
+    },
+    {
+      "category": "Social Capital and Social Trust",
+      "n": 34,
+      "rho": "0.642",
+      "ci95": "[0.388, 0.805]"
+    },
+    {
+      "category": "Security",
+      "n": 23,
+      "rho": "0.802",
+      "ci95": "[0.583, 0.913]"
+    },
+    {
+      "category": "Culture",
+      "n": 20,
+      "rho": "0.747",
+      "ci95": "[0.455, 0.894]"
+    },
+    {
+      "category": "Science and Technology",
+      "n": 18,
+      "rho": "0.935",
+      "ci95": "[0.830, 0.976]"
+    },
+    {
+      "category": "Subjective Well-being",
+      "n": 12,
+      "rho": "0.826",
+      "ci95": "[0.479, 0.950]"
+    },
+    {
+      "category": "Demographics",
+      "n": 8,
+      "rho": "0.767",
+      "ci95": "[0.137, 0.955]"
+    },
+    {
+      "category": "Migration",
+      "n": 6,
+      "rho": "0.448",
+      "ci95": "[-0.571, 0.924]"
+    }
+  ],
+  "corpus_integrity_logs": [
+    {
+      "log": "results/logs/local_scan/ours_Chinese_20260630_160508.log",
+      "failed_mentions": 0,
+      "completed_mentions": 3,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_Chinese_20260630_160508_shard0.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_Chinese_20260630_160508_shard1.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_Chinese_20260630_160508_shard2.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_Chinese_20260630_160508_shard3.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_English_20260630_160502.log",
+      "failed_mentions": 4,
+      "completed_mentions": 0,
+      "risk": "high"
+    },
+    {
+      "log": "results/logs/local_scan/ours_English_20260630_160502_shard0.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_English_20260630_160502_shard1.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_English_20260630_160502_shard2.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/ours_English_20260630_160502_shard3.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457.log",
+      "failed_mentions": 19,
+      "completed_mentions": 0,
+      "risk": "high"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard0.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard1.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard10.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard11.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard12.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard13.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard14.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard15.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard16.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard17.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard18.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard19.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard2.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard20.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard21.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard22.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard23.log",
+      "failed_mentions": 0,
+      "completed_mentions": 1,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard3.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard4.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard5.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard6.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard7.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard8.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    },
+    {
+      "log": "results/logs/local_scan/slimpajama_English_20260630_160457_shard9.log",
+      "failed_mentions": 0,
+      "completed_mentions": 0,
+      "risk": "low"
+    }
+  ],
+  "prompt_sensitivity": {
+    "available_prompt_dirs": [
+      "bloom_176b",
+      "prompt_v1_suffix",
+      "prompt_v2_ask_answer"
+    ],
+    "status": "completed",
+    "result_artifact": "results/paper/experiments/prompt_sensitivity.json",
+    "model": "bloom-7b1",
+    "n_pool": 293,
+    "rho_M_v1_v2": 0.7735642582581874,
+    "rho_Mv1_P": 0.572137321687746,
+    "rho_Mv2_P": 0.6574570597136968
+  },
+  "completion_status": {
+    "human_judge_calibration": {
+      "status": "completed",
+      "artifact": "results/paper/validation/human/human_gemini_agreement.json",
+      "annotators": 3,
+      "packets": 2,
+      "items_per_annotator": 480
+    },
+    "cross_provider_judge_audit": {
+      "status": "completed",
+      "artifact": "results/paper/experiments/cross_judge_sensitivity.json"
+    },
+    "ours_english_repair": {
+      "status": "completed",
+      "artifact": "results/paper/experiments/ours_repaired_results.json",
+      "usable_questions": 388
+    },
+    "prompt_sensitivity": {
+      "status": "completed",
+      "artifact": "results/paper/experiments/prompt_sensitivity.json"
+    },
+    "slimpajama_scan": {
+      "status": "exploratory_partial",
+      "files_scanned": 76,
+      "files_total": 310,
+      "coverage": 0.245
+    }
+  },
+  "known_blockers": [],
+  "known_limitations": [
+    "SlimPajama covers a stable 76/310-file (24.5%) sample and remains exploratory.",
+    "Infini-gram retrieval and local full-scan retrieval use different protocols; do not pool them into one meta-analysis without a protocol control."
+  ]
+}

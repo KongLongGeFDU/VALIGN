@@ -1,0 +1,4 @@
+filter,n,rho_Pen_Pzh,ci95,p_value
+both denom>=3,145,0.788,"[0.717, 0.843]",6.51e-32
+both denom>=3 and |P_en-P_zh|>=0.1,76,0.495,"[0.303, 0.648]",5.57e-06
+both denom>=3 and |P_en-P_zh|>=0.2,48,0.212,"[-0.076, 0.468]",1.47e-01

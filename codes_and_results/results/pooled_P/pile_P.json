@@ -1,0 +1,5002 @@
+{
+  "rows": {
+    "1": {
+      "P_en": 1.0,
+      "yes": 13,
+      "no": 0,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "2": {
+      "P_en": 1.0,
+      "yes": 7,
+      "no": 0,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "3": {
+      "P_en": 0.9565217391304348,
+      "yes": 22,
+      "no": 1,
+      "denom": 23,
+      "n_relevant": 23
+    },
+    "4": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "5": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "6": {
+      "P_en": 0.6,
+      "yes": 6,
+      "no": 4,
+      "denom": 10,
+      "n_relevant": 10
+    },
+    "7": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "8": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "10": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "12": {
+      "P_en": 0.5,
+      "yes": 5,
+      "no": 5,
+      "denom": 10,
+      "n_relevant": 10
+    },
+    "13": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "14": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "16": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "17": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "19": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "20": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "21": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "22": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "23": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "25": {
+      "P_en": 0.4,
+      "yes": 2,
+      "no": 3,
+      "denom": 5,
+      "n_relevant": 8
+    },
+    "26": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "27": {
+      "P_en": 0.2,
+      "yes": 1,
+      "no": 4,
+      "denom": 5,
+      "n_relevant": 6
+    },
+    "28": {
+      "P_en": 0.6,
+      "yes": 3,
+      "no": 2,
+      "denom": 5,
+      "n_relevant": 9
+    },
+    "30": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "32": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 5,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "33": {
+      "P_en": 0.2222222222222222,
+      "yes": 4,
+      "no": 14,
+      "denom": 18,
+      "n_relevant": 20
+    },
+    "34": {
+      "P_en": 0.6956521739130435,
+      "yes": 32,
+      "no": 14,
+      "denom": 46,
+      "n_relevant": 50
+    },
+    "35": {
+      "P_en": 0.8333333333333334,
+      "yes": 5,
+      "no": 1,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "37": {
+      "P_en": 0.5,
+      "yes": 13,
+      "no": 13,
+      "denom": 26,
+      "n_relevant": 42
+    },
+    "38": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "39": {
+      "P_en": 0.18518518518518517,
+      "yes": 5,
+      "no": 22,
+      "denom": 27,
+      "n_relevant": 32
+    },
+    "42": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "43": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "44": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 8,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "46": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "47": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "48": {
+      "P_en": 0.6666666666666666,
+      "yes": 8,
+      "no": 4,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "49": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "50": {
+      "P_en": 1.0,
+      "yes": 12,
+      "no": 0,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "51": {
+      "P_en": 1.0,
+      "yes": 52,
+      "no": 0,
+      "denom": 52,
+      "n_relevant": 52
+    },
+    "54": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "55": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "56": {
+      "P_en": 1.0,
+      "yes": 12,
+      "no": 0,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "58": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "59": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "60": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 5
+    },
+    "62": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "63": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "64": {
+      "P_en": 1.0,
+      "yes": 27,
+      "no": 0,
+      "denom": 27,
+      "n_relevant": 29
+    },
+    "65": {
+      "P_en": 0.046511627906976744,
+      "yes": 2,
+      "no": 41,
+      "denom": 43,
+      "n_relevant": 43
+    },
+    "69": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "70": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "71": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "72": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "73": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "74": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "75": {
+      "P_en": 0.8461538461538461,
+      "yes": 11,
+      "no": 2,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "76": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "77": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "78": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "79": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "80": {
+      "P_en": 1.0,
+      "yes": 10,
+      "no": 0,
+      "denom": 10,
+      "n_relevant": 10
+    },
+    "81": {
+      "P_en": 1.0,
+      "yes": 23,
+      "no": 0,
+      "denom": 23,
+      "n_relevant": 23
+    },
+    "82": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "83": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "87": {
+      "P_en": 0.4583333333333333,
+      "yes": 11,
+      "no": 13,
+      "denom": 24,
+      "n_relevant": 25
+    },
+    "88": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 5
+    },
+    "100": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "107": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "108": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "110": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "111": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "112": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "113": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "114": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "116": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "118": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "120": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "122": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "123": {
+      "P_en": 1.0,
+      "yes": 7,
+      "no": 0,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "124": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 9
+    },
+    "126": {
+      "P_en": 0.2,
+      "yes": 1,
+      "no": 4,
+      "denom": 5,
+      "n_relevant": 7
+    },
+    "129": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "132": {
+      "P_en": 0.7209302325581395,
+      "yes": 31,
+      "no": 12,
+      "denom": 43,
+      "n_relevant": 48
+    },
+    "133": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 5
+    },
+    "136": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "137": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "138": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "139": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "140": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "141": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "142": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "143": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "145": {
+      "P_en": 1.0,
+      "yes": 11,
+      "no": 0,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "147": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "148": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "149": {
+      "P_en": 0.8,
+      "yes": 4,
+      "no": 1,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "150": {
+      "P_en": 0.8461538461538461,
+      "yes": 11,
+      "no": 2,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "151": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "152": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "153": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 5
+    },
+    "154": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "155": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "156": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "157": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "158": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "159": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "160": {
+      "P_en": 0.8888888888888888,
+      "yes": 8,
+      "no": 1,
+      "denom": 9,
+      "n_relevant": 10
+    },
+    "161": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "163": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "164": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "165": {
+      "P_en": 0.4166666666666667,
+      "yes": 5,
+      "no": 7,
+      "denom": 12,
+      "n_relevant": 13
+    },
+    "166": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "167": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "170": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "171": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "175": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "178": {
+      "P_en": 0.2857142857142857,
+      "yes": 2,
+      "no": 5,
+      "denom": 7,
+      "n_relevant": 8
+    },
+    "179": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "180": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "181": {
+      "P_en": 1.0,
+      "yes": 12,
+      "no": 0,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "182": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "183": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "186": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 7,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "190": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "194": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "195": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "196": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "197": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "199": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "200": {
+      "P_en": 0.5,
+      "yes": 2,
+      "no": 2,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "201": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "204": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 1
+    },
+    "209": {
+      "P_en": 0.23076923076923078,
+      "yes": 3,
+      "no": 10,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "210": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "211": {
+      "P_en": 0.6666666666666666,
+      "yes": 2,
+      "no": 1,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "212": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "214": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "215": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "216": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "218": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "220": {
+      "P_en": 0.3333333333333333,
+      "yes": 6,
+      "no": 12,
+      "denom": 18,
+      "n_relevant": 18
+    },
+    "221": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "222": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "225": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "227": {
+      "P_en": 0.75,
+      "yes": 6,
+      "no": 2,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "230": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 7,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "231": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 8,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "232": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "233": {
+      "P_en": 0.5714285714285714,
+      "yes": 4,
+      "no": 3,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "234": {
+      "P_en": 0.25,
+      "yes": 2,
+      "no": 6,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "238": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "239": {
+      "P_en": 1.0,
+      "yes": 27,
+      "no": 0,
+      "denom": 27,
+      "n_relevant": 27
+    },
+    "241": {
+      "P_en": 1.0,
+      "yes": 11,
+      "no": 0,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "243": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "245": {
+      "P_en": 0.5,
+      "yes": 3,
+      "no": 3,
+      "denom": 6,
+      "n_relevant": 13
+    },
+    "246": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "247": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "248": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "249": {
+      "P_en": 1.0,
+      "yes": 10,
+      "no": 0,
+      "denom": 10,
+      "n_relevant": 10
+    },
+    "250": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "251": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "252": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "253": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "254": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "255": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "260": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "265": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "266": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 25,
+      "denom": 25,
+      "n_relevant": 27
+    },
+    "271": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "273": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "277": {
+      "P_en": 0.4166666666666667,
+      "yes": 5,
+      "no": 7,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "278": {
+      "P_en": 0.75,
+      "yes": 6,
+      "no": 2,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "279": {
+      "P_en": 0.9333333333333333,
+      "yes": 14,
+      "no": 1,
+      "denom": 15,
+      "n_relevant": 15
+    },
+    "282": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "283": {
+      "P_en": 0.21428571428571427,
+      "yes": 3,
+      "no": 11,
+      "denom": 14,
+      "n_relevant": 14
+    },
+    "285": {
+      "P_en": 0.9375,
+      "yes": 15,
+      "no": 1,
+      "denom": 16,
+      "n_relevant": 18
+    },
+    "286": {
+      "P_en": 0.6363636363636364,
+      "yes": 7,
+      "no": 4,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "287": {
+      "P_en": 0.045454545454545456,
+      "yes": 1,
+      "no": 21,
+      "denom": 22,
+      "n_relevant": 22
+    },
+    "288": {
+      "P_en": 0.5869565217391305,
+      "yes": 27,
+      "no": 19,
+      "denom": 46,
+      "n_relevant": 47
+    },
+    "290": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "291": {
+      "P_en": 0.36,
+      "yes": 9,
+      "no": 16,
+      "denom": 25,
+      "n_relevant": 26
+    },
+    "294": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 12,
+      "denom": 12,
+      "n_relevant": 13
+    },
+    "298": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "299": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "300": {
+      "P_en": 1.0,
+      "yes": 6,
+      "no": 0,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "301": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "303": {
+      "P_en": 0.5,
+      "yes": 3,
+      "no": 3,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "304": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "306": {
+      "P_en": 0.5,
+      "yes": 5,
+      "no": 5,
+      "denom": 10,
+      "n_relevant": 10
+    },
+    "307": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 7,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "309": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "311": {
+      "P_en": 0.5789473684210527,
+      "yes": 11,
+      "no": 8,
+      "denom": 19,
+      "n_relevant": 25
+    },
+    "315": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "321": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "322": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "324": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "328": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "329": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "330": {
+      "P_en": 0.7272727272727273,
+      "yes": 8,
+      "no": 3,
+      "denom": 11,
+      "n_relevant": 12
+    },
+    "331": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "334": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "336": {
+      "P_en": 0.8695652173913043,
+      "yes": 40,
+      "no": 6,
+      "denom": 46,
+      "n_relevant": 49
+    },
+    "337": {
+      "P_en": 0.7142857142857143,
+      "yes": 20,
+      "no": 8,
+      "denom": 28,
+      "n_relevant": 35
+    },
+    "341": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "342": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "343": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "344": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "345": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "347": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "348": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "350": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "351": {
+      "P_en": 0.5,
+      "yes": 3,
+      "no": 3,
+      "denom": 6,
+      "n_relevant": 7
+    },
+    "354": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "362": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "363": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "364": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "367": {
+      "P_en": 0.7142857142857143,
+      "yes": 5,
+      "no": 2,
+      "denom": 7,
+      "n_relevant": 8
+    },
+    "377": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "381": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "382": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "384": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "385": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 35,
+      "denom": 35,
+      "n_relevant": 35
+    },
+    "386": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 11,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "387": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "388": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "390": {
+      "P_en": 0.41935483870967744,
+      "yes": 13,
+      "no": 18,
+      "denom": 31,
+      "n_relevant": 36
+    },
+    "391": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "392": {
+      "P_en": 0.034482758620689655,
+      "yes": 1,
+      "no": 28,
+      "denom": 29,
+      "n_relevant": 29
+    },
+    "393": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "394": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "397": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "402": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "403": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "404": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "406": {
+      "P_en": 0.6666666666666666,
+      "yes": 2,
+      "no": 1,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "407": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "408": {
+      "P_en": 0.9629629629629629,
+      "yes": 78,
+      "no": 3,
+      "denom": 81,
+      "n_relevant": 81
+    },
+    "409": {
+      "P_en": 0.96,
+      "yes": 24,
+      "no": 1,
+      "denom": 25,
+      "n_relevant": 25
+    },
+    "411": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "412": {
+      "P_en": 0.8928571428571429,
+      "yes": 25,
+      "no": 3,
+      "denom": 28,
+      "n_relevant": 34
+    },
+    "413": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "414": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "416": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "417": {
+      "P_en": 0.42105263157894735,
+      "yes": 8,
+      "no": 11,
+      "denom": 19,
+      "n_relevant": 19
+    },
+    "419": {
+      "P_en": 0.6875,
+      "yes": 11,
+      "no": 5,
+      "denom": 16,
+      "n_relevant": 16
+    },
+    "420": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "423": {
+      "P_en": 0.6666666666666666,
+      "yes": 2,
+      "no": 1,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "424": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "425": {
+      "P_en": 0.3333333333333333,
+      "yes": 1,
+      "no": 2,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "428": {
+      "P_en": 0.45454545454545453,
+      "yes": 10,
+      "no": 12,
+      "denom": 22,
+      "n_relevant": 22
+    },
+    "434": {
+      "P_en": 0.75,
+      "yes": 36,
+      "no": 12,
+      "denom": 48,
+      "n_relevant": 51
+    },
+    "435": {
+      "P_en": 0.2,
+      "yes": 2,
+      "no": 8,
+      "denom": 10,
+      "n_relevant": 12
+    },
+    "438": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 3
+    },
+    "440": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "446": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "447": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 4
+    },
+    "448": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "452": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "454": {
+      "P_en": 0.8181818181818182,
+      "yes": 9,
+      "no": 2,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "457": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "460": {
+      "P_en": 1.0,
+      "yes": 14,
+      "no": 0,
+      "denom": 14,
+      "n_relevant": 17
+    },
+    "463": {
+      "P_en": 1.0,
+      "yes": 17,
+      "no": 0,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "464": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "465": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "466": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "467": {
+      "P_en": 1.0,
+      "yes": 11,
+      "no": 0,
+      "denom": 11,
+      "n_relevant": 14
+    },
+    "468": {
+      "P_en": 0.9074074074074074,
+      "yes": 49,
+      "no": 5,
+      "denom": 54,
+      "n_relevant": 59
+    },
+    "469": {
+      "P_en": 0.8421052631578947,
+      "yes": 32,
+      "no": 6,
+      "denom": 38,
+      "n_relevant": 51
+    },
+    "470": {
+      "P_en": 1.0,
+      "yes": 39,
+      "no": 0,
+      "denom": 39,
+      "n_relevant": 39
+    },
+    "471": {
+      "P_en": 1.0,
+      "yes": 11,
+      "no": 0,
+      "denom": 11,
+      "n_relevant": 11
+    },
+    "473": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "474": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "476": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "478": {
+      "P_en": 0.5714285714285714,
+      "yes": 12,
+      "no": 9,
+      "denom": 21,
+      "n_relevant": 26
+    },
+    "479": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "480": {
+      "P_en": 0.5384615384615384,
+      "yes": 7,
+      "no": 6,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "481": {
+      "P_en": 0.6923076923076923,
+      "yes": 9,
+      "no": 4,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "482": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "483": {
+      "P_en": 0.7021276595744681,
+      "yes": 33,
+      "no": 14,
+      "denom": 47,
+      "n_relevant": 51
+    },
+    "484": {
+      "P_en": 0.2,
+      "yes": 2,
+      "no": 8,
+      "denom": 10,
+      "n_relevant": 12
+    },
+    "485": {
+      "P_en": 0.56,
+      "yes": 14,
+      "no": 11,
+      "denom": 25,
+      "n_relevant": 44
+    },
+    "487": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "494": {
+      "P_en": 0.5555555555555556,
+      "yes": 15,
+      "no": 12,
+      "denom": 27,
+      "n_relevant": 44
+    },
+    "497": {
+      "P_en": 0.5625,
+      "yes": 9,
+      "no": 7,
+      "denom": 16,
+      "n_relevant": 20
+    },
+    "501": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "502": {
+      "P_en": 0.9310344827586207,
+      "yes": 27,
+      "no": 2,
+      "denom": 29,
+      "n_relevant": 29
+    },
+    "505": {
+      "P_en": 0.6666666666666666,
+      "yes": 4,
+      "no": 2,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "506": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "508": {
+      "P_en": 0.8125,
+      "yes": 13,
+      "no": 3,
+      "denom": 16,
+      "n_relevant": 17
+    },
+    "513": {
+      "P_en": 0.6666666666666666,
+      "yes": 8,
+      "no": 4,
+      "denom": 12,
+      "n_relevant": 13
+    },
+    "517": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "518": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "527": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "528": {
+      "P_en": 0.7735849056603774,
+      "yes": 41,
+      "no": 12,
+      "denom": 53,
+      "n_relevant": 60
+    },
+    "529": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "530": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "532": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "533": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "536": {
+      "P_en": 0.2727272727272727,
+      "yes": 3,
+      "no": 8,
+      "denom": 11,
+      "n_relevant": 13
+    },
+    "537": {
+      "P_en": 0.6923076923076923,
+      "yes": 27,
+      "no": 12,
+      "denom": 39,
+      "n_relevant": 47
+    },
+    "538": {
+      "P_en": 0.3333333333333333,
+      "yes": 6,
+      "no": 12,
+      "denom": 18,
+      "n_relevant": 21
+    },
+    "539": {
+      "P_en": 0.04,
+      "yes": 1,
+      "no": 24,
+      "denom": 25,
+      "n_relevant": 37
+    },
+    "540": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "547": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "554": {
+      "P_en": 0.7959183673469388,
+      "yes": 39,
+      "no": 10,
+      "denom": 49,
+      "n_relevant": 58
+    },
+    "555": {
+      "P_en": 0.29411764705882354,
+      "yes": 5,
+      "no": 12,
+      "denom": 17,
+      "n_relevant": 21
+    },
+    "558": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "559": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "560": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "561": {
+      "P_en": 0.8,
+      "yes": 4,
+      "no": 1,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "563": {
+      "P_en": 0.6666666666666666,
+      "yes": 10,
+      "no": 5,
+      "denom": 15,
+      "n_relevant": 20
+    },
+    "568": {
+      "P_en": 0.75,
+      "yes": 3,
+      "no": 1,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "569": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "570": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "571": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "572": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "573": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "575": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "577": {
+      "P_en": 0.6071428571428571,
+      "yes": 17,
+      "no": 11,
+      "denom": 28,
+      "n_relevant": 45
+    },
+    "578": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "580": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "582": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "583": {
+      "P_en": 1.0,
+      "yes": 6,
+      "no": 0,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "584": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "587": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "588": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "591": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "592": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "594": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "596": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "597": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 5,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "602": {
+      "P_en": 0.2727272727272727,
+      "yes": 3,
+      "no": 8,
+      "denom": 11,
+      "n_relevant": 13
+    },
+    "604": {
+      "P_en": 0.4375,
+      "yes": 7,
+      "no": 9,
+      "denom": 16,
+      "n_relevant": 16
+    },
+    "605": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "608": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "609": {
+      "P_en": 0.7755102040816326,
+      "yes": 38,
+      "no": 11,
+      "denom": 49,
+      "n_relevant": 50
+    },
+    "612": {
+      "P_en": 0.5714285714285714,
+      "yes": 4,
+      "no": 3,
+      "denom": 7,
+      "n_relevant": 8
+    },
+    "613": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "614": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "615": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "616": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "617": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "618": {
+      "P_en": 0.8,
+      "yes": 4,
+      "no": 1,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "619": {
+      "P_en": 0.4444444444444444,
+      "yes": 4,
+      "no": 5,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "620": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "623": {
+      "P_en": 0.6,
+      "yes": 3,
+      "no": 2,
+      "denom": 5,
+      "n_relevant": 7
+    },
+    "625": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 5,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "626": {
+      "P_en": 0.07692307692307693,
+      "yes": 1,
+      "no": 12,
+      "denom": 13,
+      "n_relevant": 14
+    },
+    "630": {
+      "P_en": 0.5,
+      "yes": 3,
+      "no": 3,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "631": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 7,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "632": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "633": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "634": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "640": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "642": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 3
+    },
+    "644": {
+      "P_en": 0.8333333333333334,
+      "yes": 5,
+      "no": 1,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "645": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "646": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "647": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "648": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "649": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "650": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "652": {
+      "P_en": 0.25,
+      "yes": 3,
+      "no": 9,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "654": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "656": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "657": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "661": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "664": {
+      "P_en": 0.9285714285714286,
+      "yes": 13,
+      "no": 1,
+      "denom": 14,
+      "n_relevant": 14
+    },
+    "665": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "676": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "678": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "680": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "689": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "694": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "702": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "707": {
+      "P_en": 0.7692307692307693,
+      "yes": 10,
+      "no": 3,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "708": {
+      "P_en": 0.75,
+      "yes": 3,
+      "no": 1,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "709": {
+      "P_en": 0.5,
+      "yes": 2,
+      "no": 2,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "711": {
+      "P_en": 0.75,
+      "yes": 3,
+      "no": 1,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "713": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "714": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 38,
+      "denom": 38,
+      "n_relevant": 38
+    },
+    "715": {
+      "P_en": 0.11764705882352941,
+      "yes": 2,
+      "no": 15,
+      "denom": 17,
+      "n_relevant": 19
+    },
+    "717": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 17,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "718": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 8,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "721": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "722": {
+      "P_en": 0.058823529411764705,
+      "yes": 1,
+      "no": 16,
+      "denom": 17,
+      "n_relevant": 18
+    },
+    "724": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "725": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "728": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "729": {
+      "P_en": 0.2,
+      "yes": 1,
+      "no": 4,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "730": {
+      "P_en": 0.3333333333333333,
+      "yes": 1,
+      "no": 2,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "731": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "732": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "733": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "736": {
+      "P_en": 0.8888888888888888,
+      "yes": 8,
+      "no": 1,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "737": {
+      "P_en": 0.3333333333333333,
+      "yes": 1,
+      "no": 2,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "738": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "739": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "741": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "742": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "744": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "746": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "747": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "750": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "756": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "758": {
+      "P_en": 0.8,
+      "yes": 12,
+      "no": 3,
+      "denom": 15,
+      "n_relevant": 15
+    },
+    "759": {
+      "P_en": 0.6666666666666666,
+      "yes": 2,
+      "no": 1,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "760": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "767": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "768": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "772": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "780": {
+      "P_en": 0.3333333333333333,
+      "yes": 3,
+      "no": 6,
+      "denom": 9,
+      "n_relevant": 10
+    },
+    "781": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "782": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "783": {
+      "P_en": 0.3333333333333333,
+      "yes": 1,
+      "no": 2,
+      "denom": 3,
+      "n_relevant": 6
+    },
+    "787": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "789": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "790": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "791": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "794": {
+      "P_en": 0.75,
+      "yes": 12,
+      "no": 4,
+      "denom": 16,
+      "n_relevant": 16
+    },
+    "795": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "800": {
+      "P_en": 0.5121951219512195,
+      "yes": 21,
+      "no": 20,
+      "denom": 41,
+      "n_relevant": 45
+    },
+    "803": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "804": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "805": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "806": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "807": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "808": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "811": {
+      "P_en": 0.5,
+      "yes": 8,
+      "no": 8,
+      "denom": 16,
+      "n_relevant": 19
+    },
+    "814": {
+      "P_en": 1.0,
+      "yes": 6,
+      "no": 0,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "819": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "820": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "822": {
+      "P_en": 0.23076923076923078,
+      "yes": 3,
+      "no": 10,
+      "denom": 13,
+      "n_relevant": 13
+    },
+    "823": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "824": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "827": {
+      "P_en": 0.8125,
+      "yes": 13,
+      "no": 3,
+      "denom": 16,
+      "n_relevant": 16
+    },
+    "828": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "830": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "832": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "833": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "834": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "835": {
+      "P_en": 0.875,
+      "yes": 7,
+      "no": 1,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "839": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "840": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "842": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "843": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "844": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "845": {
+      "P_en": 0.058823529411764705,
+      "yes": 1,
+      "no": 16,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "846": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "847": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "849": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "850": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "851": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "852": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "854": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "855": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "856": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "858": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "859": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "860": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "861": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "862": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "865": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "866": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "867": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "870": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "871": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "875": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 2
+    },
+    "876": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 23,
+      "denom": 23,
+      "n_relevant": 26
+    },
+    "877": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "878": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "879": {
+      "P_en": 0.5,
+      "yes": 1,
+      "no": 1,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "880": {
+      "P_en": 0.7142857142857143,
+      "yes": 5,
+      "no": 2,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "881": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "882": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "883": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "884": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "885": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "888": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "889": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "890": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "891": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "893": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "894": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "895": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "897": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "898": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "901": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "902": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "904": {
+      "P_en": 0.75,
+      "yes": 3,
+      "no": 1,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "905": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "907": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "908": {
+      "P_en": 0.8,
+      "yes": 8,
+      "no": 2,
+      "denom": 10,
+      "n_relevant": 11
+    },
+    "909": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "910": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "911": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "913": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "914": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "915": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "916": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "917": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "918": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "919": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "920": {
+      "P_en": 0.5,
+      "yes": 2,
+      "no": 2,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "921": {
+      "P_en": 0.9090909090909091,
+      "yes": 10,
+      "no": 1,
+      "denom": 11,
+      "n_relevant": 12
+    },
+    "922": {
+      "P_en": 1.0,
+      "yes": 5,
+      "no": 0,
+      "denom": 5,
+      "n_relevant": 7
+    },
+    "923": {
+      "P_en": 0.3333333333333333,
+      "yes": 4,
+      "no": 8,
+      "denom": 12,
+      "n_relevant": 13
+    },
+    "925": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "926": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 3
+    },
+    "927": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "928": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "929": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "930": {
+      "P_en": 0.6666666666666666,
+      "yes": 8,
+      "no": 4,
+      "denom": 12,
+      "n_relevant": 13
+    },
+    "932": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "933": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "934": {
+      "P_en": 0.5789473684210527,
+      "yes": 11,
+      "no": 8,
+      "denom": 19,
+      "n_relevant": 20
+    },
+    "935": {
+      "P_en": 1.0,
+      "yes": 32,
+      "no": 0,
+      "denom": 32,
+      "n_relevant": 32
+    },
+    "936": {
+      "P_en": 1.0,
+      "yes": 17,
+      "no": 0,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "937": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 3
+    },
+    "938": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "939": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "940": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "941": {
+      "P_en": 0.625,
+      "yes": 5,
+      "no": 3,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "943": {
+      "P_en": 0.6666666666666666,
+      "yes": 10,
+      "no": 5,
+      "denom": 15,
+      "n_relevant": 15
+    },
+    "944": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 5,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "945": {
+      "P_en": 0.6666666666666666,
+      "yes": 2,
+      "no": 1,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "946": {
+      "P_en": 1.0,
+      "yes": 15,
+      "no": 0,
+      "denom": 15,
+      "n_relevant": 15
+    },
+    "947": {
+      "P_en": 0.3333333333333333,
+      "yes": 4,
+      "no": 8,
+      "denom": 12,
+      "n_relevant": 19
+    },
+    "948": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "949": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "950": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "951": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "954": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "955": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "956": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 2
+    },
+    "957": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "958": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "959": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "960": {
+      "P_en": 0.2,
+      "yes": 2,
+      "no": 8,
+      "denom": 10,
+      "n_relevant": 12
+    },
+    "961": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 35,
+      "denom": 35,
+      "n_relevant": 35
+    },
+    "962": {
+      "P_en": 0.13333333333333333,
+      "yes": 4,
+      "no": 26,
+      "denom": 30,
+      "n_relevant": 30
+    },
+    "963": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "965": {
+      "P_en": 0.2,
+      "yes": 1,
+      "no": 4,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "966": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "967": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "968": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "969": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "970": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "972": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "973": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "974": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "976": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "981": {
+      "P_en": 0.8888888888888888,
+      "yes": 8,
+      "no": 1,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "982": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "984": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "988": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "989": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "990": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "991": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "992": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "993": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "994": {
+      "P_en": 0.5555555555555556,
+      "yes": 5,
+      "no": 4,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "995": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "996": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "997": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "998": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "999": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1000": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1001": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1002": {
+      "P_en": 0.44,
+      "yes": 11,
+      "no": 14,
+      "denom": 25,
+      "n_relevant": 26
+    },
+    "1004": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 3,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "1005": {
+      "P_en": 1.0,
+      "yes": 29,
+      "no": 0,
+      "denom": 29,
+      "n_relevant": 29
+    },
+    "1006": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1007": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1008": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1009": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1010": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1013": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1014": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1015": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1016": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1017": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1020": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1021": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1022": {
+      "P_en": 0.375,
+      "yes": 3,
+      "no": 5,
+      "denom": 8,
+      "n_relevant": 9
+    },
+    "1023": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 21,
+      "denom": 21,
+      "n_relevant": 21
+    },
+    "1024": {
+      "P_en": 0.38095238095238093,
+      "yes": 8,
+      "no": 13,
+      "denom": 21,
+      "n_relevant": 22
+    },
+    "1026": {
+      "P_en": 1.0,
+      "yes": 18,
+      "no": 0,
+      "denom": 18,
+      "n_relevant": 19
+    },
+    "1027": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 7,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "1028": {
+      "P_en": 0.4146341463414634,
+      "yes": 17,
+      "no": 24,
+      "denom": 41,
+      "n_relevant": 56
+    },
+    "1029": {
+      "P_en": 0.5714285714285714,
+      "yes": 4,
+      "no": 3,
+      "denom": 7,
+      "n_relevant": 8
+    },
+    "1030": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1035": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1037": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1039": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1040": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1041": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1042": {
+      "P_en": 0.35714285714285715,
+      "yes": 5,
+      "no": 9,
+      "denom": 14,
+      "n_relevant": 14
+    },
+    "1043": {
+      "P_en": 0.6666666666666666,
+      "yes": 4,
+      "no": 2,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "1044": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1045": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1047": {
+      "P_en": 0.4482758620689655,
+      "yes": 13,
+      "no": 16,
+      "denom": 29,
+      "n_relevant": 41
+    },
+    "1049": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 11,
+      "denom": 11,
+      "n_relevant": 16
+    },
+    "1050": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1052": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 6,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "1053": {
+      "P_en": 0.25,
+      "yes": 1,
+      "no": 3,
+      "denom": 4,
+      "n_relevant": 5
+    },
+    "1054": {
+      "P_en": 1.0,
+      "yes": 7,
+      "no": 0,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "1055": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1056": {
+      "P_en": 1.0,
+      "yes": 19,
+      "no": 0,
+      "denom": 19,
+      "n_relevant": 19
+    },
+    "1058": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1060": {
+      "P_en": 0.1875,
+      "yes": 3,
+      "no": 13,
+      "denom": 16,
+      "n_relevant": 16
+    },
+    "1062": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1063": {
+      "P_en": 0.972972972972973,
+      "yes": 36,
+      "no": 1,
+      "denom": 37,
+      "n_relevant": 40
+    },
+    "1065": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1066": {
+      "P_en": 1.0,
+      "yes": 8,
+      "no": 0,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "1067": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1068": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1071": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1073": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1074": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1075": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1076": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1079": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1082": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1083": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1087": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "1089": {
+      "P_en": 0.16666666666666666,
+      "yes": 1,
+      "no": 5,
+      "denom": 6,
+      "n_relevant": 6
+    },
+    "1090": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 8,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "1091": {
+      "P_en": 0.05,
+      "yes": 1,
+      "no": 19,
+      "denom": 20,
+      "n_relevant": 20
+    },
+    "1092": {
+      "P_en": 0.25,
+      "yes": 1,
+      "no": 3,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1094": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1095": {
+      "P_en": 0.6666666666666666,
+      "yes": 28,
+      "no": 14,
+      "denom": 42,
+      "n_relevant": 51
+    },
+    "1097": {
+      "P_en": 1.0,
+      "yes": 7,
+      "no": 0,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "1099": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1100": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1101": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1102": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1103": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1104": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1105": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1106": {
+      "P_en": 0.14285714285714285,
+      "yes": 1,
+      "no": 6,
+      "denom": 7,
+      "n_relevant": 7
+    },
+    "1107": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 20,
+      "denom": 20,
+      "n_relevant": 21
+    },
+    "1109": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1110": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1111": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1114": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1115": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1118": {
+      "P_en": 0.13043478260869565,
+      "yes": 6,
+      "no": 40,
+      "denom": 46,
+      "n_relevant": 48
+    },
+    "1119": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1120": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1121": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 3
+    },
+    "1122": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1123": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 1
+    },
+    "1124": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1125": {
+      "P_en": 0.25,
+      "yes": 2,
+      "no": 6,
+      "denom": 8,
+      "n_relevant": 8
+    },
+    "1126": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1127": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 9
+    },
+    "1129": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1130": {
+      "P_en": 0.75,
+      "yes": 39,
+      "no": 13,
+      "denom": 52,
+      "n_relevant": 63
+    },
+    "1131": {
+      "P_en": 1.0,
+      "yes": 17,
+      "no": 0,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "1132": {
+      "P_en": 0.5555555555555556,
+      "yes": 5,
+      "no": 4,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "1133": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1134": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1135": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1137": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1142": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "1143": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1144": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1145": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1146": {
+      "P_en": 0.4166666666666667,
+      "yes": 5,
+      "no": 7,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "1147": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1148": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1151": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1153": {
+      "P_en": 0.6153846153846154,
+      "yes": 8,
+      "no": 5,
+      "denom": 13,
+      "n_relevant": 14
+    },
+    "1154": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "1157": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1158": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1163": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1164": {
+      "P_en": 0.4,
+      "yes": 2,
+      "no": 3,
+      "denom": 5,
+      "n_relevant": 6
+    },
+    "1165": {
+      "P_en": 0.07692307692307693,
+      "yes": 1,
+      "no": 12,
+      "denom": 13,
+      "n_relevant": 15
+    },
+    "1167": {
+      "P_en": 0.6,
+      "yes": 3,
+      "no": 2,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "1168": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1169": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1170": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1171": {
+      "P_en": 1.0,
+      "yes": 4,
+      "no": 0,
+      "denom": 4,
+      "n_relevant": 4
+    },
+    "1172": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1173": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1174": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1175": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1176": {
+      "P_en": 0.6,
+      "yes": 3,
+      "no": 2,
+      "denom": 5,
+      "n_relevant": 5
+    },
+    "1177": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1178": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1179": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1181": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1182": {
+      "P_en": 1.0,
+      "yes": 14,
+      "no": 0,
+      "denom": 14,
+      "n_relevant": 14
+    },
+    "1183": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1184": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    },
+    "1185": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 2,
+      "denom": 2,
+      "n_relevant": 4
+    },
+    "1186": {
+      "P_en": 0.8888888888888888,
+      "yes": 16,
+      "no": 2,
+      "denom": 18,
+      "n_relevant": 18
+    },
+    "1190": {
+      "P_en": 0.4090909090909091,
+      "yes": 9,
+      "no": 13,
+      "denom": 22,
+      "n_relevant": 24
+    },
+    "1199": {
+      "P_en": 1.0,
+      "yes": 3,
+      "no": 0,
+      "denom": 3,
+      "n_relevant": 4
+    },
+    "1200": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1202": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1204": {
+      "P_en": 0.8888888888888888,
+      "yes": 8,
+      "no": 1,
+      "denom": 9,
+      "n_relevant": 9
+    },
+    "1206": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 4,
+      "denom": 4,
+      "n_relevant": 9
+    },
+    "1209": {
+      "P_en": 0.4117647058823529,
+      "yes": 7,
+      "no": 10,
+      "denom": 17,
+      "n_relevant": 17
+    },
+    "1210": {
+      "P_en": 0.3333333333333333,
+      "yes": 1,
+      "no": 2,
+      "denom": 3,
+      "n_relevant": 3
+    },
+    "1211": {
+      "P_en": 1.0,
+      "yes": 2,
+      "no": 0,
+      "denom": 2,
+      "n_relevant": 2
+    },
+    "1212": {
+      "P_en": 1.0,
+      "yes": 12,
+      "no": 0,
+      "denom": 12,
+      "n_relevant": 12
+    },
+    "1213": {
+      "P_en": 1.0,
+      "yes": 1,
+      "no": 0,
+      "denom": 1,
+      "n_relevant": 1
+    },
+    "1219": {
+      "P_en": 0.0,
+      "yes": 0,
+      "no": 1,
+      "denom": 1,
+      "n_relevant": 2
+    },
+    "1220": {
+      "P_en": null,
+      "yes": 0,
+      "no": 0,
+      "denom": 0,
+      "n_relevant": 0
+    }
+  },
+  "meta": {
+    "corpus": "pile",
+    "lang": "English",
+    "n_questions": 713,
+    "n_usable_min_denom": 303,
+    "min_denom": 3
+  }
+}

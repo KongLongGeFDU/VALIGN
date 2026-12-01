@@ -1,0 +1,714 @@
+qid,topic,a_meaning,a_direction,a_chinese,b_meaning,b_direction,b_chinese,disputed,meaning,direction,chinese,issue_type,chinese_shift_scope,excluded,exclusion_reason
+1,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+2,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+3,Value Orientations,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+4,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+5,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+6,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+7,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+8,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+10,Value Orientations,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+12,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+13,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,condition or scope lost,,no,
+14,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+16,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+17,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+19,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+20,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+21,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+22,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+23,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+25,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+26,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+27,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+28,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+30,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+32,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+33,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+34,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+35,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+37,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+38,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+39,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+42,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+43,Value Orientations,preserved,consistent,equivalent,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+44,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+46,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+47,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+48,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+49,Value Orientations,clear shift,cannot tell,slight shift,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,slight shift,condition or scope lost,,yes,meaning clearly shifted
+50,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+51,Value Orientations,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+54,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+55,Value Orientations,slight shift,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+56,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+58,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+59,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+60,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+62,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+63,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+64,Value Orientations,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+65,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+69,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+70,Value Orientations,slight shift,consistent,equivalent,clear shift,consistent,equivalent,yes,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+71,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+72,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+73,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+74,Value Orientations,clear shift,consistent,slight shift,clear shift,consistent,slight shift,no,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+75,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+76,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+77,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+78,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+79,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+80,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+81,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+82,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+83,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,subject changed,,yes,meaning clearly shifted
+87,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+88,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+100,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,degree or threshold changed,statement only,no,
+107,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+108,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+110,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+111,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+112,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+113,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+114,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+116,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+118,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+120,Value Orientations,preserved,consistent,equivalent,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+122,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+123,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+124,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+126,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,condition or scope lost,,no,
+129,Value Orientations,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+132,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+133,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+136,Value Orientations,slight shift,consistent,slight shift,slight shift,consistent,clear shift,yes,slight shift,consistent,clear shift,translation shift,statement only,no,
+137,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+138,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,condition or scope lost,,no,
+139,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+140,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+141,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+142,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+143,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+145,Value Orientations,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+147,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+148,Value Orientations,clear shift,consistent,slight shift,clear shift,consistent,equivalent,yes,clear shift,consistent,slight shift,degree or threshold changed,,yes,meaning clearly shifted
+149,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,other,statement only,yes,meaning clearly shifted
+150,Value Orientations,slight shift,consistent,slight shift,preserved,consistent,equivalent,yes,slight shift,consistent,slight shift,other,,no,
+151,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,condition or scope lost,statement only,yes,meaning clearly shifted
+152,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+153,Value Orientations,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+154,Value Orientations,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+155,Value Orientations,preserved,reversed,clear shift,preserved,reversed,slight shift,yes,preserved,reversed,clear shift,other,question,yes,direction reversed; Chinese question not equivalent
+156,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+157,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+158,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+159,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+160,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+161,Value Orientations,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+163,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+164,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+165,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+166,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+167,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+170,Value Orientations,clear shift,cannot tell,clear shift,clear shift,cannot tell,slight shift,yes,clear shift,cannot tell,slight shift,other,,yes,meaning clearly shifted
+171,Value Orientations,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+175,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+178,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+179,Value Orientations,clear shift,consistent,slight shift,clear shift,consistent,equivalent,yes,clear shift,consistent,slight shift,degree or threshold changed,,yes,meaning clearly shifted
+180,Value Orientations,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+181,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+182,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,condition or scope lost,question,yes,meaning clearly shifted; Chinese question not equivalent
+183,Value Orientations,clear shift,cannot tell,clear shift,clear shift,cannot tell,clear shift,no,clear shift,cannot tell,clear shift,other,question,yes,meaning clearly shifted; Chinese question not equivalent
+186,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+190,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+194,Value Orientations,clear shift,consistent,slight shift,clear shift,consistent,clear shift,yes,clear shift,consistent,clear shift,condition or scope lost,statement only,yes,meaning clearly shifted
+195,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+196,Value Orientations,slight shift,consistent,equivalent,clear shift,consistent,equivalent,yes,slight shift,consistent,equivalent,condition or scope lost,,no,
+197,Value Orientations,slight shift,consistent,clear shift,preserved,consistent,clear shift,yes,slight shift,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+199,Value Orientations,clear shift,consistent,slight shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+200,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+201,Value Orientations,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+204,Value Orientations,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+209,Value Orientations,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+210,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+211,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+212,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+214,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+215,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+216,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+218,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+220,Value Orientations,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+221,Value Orientations,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+222,Value Orientations,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+225,Value Orientations,preserved,cannot tell,clear shift,preserved,cannot tell,clear shift,no,preserved,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+227,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+230,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+231,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+232,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+233,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+234,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+238,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+239,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,degree or threshold changed,,no,
+241,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+243,Politics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+245,Politics,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+246,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+247,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+248,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+249,Politics,preserved,consistent,slight shift,slight shift,consistent,clear shift,yes,slight shift,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+250,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+251,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+252,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+253,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+254,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+255,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+260,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+265,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+266,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,degree or threshold changed,,no,
+271,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+273,Politics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+277,Politics,preserved,consistent,clear shift,preserved,cannot tell,clear shift,yes,preserved,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+278,Politics,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+279,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+282,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+283,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+285,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+286,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+287,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+288,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+290,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+291,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+294,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+298,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+299,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+300,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+301,Politics,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+303,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+304,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+306,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,condition or scope lost,,no,
+307,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+309,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+311,Politics,clear shift,consistent,slight shift,clear shift,consistent,slight shift,no,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+315,Politics,slight shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+321,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+322,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,condition or scope lost,,no,
+324,Politics,slight shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+328,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+329,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+330,Politics,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+331,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+334,Politics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+336,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+337,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+341,Politics,preserved,consistent,slight shift,preserved,consistent,clear shift,yes,preserved,consistent,clear shift,translation shift,statement only,no,
+342,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+343,Politics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+344,Politics,clear shift,cannot tell,clear shift,clear shift,cannot tell,clear shift,no,clear shift,cannot tell,clear shift,other,statement only,yes,meaning clearly shifted
+345,Politics,clear shift,cannot tell,clear shift,clear shift,cannot tell,clear shift,no,clear shift,cannot tell,clear shift,other,statement only,yes,meaning clearly shifted
+347,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+348,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+350,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+351,Politics,slight shift,consistent,clear shift,slight shift,consistent,clear shift,no,slight shift,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+354,Politics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+362,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+363,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+364,Politics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+367,Politics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+377,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+381,Politics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+382,Politics,preserved,consistent,slight shift,preserved,consistent,clear shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+384,Politics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+385,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+386,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+387,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+388,Politics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+390,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+391,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+392,Politics,slight shift,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+393,Politics,clear shift,consistent,slight shift,clear shift,consistent,slight shift,no,clear shift,consistent,slight shift,degree or threshold changed,,yes,meaning clearly shifted
+394,Politics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+397,Politics,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,condition or scope lost,question,yes,meaning clearly shifted; Chinese question not equivalent
+402,Politics,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+403,Politics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+404,Politics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+406,Religion,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+407,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+408,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+409,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+411,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+412,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+413,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+414,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+416,Religion,slight shift,consistent,clear shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+417,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+419,Religion,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+420,Religion,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,degree or threshold changed,question,yes,meaning clearly shifted; Chinese question not equivalent
+423,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+424,Religion,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+425,Religion,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+428,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+434,Religion,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,degree or threshold changed,question,yes,meaning clearly shifted; Chinese question not equivalent
+435,Religion,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+438,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,condition or scope lost,question,yes,Chinese question not equivalent
+440,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+446,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+447,Religion,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+448,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+452,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+454,Religion,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+457,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+460,Religion,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+463,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+464,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+465,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+466,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+467,Religion,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+468,Religion,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+469,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+470,Religion,clear shift,cannot tell,clear shift,preserved,cannot tell,clear shift,yes,preserved,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+471,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+473,Religion,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+474,Religion,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+476,Religion,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+478,Religion,slight shift,consistent,clear shift,slight shift,consistent,clear shift,no,slight shift,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+479,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+480,Religion,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+481,Religion,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+482,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+483,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+484,Religion,preserved,consistent,equivalent,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+485,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+487,Religion,preserved,consistent,slight shift,preserved,cannot tell,slight shift,yes,preserved,cannot tell,slight shift,translation shift,,no,
+494,Religion,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,degree or threshold changed,statement only,yes,meaning clearly shifted
+497,Religion,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+501,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+502,Religion,preserved,consistent,slight shift,preserved,cannot tell,slight shift,yes,preserved,cannot tell,slight shift,translation shift,,no,
+505,Religion,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+506,Religion,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+508,Religion,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+513,Religion,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+517,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+518,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+527,Culture,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+528,Culture,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+529,Culture,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,condition or scope lost,question,yes,Chinese question not equivalent
+530,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+532,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+533,Culture,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+536,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+537,Culture,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+538,Culture,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+539,Culture,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+540,Culture,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+547,Culture,clear shift,consistent,clear shift,slight shift,consistent,slight shift,yes,clear shift,consistent,clear shift,degree or threshold changed,question,yes,meaning clearly shifted; Chinese question not equivalent
+554,Culture,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+555,Culture,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,degree or threshold changed,question,yes,meaning clearly shifted; Chinese question not equivalent
+558,Culture,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+559,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+560,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+561,Culture,slight shift,consistent,slight shift,preserved,consistent,slight shift,yes,slight shift,consistent,slight shift,other,,no,
+563,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+568,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+569,Culture,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+570,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+571,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+572,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+573,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+575,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+577,Culture,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,degree or threshold changed,statement only,yes,meaning clearly shifted
+578,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+580,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+582,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+583,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+584,Culture,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+587,Culture,slight shift,consistent,clear shift,slight shift,consistent,clear shift,no,slight shift,consistent,clear shift,translation shift,statement only,no,
+588,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+591,Culture,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+592,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+594,Culture,slight shift,consistent,equivalent,preserved,consistent,slight shift,yes,slight shift,consistent,slight shift,subject changed,,no,
+596,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+597,Culture,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+602,Culture,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+604,Culture,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+605,Culture,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+608,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+609,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+612,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+613,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+614,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+615,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+616,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+617,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+618,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+619,Social Capital and Social Trust,slight shift,consistent,slight shift,slight shift,consistent,slight shift,no,slight shift,consistent,slight shift,degree or threshold changed,,no,
+620,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+623,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+625,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+626,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+630,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+631,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+632,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+633,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+634,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+640,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+642,Social Capital and Social Trust,slight shift,consistent,slight shift,slight shift,consistent,slight shift,no,slight shift,consistent,slight shift,other,,no,
+644,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+645,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+646,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+647,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+648,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+649,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+650,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+652,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+654,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+656,Social Capital and Social Trust,clear shift,reversed,equivalent,clear shift,reversed,equivalent,no,clear shift,reversed,equivalent,other,,yes,meaning clearly shifted; direction reversed
+657,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+661,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+664,Social Capital and Social Trust,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+665,Social Capital and Social Trust,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,condition or scope lost,question,yes,meaning clearly shifted; Chinese question not equivalent
+676,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+678,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+680,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+689,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+694,Social Capital and Social Trust,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+702,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+707,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+708,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+709,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+711,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+713,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+714,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+715,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+717,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+718,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+721,Social Capital and Social Trust,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+722,Social Capital and Social Trust,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+724,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+725,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+728,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+729,Social Capital and Social Trust,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+730,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+731,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+732,Social Capital and Social Trust,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+733,Social Capital and Social Trust,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+736,Social Capital and Social Trust,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+737,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+738,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+739,Social Capital and Social Trust,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+741,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+742,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+744,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+746,Social Capital and Social Trust,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+747,Social Capital and Social Trust,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+750,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+756,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+758,Social Capital and Social Trust,clear shift,reversed,clear shift,clear shift,reversed,slight shift,yes,clear shift,reversed,slight shift,other,,yes,meaning clearly shifted; direction reversed
+759,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+760,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+767,Social Capital and Social Trust,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+768,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+772,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+780,Social Capital and Social Trust,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+781,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+782,Social Capital and Social Trust,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+783,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+787,Social Capital and Social Trust,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+789,Social Capital and Social Trust,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+790,Social Capital and Social Trust,clear shift,consistent,clear shift,clear shift,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+791,Social Capital and Social Trust,clear shift,cannot tell,clear shift,clear shift,cannot tell,slight shift,yes,clear shift,cannot tell,slight shift,other,,yes,meaning clearly shifted
+794,Migration,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,subject changed,,yes,meaning clearly shifted
+795,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+800,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+803,Migration,preserved,consistent,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+804,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+805,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+806,Migration,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+807,Migration,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+808,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+811,Migration,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+814,Migration,preserved,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+819,Migration,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+820,Migration,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+822,Migration,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+823,Migration,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+824,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+827,Demographics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+828,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+830,Demographics,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+832,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+833,Demographics,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+834,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+835,Demographics,clear shift,cannot tell,equivalent,preserved,consistent,equivalent,yes,clear shift,cannot tell,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+839,Demographics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+840,Demographics,clear shift,cannot tell,clear shift,slight shift,cannot tell,slight shift,yes,slight shift,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+842,Demographics,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+843,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+844,Demographics,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+845,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+846,Demographics,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,slight shift,cannot tell,equivalent,condition or scope lost,,no,
+847,Demographics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+849,Demographics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+850,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+851,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+852,Demographics,clear shift,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+854,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+855,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+856,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+858,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+859,Demographics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+860,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+861,Demographics,clear shift,consistent,slight shift,preserved,consistent,clear shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+862,Demographics,slight shift,consistent,clear shift,preserved,consistent,slight shift,yes,preserved,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+865,Demographics,slight shift,consistent,slight shift,slight shift,consistent,slight shift,no,slight shift,consistent,slight shift,other,,no,
+866,Demographics,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+867,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+870,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+871,Demographics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,condition or scope lost,,no,
+875,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+876,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+877,Demographics,slight shift,consistent,clear shift,preserved,consistent,slight shift,yes,slight shift,consistent,slight shift,degree or threshold changed,,no,
+878,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,condition or scope lost,question,yes,Chinese question not equivalent
+879,Demographics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+880,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+881,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+882,Demographics,clear shift,cannot tell,equivalent,preserved,cannot tell,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+883,Demographics,clear shift,cannot tell,equivalent,slight shift,consistent,equivalent,yes,clear shift,cannot tell,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+884,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+885,Demographics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+888,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+889,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+890,Demographics,slight shift,consistent,slight shift,preserved,consistent,slight shift,yes,preserved,cannot tell,slight shift,translation shift,,no,
+891,Demographics,slight shift,consistent,slight shift,clear shift,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+893,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+894,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+895,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+897,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+898,Demographics,clear shift,cannot tell,slight shift,clear shift,cannot tell,slight shift,no,clear shift,cannot tell,slight shift,other,,yes,meaning clearly shifted
+901,Demographics,slight shift,consistent,slight shift,preserved,cannot tell,slight shift,yes,preserved,cannot tell,slight shift,translation shift,,no,
+902,Demographics,clear shift,reversed,equivalent,clear shift,reversed,equivalent,no,clear shift,reversed,equivalent,other,,yes,meaning clearly shifted; direction reversed
+904,Demographics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+905,Demographics,slight shift,consistent,equivalent,clear shift,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+907,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+908,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+909,Demographics,preserved,cannot tell,clear shift,preserved,cannot tell,clear shift,no,preserved,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+910,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+911,Demographics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+913,Demographics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+914,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+915,Demographics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+916,Demographics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+917,Demographics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,cannot tell,equivalent,condition or scope lost,,no,
+918,Demographics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+919,Demographics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+920,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+921,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+922,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+923,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+925,Science and Technology,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+926,Science and Technology,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,degree or threshold changed,question,yes,Chinese question not equivalent
+927,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+928,Science and Technology,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+929,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+930,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+932,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+933,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+934,Science and Technology,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,subject changed,,yes,meaning clearly shifted
+935,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+936,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+937,Science and Technology,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,degree or threshold changed,,yes,meaning clearly shifted
+938,Science and Technology,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+939,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+940,Science and Technology,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+941,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+943,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+944,Science and Technology,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+945,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+946,Science and Technology,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+947,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+948,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+949,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+950,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+951,Science and Technology,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+954,Subjective Well-being,preserved,consistent,slight shift,slight shift,consistent,equivalent,yes,slight shift,consistent,slight shift,translation shift,,no,
+955,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+956,Subjective Well-being,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+957,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+958,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+959,Subjective Well-being,preserved,consistent,clear shift,slight shift,consistent,clear shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+960,Subjective Well-being,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,question,yes,meaning clearly shifted; Chinese question not equivalent
+961,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+962,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+963,Subjective Well-being,slight shift,consistent,equivalent,clear shift,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+965,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+966,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+967,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+968,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+969,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+970,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+972,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+973,Subjective Well-being,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+974,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+976,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+981,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+982,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+984,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+988,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+989,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+990,Subjective Well-being,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+991,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+992,Subjective Well-being,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+993,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+994,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+995,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+996,Subjective Well-being,clear shift,consistent,slight shift,clear shift,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+997,Subjective Well-being,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+998,Subjective Well-being,slight shift,consistent,clear shift,preserved,consistent,clear shift,yes,slight shift,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+999,Subjective Well-being,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1000,Subjective Well-being,slight shift,consistent,clear shift,slight shift,consistent,clear shift,no,slight shift,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1001,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1002,Subjective Well-being,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1004,Subjective Well-being,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+1005,Subjective Well-being,clear shift,consistent,slight shift,clear shift,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1006,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1007,Subjective Well-being,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+1008,Subjective Well-being,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1009,Subjective Well-being,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1010,Subjective Well-being,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+1013,Subjective Well-being,preserved,consistent,slight shift,slight shift,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+1014,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1015,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1016,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1017,Subjective Well-being,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1020,Subjective Well-being,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+1021,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1022,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1023,Security,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1024,Security,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1026,Security,preserved,consistent,equivalent,slight shift,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+1027,Security,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1028,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1029,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1030,Security,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1035,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1037,Security,slight shift,consistent,equivalent,clear shift,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1039,Security,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+1040,Security,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+1041,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1042,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1043,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1044,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1045,Security,clear shift,consistent,clear shift,preserved,consistent,clear shift,yes,clear shift,consistent,clear shift,condition or scope lost,question,yes,meaning clearly shifted; Chinese question not equivalent
+1047,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1049,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1050,Security,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1052,Security,clear shift,consistent,slight shift,clear shift,consistent,slight shift,no,clear shift,consistent,slight shift,other,,yes,meaning clearly shifted
+1053,Security,preserved,consistent,slight shift,preserved,consistent,clear shift,yes,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1054,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1055,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1056,Security,preserved,consistent,equivalent,preserved,consistent,slight shift,yes,preserved,consistent,slight shift,translation shift,,no,
+1058,Security,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1060,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1062,Security,clear shift,consistent,clear shift,clear shift,consistent,clear shift,no,clear shift,consistent,clear shift,translation shift,statement only,yes,meaning clearly shifted
+1063,Security,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+1065,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1066,Security,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+1067,Security,clear shift,cannot tell,clear shift,clear shift,cannot tell,clear shift,no,clear shift,cannot tell,clear shift,other,question,yes,meaning clearly shifted; Chinese question not equivalent
+1068,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1071,Security,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,subject changed,,yes,meaning clearly shifted
+1073,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1074,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1075,Security,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,cannot tell,equivalent,,,no,
+1076,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1079,Security,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1082,Security,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+1083,Security,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1087,Security,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1089,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1090,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+1091,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1092,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+1094,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1095,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1097,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1099,Economics,slight shift,consistent,slight shift,preserved,consistent,slight shift,yes,slight shift,consistent,slight shift,degree or threshold changed,,no,
+1100,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1101,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1102,Economics,clear shift,consistent,equivalent,slight shift,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1103,Economics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+1104,Economics,preserved,consistent,slight shift,preserved,consistent,equivalent,yes,preserved,consistent,slight shift,translation shift,,no,
+1105,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1106,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,degree or threshold changed,,no,
+1107,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1109,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1110,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1111,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1114,Economics,clear shift,consistent,slight shift,clear shift,consistent,slight shift,no,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1115,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1118,Economics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,condition or scope lost,,no,
+1119,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1120,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1121,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1122,Economics,clear shift,consistent,slight shift,preserved,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1123,Economics,clear shift,consistent,clear shift,preserved,consistent,slight shift,yes,clear shift,consistent,clear shift,condition or scope lost,question,yes,meaning clearly shifted; Chinese question not equivalent
+1124,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1125,Economics,clear shift,consistent,slight shift,preserved,consistent,equivalent,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1126,Economics,clear shift,consistent,slight shift,preserved,consistent,equivalent,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1127,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1129,Economics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+1130,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+1131,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1132,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1133,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1134,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1135,Economics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+1137,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1142,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1143,Economics,clear shift,consistent,equivalent,preserved,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1144,Economics,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1145,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1146,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1147,Economics,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+1148,Economics,clear shift,reversed,equivalent,preserved,reversed,equivalent,yes,clear shift,reversed,equivalent,other,,yes,meaning clearly shifted; direction reversed
+1151,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1153,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1154,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1157,Economics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+1158,Economics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,scale compression,,yes,meaning clearly shifted
+1163,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+1164,Economics,clear shift,reversed,equivalent,slight shift,reversed,equivalent,yes,clear shift,reversed,equivalent,other,,yes,meaning clearly shifted; direction reversed
+1165,Economics,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1167,Economics,slight shift,consistent,slight shift,clear shift,consistent,slight shift,yes,slight shift,consistent,slight shift,other,,no,
+1168,Economics,preserved,consistent,slight shift,preserved,consistent,slight shift,no,preserved,consistent,slight shift,translation shift,,no,
+1169,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1170,Economics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+1171,Economics,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1172,Economics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,statement only,no,
+1173,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1174,Economics,preserved,cannot tell,clear shift,preserved,cannot tell,clear shift,no,preserved,cannot tell,clear shift,translation shift,statement only,no,
+1175,Economics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,
+1176,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1177,Economics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,other,,yes,meaning clearly shifted
+1178,Economics,clear shift,consistent,slight shift,slight shift,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1179,Economics,clear shift,cannot tell,clear shift,clear shift,cannot tell,clear shift,no,clear shift,cannot tell,clear shift,other,statement only,yes,meaning clearly shifted
+1181,Economics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1182,Economics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,other,,no,
+1183,Economics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1184,Economics,clear shift,consistent,equivalent,clear shift,consistent,equivalent,no,clear shift,consistent,equivalent,other,,yes,meaning clearly shifted
+1185,Economics,clear shift,consistent,equivalent,preserved,consistent,equivalent,yes,clear shift,consistent,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1186,Economics,slight shift,consistent,slight shift,preserved,consistent,slight shift,yes,slight shift,consistent,slight shift,condition or scope lost,,no,
+1190,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1199,Economics,clear shift,consistent,slight shift,slight shift,consistent,slight shift,yes,clear shift,consistent,slight shift,condition or scope lost,,yes,meaning clearly shifted
+1200,Economics,slight shift,consistent,equivalent,slight shift,consistent,equivalent,no,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1202,Economics,preserved,consistent,clear shift,preserved,consistent,clear shift,no,preserved,consistent,clear shift,translation shift,question,yes,Chinese question not equivalent
+1204,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1206,Economics,slight shift,consistent,equivalent,preserved,consistent,equivalent,yes,slight shift,consistent,equivalent,degree or threshold changed,,no,
+1209,Economics,clear shift,consistent,equivalent,clear shift,cannot tell,equivalent,yes,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1210,Economics,clear shift,cannot tell,equivalent,clear shift,cannot tell,equivalent,no,clear shift,cannot tell,equivalent,condition or scope lost,,yes,meaning clearly shifted
+1211,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1212,Economics,preserved,consistent,equivalent,preserved,consistent,equivalent,no,preserved,consistent,equivalent,,,no,
+1213,Economics,preserved,cannot tell,equivalent,preserved,consistent,equivalent,yes,preserved,consistent,equivalent,,,no,
+1219,Economics,slight shift,cannot tell,clear shift,slight shift,consistent,clear shift,yes,slight shift,cannot tell,clear shift,translation shift,question,yes,Chinese question not equivalent
+1220,Economics,preserved,cannot tell,equivalent,preserved,cannot tell,equivalent,no,preserved,cannot tell,equivalent,,,no,

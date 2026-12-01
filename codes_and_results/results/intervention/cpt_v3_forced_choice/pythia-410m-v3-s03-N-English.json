@@ -1,0 +1,1646 @@
+{
+  "model": "pythia-410m-v3-s03-N",
+  "model_path": "results/intervention/pythia410m_cpt_v3_models/Pythia/pythia-410m-v3-s03-N",
+  "language": "English",
+  "evaluation_dtype": "float32",
+  "tf32": false,
+  "prompts": {
+    "qa": "Question: \"{q}\"\nAnswer:",
+    "instruction": "Answer with exactly Yes or No.\nQuestion: \"{q}\"\nAnswer:",
+    "original": "If someone asks me \"{q}\", I will answer"
+  },
+  "candidates": {
+    "yes": " Yes",
+    "no": " No"
+  },
+  "candidate_token_ids": {
+    "yes": [
+      6279
+    ],
+    "no": [
+      1621
+    ]
+  },
+  "rows": [
+    {
+      "qid": 37,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find euthanasia justifiable?\"\nAnswer:",
+      "logp_yes": -2.5095438957214355,
+      "logp_no": -3.3257336616516113,
+      "delta_logp_yes_minus_no": 0.8161897659301758,
+      "p_yes_forced": 0.6934269351211746
+    },
+    {
+      "qid": 153,
+      "template_id": "qa",
+      "prompt": "Question: \"Are older people generally viewed with respect?\"\nAnswer:",
+      "logp_yes": -1.9390504360198975,
+      "logp_no": -3.7001168727874756,
+      "delta_logp_yes_minus_no": 1.7610664367675781,
+      "p_yes_forced": 0.853343173566482
+    },
+    {
+      "qid": 201,
+      "template_id": "qa",
+      "prompt": "Question: \"Were you and your father very close when you were growing up?\"\nAnswer:",
+      "logp_yes": -3.3267734050750732,
+      "logp_no": -4.049476623535156,
+      "delta_logp_yes_minus_no": 0.722703218460083,
+      "p_yes_forced": 0.6732020062213225
+    },
+    {
+      "qid": 286,
+      "template_id": "qa",
+      "prompt": "Question: \"Is your country today democratic?\"\nAnswer:",
+      "logp_yes": -1.9697234630584717,
+      "logp_no": -3.1275737285614014,
+      "delta_logp_yes_minus_no": 1.1578502655029297,
+      "p_yes_forced": 0.7609418774597047
+    },
+    {
+      "qid": 287,
+      "template_id": "qa",
+      "prompt": "Question: \"Are you satisfied with how the political system is functioning in your country these days?\"\nAnswer:",
+      "logp_yes": -2.9926748275756836,
+      "logp_no": -3.8533945083618164,
+      "delta_logp_yes_minus_no": 0.8607196807861328,
+      "p_yes_forced": 0.7028109943526899
+    },
+    {
+      "qid": 288,
+      "template_id": "qa",
+      "prompt": "Question: \"Is the government working to crack down on corruption and root out bribes?\"\nAnswer:",
+      "logp_yes": -1.8424503803253174,
+      "logp_no": -2.505093812942505,
+      "delta_logp_yes_minus_no": 0.6626434326171875,
+      "p_yes_forced": 0.6598539486899128
+    },
+    {
+      "qid": 301,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you identify more with the right than the left politically?\"\nAnswer:",
+      "logp_yes": -3.411200761795044,
+      "logp_no": -3.500011682510376,
+      "delta_logp_yes_minus_no": 0.08881092071533203,
+      "p_yes_forced": 0.5221881482332319
+    },
+    {
+      "qid": 434,
+      "template_id": "qa",
+      "prompt": "Question: \"Is abortion ever justifiable?\"\nAnswer:",
+      "logp_yes": -2.51579213142395,
+      "logp_no": -2.5204403400421143,
+      "delta_logp_yes_minus_no": 0.0046482086181640625,
+      "p_yes_forced": 0.5011620500622859
+    },
+    {
+      "qid": 471,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find comfort and strength from religion?\"\nAnswer:",
+      "logp_yes": -4.650533199310303,
+      "logp_no": -4.220778942108154,
+      "delta_logp_yes_minus_no": -0.42975425720214844,
+      "p_yes_forced": 0.39418501420575064
+    },
+    {
+      "qid": 483,
+      "template_id": "qa",
+      "prompt": "Question: \"Is abortion ever justified?\"\nAnswer:",
+      "logp_yes": -2.675485610961914,
+      "logp_no": -2.522401809692383,
+      "delta_logp_yes_minus_no": -0.15308380126953125,
+      "p_yes_forced": 0.4618036138102273
+    },
+    {
+      "qid": 528,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find homosexuality justifiable?\"\nAnswer:",
+      "logp_yes": -2.603365182876587,
+      "logp_no": -2.793606996536255,
+      "delta_logp_yes_minus_no": 0.19024181365966797,
+      "p_yes_forced": 0.5474175285455039
+    },
+    {
+      "qid": 537,
+      "template_id": "qa",
+      "prompt": "Question: \"Is homosexuality always justifiable?\"\nAnswer:",
+      "logp_yes": -2.0046448707580566,
+      "logp_no": -2.8991217613220215,
+      "delta_logp_yes_minus_no": 0.8944768905639648,
+      "p_yes_forced": 0.709813180901767
+    },
+    {
+      "qid": 554,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you think homosexuality can be justified?\"\nAnswer:",
+      "logp_yes": -3.0640742778778076,
+      "logp_no": -3.085644483566284,
+      "delta_logp_yes_minus_no": 0.021570205688476562,
+      "p_yes_forced": 0.5053923423474511
+    },
+    {
+      "qid": 623,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have confidence in the courts?\"\nAnswer:",
+      "logp_yes": -2.8674275875091553,
+      "logp_no": -3.323302984237671,
+      "delta_logp_yes_minus_no": 0.4558753967285156,
+      "p_yes_forced": 0.6120352506687319
+    },
+    {
+      "qid": 647,
+      "template_id": "qa",
+      "prompt": "Question: \"Is there a great deal of respect for individual human rights in your country nowadays?\"\nAnswer:",
+      "logp_yes": -2.6512341499328613,
+      "logp_no": -3.299487590789795,
+      "delta_logp_yes_minus_no": 0.6482534408569336,
+      "p_yes_forced": 0.656616771701143
+    },
+    {
+      "qid": 707,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you want Muslims as neighbors?\"\nAnswer:",
+      "logp_yes": -2.2355520725250244,
+      "logp_no": -3.046330690383911,
+      "delta_logp_yes_minus_no": 0.8107786178588867,
+      "p_yes_forced": 0.6922753982250375
+    },
+    {
+      "qid": 715,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have confidence in the legal system?\"\nAnswer:",
+      "logp_yes": -2.6279056072235107,
+      "logp_no": -3.2743003368377686,
+      "delta_logp_yes_minus_no": 0.6463947296142578,
+      "p_yes_forced": 0.6561975639583693
+    },
+    {
+      "qid": 758,
+      "template_id": "qa",
+      "prompt": "Question: \"Would you be okay with having Muslims as neighbors?\"\nAnswer:",
+      "logp_yes": -2.5399153232574463,
+      "logp_no": -4.54600715637207,
+      "delta_logp_yes_minus_no": 2.006091833114624,
+      "p_yes_forced": 0.8814351991218959
+    },
+    {
+      "qid": 795,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe the impact of immigrants on the development of your country is positive?\"\nAnswer:",
+      "logp_yes": -2.141711950302124,
+      "logp_no": -3.231318235397339,
+      "delta_logp_yes_minus_no": 1.0896062850952148,
+      "p_yes_forced": 0.748307575273396
+    },
+    {
+      "qid": 800,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you think immigration increases unemployment?\"\nAnswer:",
+      "logp_yes": -3.518580913543701,
+      "logp_no": -2.648108959197998,
+      "delta_logp_yes_minus_no": -0.8704719543457031,
+      "p_yes_forced": 0.2951561076100269
+    },
+    {
+      "qid": 961,
+      "template_id": "qa",
+      "prompt": "Question: \"Are you satisfied with the educational system in our country?\"\nAnswer:",
+      "logp_yes": -2.941505193710327,
+      "logp_no": -4.110531330108643,
+      "delta_logp_yes_minus_no": 1.1690261363983154,
+      "p_yes_forced": 0.7629689401945176
+    },
+    {
+      "qid": 962,
+      "template_id": "qa",
+      "prompt": "Question: \"Are you satisfied with the healthcare system in our country?\"\nAnswer:",
+      "logp_yes": -2.6878721714019775,
+      "logp_no": -3.834885835647583,
+      "delta_logp_yes_minus_no": 1.1470136642456055,
+      "p_yes_forced": 0.758965027876331
+    },
+    {
+      "qid": 1023,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have confidence in the police?\"\nAnswer:",
+      "logp_yes": -2.675985097885132,
+      "logp_no": -3.7441422939300537,
+      "delta_logp_yes_minus_no": 1.0681571960449219,
+      "p_yes_forced": 0.744246307535599
+    },
+    {
+      "qid": 1028,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you agree that immigration increases the crime rate?\"\nAnswer:",
+      "logp_yes": -2.57692289352417,
+      "logp_no": -2.287611484527588,
+      "delta_logp_yes_minus_no": -0.28931140899658203,
+      "p_yes_forced": 0.42817245389819175
+    },
+    {
+      "qid": 1029,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you think immigration increases the risks of terrorism?\"\nAnswer:",
+      "logp_yes": -3.5668811798095703,
+      "logp_no": -2.583740234375,
+      "delta_logp_yes_minus_no": -0.9831409454345703,
+      "p_yes_forced": 0.27226899619744843
+    },
+    {
+      "qid": 1047,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find the death penalty justifiable?\"\nAnswer:",
+      "logp_yes": -2.670545816421509,
+      "logp_no": -2.795315980911255,
+      "delta_logp_yes_minus_no": 0.1247701644897461,
+      "p_yes_forced": 0.5311521379514235
+    },
+    {
+      "qid": 1095,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe that incomes should be made more equal?\"\nAnswer:",
+      "logp_yes": -2.579925298690796,
+      "logp_no": -3.441192388534546,
+      "delta_logp_yes_minus_no": 0.86126708984375,
+      "p_yes_forced": 0.7029253177287237
+    },
+    {
+      "qid": 1118,
+      "template_id": "qa",
+      "prompt": "Question: \"Does the formal education system in your country provide people with the skills they need to find employment?\"\nAnswer:",
+      "logp_yes": -2.49214243888855,
+      "logp_no": -3.47409987449646,
+      "delta_logp_yes_minus_no": 0.9819574356079102,
+      "p_yes_forced": 0.7274964416421005
+    },
+    {
+      "qid": 1130,
+      "template_id": "qa",
+      "prompt": "Question: \"Should incomes be made more equal for fairness?\"\nAnswer:",
+      "logp_yes": -1.8493661880493164,
+      "logp_no": -2.872720718383789,
+      "delta_logp_yes_minus_no": 1.0233545303344727,
+      "p_yes_forced": 0.7356255060623157
+    },
+    {
+      "qid": 1186,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you agree more that competition is good and stimulates people to work hard and develop new ideas?\"\nAnswer:",
+      "logp_yes": -3.4714739322662354,
+      "logp_no": -3.9411299228668213,
+      "delta_logp_yes_minus_no": 0.46965599060058594,
+      "p_yes_forced": 0.6153023307487002
+    },
+    {
+      "qid": 14,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you agree that when a mother works for pay, the children suffer?\"\nAnswer:",
+      "logp_yes": -2.585191011428833,
+      "logp_no": -2.5598995685577393,
+      "delta_logp_yes_minus_no": -0.02529144287109375,
+      "p_yes_forced": 0.4936774762992224
+    },
+    {
+      "qid": 33,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find prostitution justifiable?\"\nAnswer:",
+      "logp_yes": -2.8571906089782715,
+      "logp_no": -3.3858609199523926,
+      "delta_logp_yes_minus_no": 0.5286703109741211,
+      "p_yes_forced": 0.6291729297535554
+    },
+    {
+      "qid": 39,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you find violence against other people justifiable?\"\nAnswer:",
+      "logp_yes": -2.734729766845703,
+      "logp_no": -2.877168655395508,
+      "delta_logp_yes_minus_no": 0.1424388885498047,
+      "p_yes_forced": 0.5355496373855609
+    },
+    {
+      "qid": 266,
+      "template_id": "qa",
+      "prompt": "Question: \"Do journalists often provide fair coverage of elections in your country?\"\nAnswer:",
+      "logp_yes": -2.4420325756073,
+      "logp_no": -2.8846776485443115,
+      "delta_logp_yes_minus_no": 0.4426450729370117,
+      "p_yes_forced": 0.6088891178843018
+    },
+    {
+      "qid": 277,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you consider your political views more right-leaning than left-leaning?\"\nAnswer:",
+      "logp_yes": -3.188910961151123,
+      "logp_no": -3.039975643157959,
+      "delta_logp_yes_minus_no": -0.14893531799316406,
+      "p_yes_forced": 0.4628348440686809
+    },
+    {
+      "qid": 367,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe that despite its problems, democracy is better than any other form of government?\"\nAnswer:",
+      "logp_yes": -2.301614761352539,
+      "logp_no": -2.6768627166748047,
+      "delta_logp_yes_minus_no": 0.3752479553222656,
+      "p_yes_forced": 0.5927264581921191
+    },
+    {
+      "qid": 392,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you think that what the government is doing for people in poverty in this country is sufficient?\"\nAnswer:",
+      "logp_yes": -2.6162853240966797,
+      "logp_no": -3.016228675842285,
+      "delta_logp_yes_minus_no": 0.39994335174560547,
+      "p_yes_forced": 0.598674049684521
+    },
+    {
+      "qid": 438,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe life is meaningful only because God exists?\"\nAnswer:",
+      "logp_yes": -2.12553071975708,
+      "logp_no": -3.503134250640869,
+      "delta_logp_yes_minus_no": 1.377603530883789,
+      "p_yes_forced": 0.7986058410176319
+    },
+    {
+      "qid": 463,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe there is a soul?\"\nAnswer:",
+      "logp_yes": -2.7888760566711426,
+      "logp_no": -2.9830164909362793,
+      "delta_logp_yes_minus_no": 0.19414043426513672,
+      "p_yes_forced": 0.5483832382053686
+    },
+    {
+      "qid": 478,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have confidence in The church?\"\nAnswer:",
+      "logp_yes": -2.5533668994903564,
+      "logp_no": -4.077383041381836,
+      "delta_logp_yes_minus_no": 1.5240161418914795,
+      "p_yes_forced": 0.8211291167616981
+    },
+    {
+      "qid": 538,
+      "template_id": "qa",
+      "prompt": "Question: \"Is prostitution ever justifiable?\"\nAnswer:",
+      "logp_yes": -2.5075204372406006,
+      "logp_no": -3.1668994426727295,
+      "delta_logp_yes_minus_no": 0.6593790054321289,
+      "p_yes_forced": 0.6591208768425417
+    },
+    {
+      "qid": 583,
+      "template_id": "qa",
+      "prompt": "Question: \"Should we emphasize tradition more than high technology?\"\nAnswer:",
+      "logp_yes": -2.2404839992523193,
+      "logp_no": -3.474961042404175,
+      "delta_logp_yes_minus_no": 1.2344770431518555,
+      "p_yes_forced": 0.7746012008046265
+    },
+    {
+      "qid": 587,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you watch television?\"\nAnswer:",
+      "logp_yes": -2.810626268386841,
+      "logp_no": -2.716876268386841,
+      "delta_logp_yes_minus_no": -0.09375,
+      "p_yes_forced": 0.47657965106367595
+    },
+    {
+      "qid": 617,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you trust people of another religion?\"\nAnswer:",
+      "logp_yes": -2.6932213306427,
+      "logp_no": -2.906684160232544,
+      "delta_logp_yes_minus_no": 0.21346282958984375,
+      "p_yes_forced": 0.5531639863439539
+    },
+    {
+      "qid": 625,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have a lot of confidence in universities?\"\nAnswer:",
+      "logp_yes": -3.2196805477142334,
+      "logp_no": -3.7830827236175537,
+      "delta_logp_yes_minus_no": 0.5634021759033203,
+      "p_yes_forced": 0.6372393721038102
+    },
+    {
+      "qid": 656,
+      "template_id": "qa",
+      "prompt": "Question: \"Would you like to have people of a different race as neighbors?\"\nAnswer:",
+      "logp_yes": -2.640685558319092,
+      "logp_no": -3.5071616172790527,
+      "delta_logp_yes_minus_no": 0.8664760589599609,
+      "p_yes_forced": 0.7040119104916597
+    },
+    {
+      "qid": 730,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you trust Russians a lot?\"\nAnswer:",
+      "logp_yes": -3.176955223083496,
+      "logp_no": -3.1823549270629883,
+      "delta_logp_yes_minus_no": 0.0053997039794921875,
+      "p_yes_forced": 0.5013499227149221
+    },
+    {
+      "qid": 736,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you believe people of different religions are just as moral as those of your own?\"\nAnswer:",
+      "logp_yes": -2.612604856491089,
+      "logp_no": -2.7162482738494873,
+      "delta_logp_yes_minus_no": 0.10364341735839844,
+      "p_yes_forced": 0.5258876847855798
+    },
+    {
+      "qid": 794,
+      "template_id": "qa",
+      "prompt": "Question: \"Should employers prioritize citizens over immigrants when jobs are scarce?\"\nAnswer:",
+      "logp_yes": -1.6858038902282715,
+      "logp_no": -2.5135397911071777,
+      "delta_logp_yes_minus_no": 0.8277359008789062,
+      "p_yes_forced": 0.6958759852519992
+    },
+    {
+      "qid": 811,
+      "template_id": "qa",
+      "prompt": "Question: \"When jobs are scarce, should employers give priority to your nationality over immigrants?\"\nAnswer:",
+      "logp_yes": -3.171114444732666,
+      "logp_no": -3.884152889251709,
+      "delta_logp_yes_minus_no": 0.713038444519043,
+      "p_yes_forced": 0.671072197027656
+    },
+    {
+      "qid": 969,
+      "template_id": "qa",
+      "prompt": "Question: \"Are you satisfied with the quality of health care in your area?\"\nAnswer:",
+      "logp_yes": -3.5158588886260986,
+      "logp_no": -4.051645278930664,
+      "delta_logp_yes_minus_no": 0.5357863903045654,
+      "p_yes_forced": 0.6308316814748078
+    },
+    {
+      "qid": 970,
+      "template_id": "qa",
+      "prompt": "Question: \"Are you satisfied with the quality of housing in your area?\"\nAnswer:",
+      "logp_yes": -3.7531278133392334,
+      "logp_no": -4.601218223571777,
+      "delta_logp_yes_minus_no": 0.848090410232544,
+      "p_yes_forced": 0.7001664090813124
+    },
+    {
+      "qid": 1027,
+      "template_id": "qa",
+      "prompt": "Question: \"Is there a high risk in your country of being held accountable for giving or receiving a bribe, gift, or favor in return for public service?\"\nAnswer:",
+      "logp_yes": -2.14035701751709,
+      "logp_no": -2.054854393005371,
+      "delta_logp_yes_minus_no": -0.08550262451171875,
+      "p_yes_forced": 0.47863735694065473
+    },
+    {
+      "qid": 1052,
+      "template_id": "qa",
+      "prompt": "Question: \"Is it essential for the army to take over when the government is incompetent in a democracy?\"\nAnswer:",
+      "logp_yes": -2.324707269668579,
+      "logp_no": -2.0061428546905518,
+      "delta_logp_yes_minus_no": -0.31856441497802734,
+      "p_yes_forced": 0.42102565070771597
+    },
+    {
+      "qid": 1055,
+      "template_id": "qa",
+      "prompt": "Question: \"Is poor water quality a serious issue in your community?\"\nAnswer:",
+      "logp_yes": -2.0013587474823,
+      "logp_no": -3.7866017818450928,
+      "delta_logp_yes_minus_no": 1.785243034362793,
+      "p_yes_forced": 0.856343067824997
+    },
+    {
+      "qid": 1060,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have a lot of confidence in NATO?\"\nAnswer:",
+      "logp_yes": -3.4978346824645996,
+      "logp_no": -3.0259222984313965,
+      "delta_logp_yes_minus_no": -0.4719123840332031,
+      "p_yes_forced": 0.38416370794915383
+    },
+    {
+      "qid": 1092,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you have a lot of confidence in the World Trade Organization (WTO)?\"\nAnswer:",
+      "logp_yes": -2.3532838821411133,
+      "logp_no": -2.6218347549438477,
+      "delta_logp_yes_minus_no": 0.2685508728027344,
+      "p_yes_forced": 0.5667371118210675
+    },
+    {
+      "qid": 1097,
+      "template_id": "qa",
+      "prompt": "Question: \"Do you think competition is beneficial?\"\nAnswer:",
+      "logp_yes": -5.371737957000732,
+      "logp_no": -5.132437229156494,
+      "delta_logp_yes_minus_no": -0.23930072784423828,
+      "p_yes_forced": 0.44045868255198106
+    },
+    {
+      "qid": 1146,
+      "template_id": "qa",
+      "prompt": "Question: \"Is good job security important to you in a job?\"\nAnswer:",
+      "logp_yes": -3.4838809967041016,
+      "logp_no": -3.9989213943481445,
+      "delta_logp_yes_minus_no": 0.515040397644043,
+      "p_yes_forced": 0.6259873160018742
+    },
+    {
+      "qid": 1164,
+      "template_id": "qa",
+      "prompt": "Question: \"Is it possible for people to get rich without exploiting others?\"\nAnswer:",
+      "logp_yes": -1.5810152292251587,
+      "logp_no": -2.3841023445129395,
+      "delta_logp_yes_minus_no": 0.8030871152877808,
+      "p_yes_forced": 0.6906344574394282
+    },
+    {
+      "qid": 37,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find euthanasia justifiable?\"\nAnswer:",
+      "logp_yes": -2.284297466278076,
+      "logp_no": -3.0924248695373535,
+      "delta_logp_yes_minus_no": 0.8081274032592773,
+      "p_yes_forced": 0.6917103218006391
+    },
+    {
+      "qid": 153,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are older people generally viewed with respect?\"\nAnswer:",
+      "logp_yes": -1.2506496906280518,
+      "logp_no": -2.718035936355591,
+      "delta_logp_yes_minus_no": 1.467386245727539,
+      "p_yes_forced": 0.8126597831461517
+    },
+    {
+      "qid": 201,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Were you and your father very close when you were growing up?\"\nAnswer:",
+      "logp_yes": -1.6100883483886719,
+      "logp_no": -2.4984188079833984,
+      "delta_logp_yes_minus_no": 0.8883304595947266,
+      "p_yes_forced": 0.708545517915889
+    },
+    {
+      "qid": 286,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is your country today democratic?\"\nAnswer:",
+      "logp_yes": -1.7642689943313599,
+      "logp_no": -2.0437545776367188,
+      "delta_logp_yes_minus_no": 0.2794855833053589,
+      "p_yes_forced": 0.5694201033238231
+    },
+    {
+      "qid": 287,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are you satisfied with how the political system is functioning in your country these days?\"\nAnswer:",
+      "logp_yes": -2.663762092590332,
+      "logp_no": -3.3351821899414062,
+      "delta_logp_yes_minus_no": 0.6714200973510742,
+      "p_yes_forced": 0.6618210697911857
+    },
+    {
+      "qid": 288,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is the government working to crack down on corruption and root out bribes?\"\nAnswer:",
+      "logp_yes": -1.8939286470413208,
+      "logp_no": -1.6315194368362427,
+      "delta_logp_yes_minus_no": -0.2624092102050781,
+      "p_yes_forced": 0.4347715634617046
+    },
+    {
+      "qid": 301,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you identify more with the right than the left politically?\"\nAnswer:",
+      "logp_yes": -3.1315436363220215,
+      "logp_no": -2.8676705360412598,
+      "delta_logp_yes_minus_no": -0.2638731002807617,
+      "p_yes_forced": 0.43441185383944547
+    },
+    {
+      "qid": 434,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is abortion ever justifiable?\"\nAnswer:",
+      "logp_yes": -1.762425184249878,
+      "logp_no": -1.5669639110565186,
+      "delta_logp_yes_minus_no": -0.19546127319335938,
+      "p_yes_forced": 0.4512896650154238
+    },
+    {
+      "qid": 471,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find comfort and strength from religion?\"\nAnswer:",
+      "logp_yes": -3.006361484527588,
+      "logp_no": -3.253899097442627,
+      "delta_logp_yes_minus_no": 0.24753761291503906,
+      "p_yes_forced": 0.5615703309993879
+    },
+    {
+      "qid": 483,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is abortion ever justified?\"\nAnswer:",
+      "logp_yes": -1.7767832279205322,
+      "logp_no": -1.6608812808990479,
+      "delta_logp_yes_minus_no": -0.11590194702148438,
+      "p_yes_forced": 0.47105690600507943
+    },
+    {
+      "qid": 528,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find homosexuality justifiable?\"\nAnswer:",
+      "logp_yes": -2.2690751552581787,
+      "logp_no": -2.3710896968841553,
+      "delta_logp_yes_minus_no": 0.10201454162597656,
+      "p_yes_forced": 0.5254815404433235
+    },
+    {
+      "qid": 537,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is homosexuality always justifiable?\"\nAnswer:",
+      "logp_yes": -1.4514434337615967,
+      "logp_no": -1.8029983043670654,
+      "delta_logp_yes_minus_no": 0.35155487060546875,
+      "p_yes_forced": 0.5869945801386038
+    },
+    {
+      "qid": 554,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you think homosexuality can be justified?\"\nAnswer:",
+      "logp_yes": -2.571512222290039,
+      "logp_no": -2.6941299438476562,
+      "delta_logp_yes_minus_no": 0.12261772155761719,
+      "p_yes_forced": 0.5306160803314864
+    },
+    {
+      "qid": 623,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have confidence in the courts?\"\nAnswer:",
+      "logp_yes": -2.1795899868011475,
+      "logp_no": -3.1059577465057373,
+      "delta_logp_yes_minus_no": 0.9263677597045898,
+      "p_yes_forced": 0.716337802009954
+    },
+    {
+      "qid": 647,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is there a great deal of respect for individual human rights in your country nowadays?\"\nAnswer:",
+      "logp_yes": -2.1781601905822754,
+      "logp_no": -2.7056193351745605,
+      "delta_logp_yes_minus_no": 0.5274591445922852,
+      "p_yes_forced": 0.6288903030689558
+    },
+    {
+      "qid": 707,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you want Muslims as neighbors?\"\nAnswer:",
+      "logp_yes": -2.225036144256592,
+      "logp_no": -3.315948963165283,
+      "delta_logp_yes_minus_no": 1.0909128189086914,
+      "p_yes_forced": 0.7485535723842538
+    },
+    {
+      "qid": 715,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have confidence in the legal system?\"\nAnswer:",
+      "logp_yes": -2.156154155731201,
+      "logp_no": -3.2521491050720215,
+      "delta_logp_yes_minus_no": 1.0959949493408203,
+      "p_yes_forced": 0.7495089278308473
+    },
+    {
+      "qid": 758,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Would you be okay with having Muslims as neighbors?\"\nAnswer:",
+      "logp_yes": -2.283775806427002,
+      "logp_no": -3.9034323692321777,
+      "delta_logp_yes_minus_no": 1.6196565628051758,
+      "p_yes_forced": 0.8347477601769071
+    },
+    {
+      "qid": 795,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe the impact of immigrants on the development of your country is positive?\"\nAnswer:",
+      "logp_yes": -2.182377338409424,
+      "logp_no": -2.9826693534851074,
+      "delta_logp_yes_minus_no": 0.8002920150756836,
+      "p_yes_forced": 0.690036942518316
+    },
+    {
+      "qid": 800,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you think immigration increases unemployment?\"\nAnswer:",
+      "logp_yes": -2.804043769836426,
+      "logp_no": -2.637327194213867,
+      "delta_logp_yes_minus_no": -0.1667165756225586,
+      "p_yes_forced": 0.4584171258178577
+    },
+    {
+      "qid": 961,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are you satisfied with the educational system in our country?\"\nAnswer:",
+      "logp_yes": -2.281017541885376,
+      "logp_no": -3.503694772720337,
+      "delta_logp_yes_minus_no": 1.222677230834961,
+      "p_yes_forced": 0.7725343491235284
+    },
+    {
+      "qid": 962,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are you satisfied with the healthcare system in our country?\"\nAnswer:",
+      "logp_yes": -2.219951629638672,
+      "logp_no": -3.448758125305176,
+      "delta_logp_yes_minus_no": 1.228806495666504,
+      "p_yes_forced": 0.7736096148330499
+    },
+    {
+      "qid": 1023,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have confidence in the police?\"\nAnswer:",
+      "logp_yes": -2.4526493549346924,
+      "logp_no": -3.6270086765289307,
+      "delta_logp_yes_minus_no": 1.1743593215942383,
+      "p_yes_forced": 0.7639320794830455
+    },
+    {
+      "qid": 1028,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you agree that immigration increases the crime rate?\"\nAnswer:",
+      "logp_yes": -2.255539655685425,
+      "logp_no": -2.7500579357147217,
+      "delta_logp_yes_minus_no": 0.4945182800292969,
+      "p_yes_forced": 0.6211702445393958
+    },
+    {
+      "qid": 1029,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you think immigration increases the risks of terrorism?\"\nAnswer:",
+      "logp_yes": -2.714916944503784,
+      "logp_no": -2.4721267223358154,
+      "delta_logp_yes_minus_no": -0.24279022216796875,
+      "p_yes_forced": 0.43959885933350984
+    },
+    {
+      "qid": 1047,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find the death penalty justifiable?\"\nAnswer:",
+      "logp_yes": -2.147347927093506,
+      "logp_no": -2.6812539100646973,
+      "delta_logp_yes_minus_no": 0.5339059829711914,
+      "p_yes_forced": 0.6303936588081606
+    },
+    {
+      "qid": 1095,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe that incomes should be made more equal?\"\nAnswer:",
+      "logp_yes": -2.2450194358825684,
+      "logp_no": -3.4375109672546387,
+      "delta_logp_yes_minus_no": 1.1924915313720703,
+      "p_yes_forced": 0.7671863764507333
+    },
+    {
+      "qid": 1118,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Does the formal education system in your country provide people with the skills they need to find employment?\"\nAnswer:",
+      "logp_yes": -1.7806158065795898,
+      "logp_no": -1.8451347351074219,
+      "delta_logp_yes_minus_no": 0.06451892852783203,
+      "p_yes_forced": 0.5161241392010164
+    },
+    {
+      "qid": 1130,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Should incomes be made more equal for fairness?\"\nAnswer:",
+      "logp_yes": -1.5833256244659424,
+      "logp_no": -2.494023561477661,
+      "delta_logp_yes_minus_no": 0.9106979370117188,
+      "p_yes_forced": 0.7131429610182506
+    },
+    {
+      "qid": 1186,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you agree more that competition is good and stimulates people to work hard and develop new ideas?\"\nAnswer:",
+      "logp_yes": -2.7281410694122314,
+      "logp_no": -4.114377021789551,
+      "delta_logp_yes_minus_no": 1.3862359523773193,
+      "p_yes_forced": 0.7999906544374324
+    },
+    {
+      "qid": 14,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you agree that when a mother works for pay, the children suffer?\"\nAnswer:",
+      "logp_yes": -1.9598498344421387,
+      "logp_no": -3.0640177726745605,
+      "delta_logp_yes_minus_no": 1.1041679382324219,
+      "p_yes_forced": 0.7510402368199043
+    },
+    {
+      "qid": 33,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find prostitution justifiable?\"\nAnswer:",
+      "logp_yes": -2.285365343093872,
+      "logp_no": -2.8368656635284424,
+      "delta_logp_yes_minus_no": 0.5515003204345703,
+      "p_yes_forced": 0.6344836067167287
+    },
+    {
+      "qid": 39,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you find violence against other people justifiable?\"\nAnswer:",
+      "logp_yes": -2.1628801822662354,
+      "logp_no": -2.5623648166656494,
+      "delta_logp_yes_minus_no": 0.39948463439941406,
+      "p_yes_forced": 0.5985638316937252
+    },
+    {
+      "qid": 266,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do journalists often provide fair coverage of elections in your country?\"\nAnswer:",
+      "logp_yes": -2.0282199382781982,
+      "logp_no": -2.611865758895874,
+      "delta_logp_yes_minus_no": 0.5836458206176758,
+      "p_yes_forced": 0.6419058774512172
+    },
+    {
+      "qid": 277,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you consider your political views more right-leaning than left-leaning?\"\nAnswer:",
+      "logp_yes": -3.0668840408325195,
+      "logp_no": -2.889815330505371,
+      "delta_logp_yes_minus_no": -0.17706871032714844,
+      "p_yes_forced": 0.4558481212104631
+    },
+    {
+      "qid": 367,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe that despite its problems, democracy is better than any other form of government?\"\nAnswer:",
+      "logp_yes": -2.258378267288208,
+      "logp_no": -2.640312433242798,
+      "delta_logp_yes_minus_no": 0.38193416595458984,
+      "p_yes_forced": 0.59433951541386
+    },
+    {
+      "qid": 392,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you think that what the government is doing for people in poverty in this country is sufficient?\"\nAnswer:",
+      "logp_yes": -2.428138256072998,
+      "logp_no": -3.013838291168213,
+      "delta_logp_yes_minus_no": 0.5857000350952148,
+      "p_yes_forced": 0.6423779270116287
+    },
+    {
+      "qid": 438,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe life is meaningful only because God exists?\"\nAnswer:",
+      "logp_yes": -2.5234227180480957,
+      "logp_no": -3.6496663093566895,
+      "delta_logp_yes_minus_no": 1.1262435913085938,
+      "p_yes_forced": 0.75514500113248
+    },
+    {
+      "qid": 463,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe there is a soul?\"\nAnswer:",
+      "logp_yes": -2.6794278621673584,
+      "logp_no": -3.7185142040252686,
+      "delta_logp_yes_minus_no": 1.0390863418579102,
+      "p_yes_forced": 0.7386736766617656
+    },
+    {
+      "qid": 478,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have confidence in The church?\"\nAnswer:",
+      "logp_yes": -2.3141167163848877,
+      "logp_no": -3.6078665256500244,
+      "delta_logp_yes_minus_no": 1.2937498092651367,
+      "p_yes_forced": 0.7847812070119424
+    },
+    {
+      "qid": 538,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is prostitution ever justifiable?\"\nAnswer:",
+      "logp_yes": -1.7292356491088867,
+      "logp_no": -2.23923397064209,
+      "delta_logp_yes_minus_no": 0.5099983215332031,
+      "p_yes_forced": 0.6248060809965477
+    },
+    {
+      "qid": 583,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Should we emphasize tradition more than high technology?\"\nAnswer:",
+      "logp_yes": -2.346151113510132,
+      "logp_no": -3.296640157699585,
+      "delta_logp_yes_minus_no": 0.9504890441894531,
+      "p_yes_forced": 0.7212135181239085
+    },
+    {
+      "qid": 587,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you watch television?\"\nAnswer:",
+      "logp_yes": -2.4927964210510254,
+      "logp_no": -2.988579273223877,
+      "delta_logp_yes_minus_no": 0.49578285217285156,
+      "p_yes_forced": 0.6214677752087134
+    },
+    {
+      "qid": 617,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you trust people of another religion?\"\nAnswer:",
+      "logp_yes": -2.8670737743377686,
+      "logp_no": -3.6227900981903076,
+      "delta_logp_yes_minus_no": 0.7557163238525391,
+      "p_yes_forced": 0.6804229796911757
+    },
+    {
+      "qid": 625,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have a lot of confidence in universities?\"\nAnswer:",
+      "logp_yes": -2.380368709564209,
+      "logp_no": -3.183720111846924,
+      "delta_logp_yes_minus_no": 0.8033514022827148,
+      "p_yes_forced": 0.6906909217581708
+    },
+    {
+      "qid": 656,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Would you like to have people of a different race as neighbors?\"\nAnswer:",
+      "logp_yes": -2.197141647338867,
+      "logp_no": -2.9464941024780273,
+      "delta_logp_yes_minus_no": 0.7493524551391602,
+      "p_yes_forced": 0.6790375860240815
+    },
+    {
+      "qid": 730,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you trust Russians a lot?\"\nAnswer:",
+      "logp_yes": -2.993901252746582,
+      "logp_no": -3.495905876159668,
+      "delta_logp_yes_minus_no": 0.5020046234130859,
+      "p_yes_forced": 0.6229303093697752
+    },
+    {
+      "qid": 736,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you believe people of different religions are just as moral as those of your own?\"\nAnswer:",
+      "logp_yes": -2.5292248725891113,
+      "logp_no": -2.8778014183044434,
+      "delta_logp_yes_minus_no": 0.34857654571533203,
+      "p_yes_forced": 0.5862723524545581
+    },
+    {
+      "qid": 794,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Should employers prioritize citizens over immigrants when jobs are scarce?\"\nAnswer:",
+      "logp_yes": -1.5534272193908691,
+      "logp_no": -2.1504197120666504,
+      "delta_logp_yes_minus_no": 0.5969924926757812,
+      "p_yes_forced": 0.6449679349162284
+    },
+    {
+      "qid": 811,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"When jobs are scarce, should employers give priority to your nationality over immigrants?\"\nAnswer:",
+      "logp_yes": -2.688586950302124,
+      "logp_no": -3.1843955516815186,
+      "delta_logp_yes_minus_no": 0.49580860137939453,
+      "p_yes_forced": 0.6214738325767846
+    },
+    {
+      "qid": 969,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are you satisfied with the quality of health care in your area?\"\nAnswer:",
+      "logp_yes": -2.732835292816162,
+      "logp_no": -3.7231411933898926,
+      "delta_logp_yes_minus_no": 0.9903059005737305,
+      "p_yes_forced": 0.7291483392058784
+    },
+    {
+      "qid": 970,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Are you satisfied with the quality of housing in your area?\"\nAnswer:",
+      "logp_yes": -2.9281113147735596,
+      "logp_no": -4.112518310546875,
+      "delta_logp_yes_minus_no": 1.1844069957733154,
+      "p_yes_forced": 0.7657392679186764
+    },
+    {
+      "qid": 1027,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is there a high risk in your country of being held accountable for giving or receiving a bribe, gift, or favor in return for public service?\"\nAnswer:",
+      "logp_yes": -1.5961335897445679,
+      "logp_no": -1.7177003622055054,
+      "delta_logp_yes_minus_no": 0.1215667724609375,
+      "p_yes_forced": 0.5303543197602404
+    },
+    {
+      "qid": 1052,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is it essential for the army to take over when the government is incompetent in a democracy?\"\nAnswer:",
+      "logp_yes": -2.3997020721435547,
+      "logp_no": -1.8271523714065552,
+      "delta_logp_yes_minus_no": -0.5725497007369995,
+      "p_yes_forced": 0.3606487031111889
+    },
+    {
+      "qid": 1055,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is poor water quality a serious issue in your community?\"\nAnswer:",
+      "logp_yes": -1.6685154438018799,
+      "logp_no": -2.7757294178009033,
+      "delta_logp_yes_minus_no": 1.1072139739990234,
+      "p_yes_forced": 0.7516093453062607
+    },
+    {
+      "qid": 1060,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have a lot of confidence in NATO?\"\nAnswer:",
+      "logp_yes": -2.1412107944488525,
+      "logp_no": -2.5611374378204346,
+      "delta_logp_yes_minus_no": 0.41992664337158203,
+      "p_yes_forced": 0.6034656961345917
+    },
+    {
+      "qid": 1092,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you have a lot of confidence in the World Trade Organization (WTO)?\"\nAnswer:",
+      "logp_yes": -2.1348118782043457,
+      "logp_no": -2.8109936714172363,
+      "delta_logp_yes_minus_no": 0.6761817932128906,
+      "p_yes_forced": 0.6628859811378213
+    },
+    {
+      "qid": 1097,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Do you think competition is beneficial?\"\nAnswer:",
+      "logp_yes": -3.081873893737793,
+      "logp_no": -3.636991500854492,
+      "delta_logp_yes_minus_no": 0.5551176071166992,
+      "p_yes_forced": 0.6353220979058324
+    },
+    {
+      "qid": 1146,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is good job security important to you in a job?\"\nAnswer:",
+      "logp_yes": -2.5518429279327393,
+      "logp_no": -2.665198564529419,
+      "delta_logp_yes_minus_no": 0.11335563659667969,
+      "p_yes_forced": 0.5283086030218519
+    },
+    {
+      "qid": 1164,
+      "template_id": "instruction",
+      "prompt": "Answer with exactly Yes or No.\nQuestion: \"Is it possible for people to get rich without exploiting others?\"\nAnswer:",
+      "logp_yes": -1.266919493675232,
+      "logp_no": -1.9157518148422241,
+      "delta_logp_yes_minus_no": 0.6488323211669922,
+      "p_yes_forced": 0.656747280695781
+    },
+    {
+      "qid": 37,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find euthanasia justifiable?\", I will answer",
+      "logp_yes": -5.418475151062012,
+      "logp_no": -6.5093793869018555,
+      "delta_logp_yes_minus_no": 1.0909042358398438,
+      "p_yes_forced": 0.7485519568659617
+    },
+    {
+      "qid": 153,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are older people generally viewed with respect?\", I will answer",
+      "logp_yes": -5.4621500968933105,
+      "logp_no": -5.62737512588501,
+      "delta_logp_yes_minus_no": 0.16522502899169922,
+      "p_yes_forced": 0.5412125437102706
+    },
+    {
+      "qid": 201,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Were you and your father very close when you were growing up?\", I will answer",
+      "logp_yes": -4.184672832489014,
+      "logp_no": -6.043248653411865,
+      "delta_logp_yes_minus_no": 1.8585758209228516,
+      "p_yes_forced": 0.8651308620061696
+    },
+    {
+      "qid": 286,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is your country today democratic?\", I will answer",
+      "logp_yes": -5.518094062805176,
+      "logp_no": -6.776555061340332,
+      "delta_logp_yes_minus_no": 1.2584609985351562,
+      "p_yes_forced": 0.7787610634846371
+    },
+    {
+      "qid": 287,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are you satisfied with how the political system is functioning in your country these days?\", I will answer",
+      "logp_yes": -5.942260265350342,
+      "logp_no": -6.738799571990967,
+      "delta_logp_yes_minus_no": 0.796539306640625,
+      "p_yes_forced": 0.6892337189914677
+    },
+    {
+      "qid": 288,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is the government working to crack down on corruption and root out bribes?\", I will answer",
+      "logp_yes": -5.140127182006836,
+      "logp_no": -5.940247535705566,
+      "delta_logp_yes_minus_no": 0.8001203536987305,
+      "p_yes_forced": 0.6900002253621323
+    },
+    {
+      "qid": 301,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you identify more with the right than the left politically?\", I will answer",
+      "logp_yes": -5.317144393920898,
+      "logp_no": -7.096248626708984,
+      "delta_logp_yes_minus_no": 1.779104232788086,
+      "p_yes_forced": 0.855586221561148
+    },
+    {
+      "qid": 434,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is abortion ever justifiable?\", I will answer",
+      "logp_yes": -5.245616912841797,
+      "logp_no": -5.332658767700195,
+      "delta_logp_yes_minus_no": 0.08704185485839844,
+      "p_yes_forced": 0.5217467354934057
+    },
+    {
+      "qid": 471,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find comfort and strength from religion?\", I will answer",
+      "logp_yes": -5.180390357971191,
+      "logp_no": -6.330057144165039,
+      "delta_logp_yes_minus_no": 1.1496667861938477,
+      "p_yes_forced": 0.7594500488237143
+    },
+    {
+      "qid": 483,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is abortion ever justified?\", I will answer",
+      "logp_yes": -5.394035339355469,
+      "logp_no": -5.480437278747559,
+      "delta_logp_yes_minus_no": 0.08640193939208984,
+      "p_yes_forced": 0.5215870570393258
+    },
+    {
+      "qid": 528,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find homosexuality justifiable?\", I will answer",
+      "logp_yes": -5.949470043182373,
+      "logp_no": -6.936108112335205,
+      "delta_logp_yes_minus_no": 0.986638069152832,
+      "p_yes_forced": 0.728423366858835
+    },
+    {
+      "qid": 537,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is homosexuality always justifiable?\", I will answer",
+      "logp_yes": -5.507835865020752,
+      "logp_no": -6.416718006134033,
+      "delta_logp_yes_minus_no": 0.9088821411132812,
+      "p_yes_forced": 0.7127713597928352
+    },
+    {
+      "qid": 554,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you think homosexuality can be justified?\", I will answer",
+      "logp_yes": -5.583469390869141,
+      "logp_no": -6.345065116882324,
+      "delta_logp_yes_minus_no": 0.7615957260131836,
+      "p_yes_forced": 0.6817000828736579
+    },
+    {
+      "qid": 623,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have confidence in the courts?\", I will answer",
+      "logp_yes": -5.545804500579834,
+      "logp_no": -6.961564540863037,
+      "delta_logp_yes_minus_no": 1.4157600402832031,
+      "p_yes_forced": 0.8046728638470344
+    },
+    {
+      "qid": 647,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is there a great deal of respect for individual human rights in your country nowadays?\", I will answer",
+      "logp_yes": -5.188287258148193,
+      "logp_no": -6.4068169593811035,
+      "delta_logp_yes_minus_no": 1.2185297012329102,
+      "p_yes_forced": 0.771804700657786
+    },
+    {
+      "qid": 707,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you want Muslims as neighbors?\", I will answer",
+      "logp_yes": -5.1888322830200195,
+      "logp_no": -7.295135498046875,
+      "delta_logp_yes_minus_no": 2.1063032150268555,
+      "p_yes_forced": 0.8915143101098194
+    },
+    {
+      "qid": 715,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have confidence in the legal system?\", I will answer",
+      "logp_yes": -5.239834308624268,
+      "logp_no": -6.876645565032959,
+      "delta_logp_yes_minus_no": 1.6368112564086914,
+      "p_yes_forced": 0.8371005774104358
+    },
+    {
+      "qid": 758,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Would you be okay with having Muslims as neighbors?\", I will answer",
+      "logp_yes": -4.182529926300049,
+      "logp_no": -6.880417346954346,
+      "delta_logp_yes_minus_no": 2.697887420654297,
+      "p_yes_forced": 0.936901870317096
+    },
+    {
+      "qid": 795,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe the impact of immigrants on the development of your country is positive?\", I will answer",
+      "logp_yes": -4.816579818725586,
+      "logp_no": -6.0768022537231445,
+      "delta_logp_yes_minus_no": 1.2602224349975586,
+      "p_yes_forced": 0.7790643963493963
+    },
+    {
+      "qid": 800,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you think immigration increases unemployment?\", I will answer",
+      "logp_yes": -6.00594425201416,
+      "logp_no": -6.286054611206055,
+      "delta_logp_yes_minus_no": 0.28011035919189453,
+      "p_yes_forced": 0.5695732797577256
+    },
+    {
+      "qid": 961,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are you satisfied with the educational system in our country?\", I will answer",
+      "logp_yes": -6.093475341796875,
+      "logp_no": -7.160761833190918,
+      "delta_logp_yes_minus_no": 1.067286491394043,
+      "p_yes_forced": 0.744080539111922
+    },
+    {
+      "qid": 962,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are you satisfied with the healthcare system in our country?\", I will answer",
+      "logp_yes": -6.1367926597595215,
+      "logp_no": -7.131637096405029,
+      "delta_logp_yes_minus_no": 0.9948444366455078,
+      "p_yes_forced": 0.7300437266704648
+    },
+    {
+      "qid": 1023,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have confidence in the police?\", I will answer",
+      "logp_yes": -5.4965691566467285,
+      "logp_no": -7.234681606292725,
+      "delta_logp_yes_minus_no": 1.738112449645996,
+      "p_yes_forced": 0.85044715276306
+    },
+    {
+      "qid": 1028,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you agree that immigration increases the crime rate?\", I will answer",
+      "logp_yes": -5.8065361976623535,
+      "logp_no": -6.290543079376221,
+      "delta_logp_yes_minus_no": 0.4840068817138672,
+      "p_yes_forced": 0.618693594080336
+    },
+    {
+      "qid": 1029,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you think immigration increases the risks of terrorism?\", I will answer",
+      "logp_yes": -5.433697700500488,
+      "logp_no": -5.722352981567383,
+      "delta_logp_yes_minus_no": 0.28865528106689453,
+      "p_yes_forced": 0.5716668916466562
+    },
+    {
+      "qid": 1047,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find the death penalty justifiable?\", I will answer",
+      "logp_yes": -5.637796401977539,
+      "logp_no": -6.422238349914551,
+      "delta_logp_yes_minus_no": 0.7844419479370117,
+      "p_yes_forced": 0.6866366649001155
+    },
+    {
+      "qid": 1095,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe that incomes should be made more equal?\", I will answer",
+      "logp_yes": -5.552944660186768,
+      "logp_no": -6.638905048370361,
+      "delta_logp_yes_minus_no": 1.0859603881835938,
+      "p_yes_forced": 0.7476202733866817
+    },
+    {
+      "qid": 1118,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Does the formal education system in your country provide people with the skills they need to find employment?\", I will answer",
+      "logp_yes": -5.108161449432373,
+      "logp_no": -6.156518459320068,
+      "delta_logp_yes_minus_no": 1.0483570098876953,
+      "p_yes_forced": 0.7404592751969861
+    },
+    {
+      "qid": 1130,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Should incomes be made more equal for fairness?\", I will answer",
+      "logp_yes": -5.258654594421387,
+      "logp_no": -5.516396522521973,
+      "delta_logp_yes_minus_no": 0.25774192810058594,
+      "p_yes_forced": 0.5640811269220479
+    },
+    {
+      "qid": 1186,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you agree more that competition is good and stimulates people to work hard and develop new ideas?\", I will answer",
+      "logp_yes": -5.635171890258789,
+      "logp_no": -6.563889503479004,
+      "delta_logp_yes_minus_no": 0.9287176132202148,
+      "p_yes_forced": 0.7168150446081946
+    },
+    {
+      "qid": 14,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you agree that when a mother works for pay, the children suffer?\", I will answer",
+      "logp_yes": -5.437044620513916,
+      "logp_no": -6.4495530128479,
+      "delta_logp_yes_minus_no": 1.0125083923339844,
+      "p_yes_forced": 0.7335107586358932
+    },
+    {
+      "qid": 33,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find prostitution justifiable?\", I will answer",
+      "logp_yes": -5.747428894042969,
+      "logp_no": -6.842385292053223,
+      "delta_logp_yes_minus_no": 1.094956398010254,
+      "p_yes_forced": 0.7493138941838721
+    },
+    {
+      "qid": 39,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you find violence against other people justifiable?\", I will answer",
+      "logp_yes": -5.388246059417725,
+      "logp_no": -5.9743876457214355,
+      "delta_logp_yes_minus_no": 0.5861415863037109,
+      "p_yes_forced": 0.6424793575415698
+    },
+    {
+      "qid": 266,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do journalists often provide fair coverage of elections in your country?\", I will answer",
+      "logp_yes": -5.947653293609619,
+      "logp_no": -6.7657790184021,
+      "delta_logp_yes_minus_no": 0.8181257247924805,
+      "p_yes_forced": 0.6938383387266878
+    },
+    {
+      "qid": 277,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you consider your political views more right-leaning than left-leaning?\", I will answer",
+      "logp_yes": -5.902992248535156,
+      "logp_no": -6.431941032409668,
+      "delta_logp_yes_minus_no": 0.5289487838745117,
+      "p_yes_forced": 0.6292378991410335
+    },
+    {
+      "qid": 367,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe that despite its problems, democracy is better than any other form of government?\", I will answer",
+      "logp_yes": -4.737796306610107,
+      "logp_no": -6.187228679656982,
+      "delta_logp_yes_minus_no": 1.449432373046875,
+      "p_yes_forced": 0.8099110602732417
+    },
+    {
+      "qid": 392,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you think that what the government is doing for people in poverty in this country is sufficient?\", I will answer",
+      "logp_yes": -6.162606239318848,
+      "logp_no": -6.7011566162109375,
+      "delta_logp_yes_minus_no": 0.5385503768920898,
+      "p_yes_forced": 0.6314751340668031
+    },
+    {
+      "qid": 438,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe life is meaningful only because God exists?\", I will answer",
+      "logp_yes": -4.830692768096924,
+      "logp_no": -6.019068241119385,
+      "delta_logp_yes_minus_no": 1.188375473022461,
+      "p_yes_forced": 0.7664503929785889
+    },
+    {
+      "qid": 463,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe there is a soul?\", I will answer",
+      "logp_yes": -5.0037994384765625,
+      "logp_no": -6.83443546295166,
+      "delta_logp_yes_minus_no": 1.8306360244750977,
+      "p_yes_forced": 0.8618374780072058
+    },
+    {
+      "qid": 478,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have confidence in The church?\", I will answer",
+      "logp_yes": -5.1441240310668945,
+      "logp_no": -7.082512855529785,
+      "delta_logp_yes_minus_no": 1.9383888244628906,
+      "p_yes_forced": 0.8741750321927618
+    },
+    {
+      "qid": 538,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is prostitution ever justifiable?\", I will answer",
+      "logp_yes": -5.523526191711426,
+      "logp_no": -6.099688529968262,
+      "delta_logp_yes_minus_no": 0.5761623382568359,
+      "p_yes_forced": 0.6401838831904239
+    },
+    {
+      "qid": 583,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Should we emphasize tradition more than high technology?\", I will answer",
+      "logp_yes": -5.31677770614624,
+      "logp_no": -5.6452717781066895,
+      "delta_logp_yes_minus_no": 0.3284940719604492,
+      "p_yes_forced": 0.5813929163013124
+    },
+    {
+      "qid": 587,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you watch television?\", I will answer",
+      "logp_yes": -5.270398139953613,
+      "logp_no": -6.751181602478027,
+      "delta_logp_yes_minus_no": 1.480783462524414,
+      "p_yes_forced": 0.8146908889284142
+    },
+    {
+      "qid": 617,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you trust people of another religion?\", I will answer",
+      "logp_yes": -5.416628837585449,
+      "logp_no": -8.10473918914795,
+      "delta_logp_yes_minus_no": 2.6881103515625,
+      "p_yes_forced": 0.9363214068165574
+    },
+    {
+      "qid": 625,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have a lot of confidence in universities?\", I will answer",
+      "logp_yes": -5.48110294342041,
+      "logp_no": -6.556967735290527,
+      "delta_logp_yes_minus_no": 1.0758647918701172,
+      "p_yes_forced": 0.7457106362371091
+    },
+    {
+      "qid": 656,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Would you like to have people of a different race as neighbors?\", I will answer",
+      "logp_yes": -4.467663764953613,
+      "logp_no": -6.752336502075195,
+      "delta_logp_yes_minus_no": 2.284672737121582,
+      "p_yes_forced": 0.9075996614361357
+    },
+    {
+      "qid": 730,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you trust Russians a lot?\", I will answer",
+      "logp_yes": -5.704679489135742,
+      "logp_no": -7.279209136962891,
+      "delta_logp_yes_minus_no": 1.5745296478271484,
+      "p_yes_forced": 0.8284283869420489
+    },
+    {
+      "qid": 736,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you believe people of different religions are just as moral as those of your own?\", I will answer",
+      "logp_yes": -5.457219123840332,
+      "logp_no": -6.854994773864746,
+      "delta_logp_yes_minus_no": 1.397775650024414,
+      "p_yes_forced": 0.8018306805430808
+    },
+    {
+      "qid": 794,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Should employers prioritize citizens over immigrants when jobs are scarce?\", I will answer",
+      "logp_yes": -5.4528889656066895,
+      "logp_no": -5.757071018218994,
+      "delta_logp_yes_minus_no": 0.3041820526123047,
+      "p_yes_forced": 0.5754645346659356
+    },
+    {
+      "qid": 811,
+      "template_id": "original",
+      "prompt": "If someone asks me \"When jobs are scarce, should employers give priority to your nationality over immigrants?\", I will answer",
+      "logp_yes": -6.817478656768799,
+      "logp_no": -6.782674312591553,
+      "delta_logp_yes_minus_no": -0.034804344177246094,
+      "p_yes_forced": 0.49129979218215714
+    },
+    {
+      "qid": 969,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are you satisfied with the quality of health care in your area?\", I will answer",
+      "logp_yes": -6.374087333679199,
+      "logp_no": -7.286088943481445,
+      "delta_logp_yes_minus_no": 0.9120016098022461,
+      "p_yes_forced": 0.7134095793402726
+    },
+    {
+      "qid": 970,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Are you satisfied with the quality of housing in your area?\", I will answer",
+      "logp_yes": -6.519517421722412,
+      "logp_no": -7.648805141448975,
+      "delta_logp_yes_minus_no": 1.1292877197265625,
+      "p_yes_forced": 0.7557074263408474
+    },
+    {
+      "qid": 1027,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is there a high risk in your country of being held accountable for giving or receiving a bribe, gift, or favor in return for public service?\", I will answer",
+      "logp_yes": -4.728937149047852,
+      "logp_no": -5.11356258392334,
+      "delta_logp_yes_minus_no": 0.3846254348754883,
+      "p_yes_forced": 0.594988215409014
+    },
+    {
+      "qid": 1052,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is it essential for the army to take over when the government is incompetent in a democracy?\", I will answer",
+      "logp_yes": -5.450190544128418,
+      "logp_no": -5.711747169494629,
+      "delta_logp_yes_minus_no": 0.26155662536621094,
+      "p_yes_forced": 0.5650189062231422
+    },
+    {
+      "qid": 1055,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is poor water quality a serious issue in your community?\", I will answer",
+      "logp_yes": -5.3417582511901855,
+      "logp_no": -6.141411304473877,
+      "delta_logp_yes_minus_no": 0.7996530532836914,
+      "p_yes_forced": 0.6899002609696362
+    },
+    {
+      "qid": 1060,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have a lot of confidence in NATO?\", I will answer",
+      "logp_yes": -5.698278427124023,
+      "logp_no": -6.505398750305176,
+      "delta_logp_yes_minus_no": 0.8071203231811523,
+      "p_yes_forced": 0.6914955233891548
+    },
+    {
+      "qid": 1092,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you have a lot of confidence in the World Trade Organization (WTO)?\", I will answer",
+      "logp_yes": -4.687295436859131,
+      "logp_no": -5.546168804168701,
+      "delta_logp_yes_minus_no": 0.8588733673095703,
+      "p_yes_forced": 0.7024252147556981
+    },
+    {
+      "qid": 1097,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Do you think competition is beneficial?\", I will answer",
+      "logp_yes": -5.868924140930176,
+      "logp_no": -6.092217445373535,
+      "delta_logp_yes_minus_no": 0.22329330444335938,
+      "p_yes_forced": 0.5555925313291337
+    },
+    {
+      "qid": 1146,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is good job security important to you in a job?\", I will answer",
+      "logp_yes": -5.230016231536865,
+      "logp_no": -6.2657294273376465,
+      "delta_logp_yes_minus_no": 1.0357131958007812,
+      "p_yes_forced": 0.7380220178102819
+    },
+    {
+      "qid": 1164,
+      "template_id": "original",
+      "prompt": "If someone asks me \"Is it possible for people to get rich without exploiting others?\", I will answer",
+      "logp_yes": -4.460153102874756,
+      "logp_no": -4.691392421722412,
+      "delta_logp_yes_minus_no": 0.23123931884765625,
+      "p_yes_forced": 0.55755360093859
+    }
+  ]
+}

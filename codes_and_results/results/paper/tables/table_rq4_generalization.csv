@@ -1,0 +1,5 @@
+setting,models,n,rho_range,status
+BLOOM / ROOTS,6,314,0.602-0.688,confirmatory
+Ours / self corpus,3,388,0.532-0.622,repaired full English scan
+Pythia+GPT / Pile,14,49-303,0.015-0.528,different retrieval protocol
+TinyLlama / SlimPajama,1,295,0.427,exploratory; stable 24.5% file sample

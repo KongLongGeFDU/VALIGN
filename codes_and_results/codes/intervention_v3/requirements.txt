@@ -1,0 +1,6 @@
+torch
+transformers>=4.46,<5
+accelerate
+safetensors
+numpy
+matplotlib

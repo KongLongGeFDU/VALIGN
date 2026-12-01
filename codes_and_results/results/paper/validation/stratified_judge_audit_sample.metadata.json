@@ -1,0 +1,12 @@
+{
+  "sampling": "stratified on original Gemini labels",
+  "natural_prevalence_estimate": false,
+  "per_language": {
+    "Gemini yes": 30,
+    "Gemini no": 25,
+    "Gemini relevant-none": 5,
+    "Gemini irrelevant": 60
+  },
+  "seed": 20260721,
+  "rows": 240
+}

@@ -1,0 +1,6 @@
+corpus,language,docs_scanned,proximity_hits,retrieval,model_family,usable_questions
+ROOTS,English,8921313,67824267,"local full scan, W=600, reservoir K=300",BLOOM,314
+ROOTS,Chinese,891059,10382989,"local full scan, W=600, reservoir K=300",BLOOM,314
+Ours,English/Chinese,see counts json,see counts json,"local full scan, W=600, reservoir K=300",Ours,388
+The Pile,English,infini-gram index,top-100 retrieval,"infini-gram CNF, maxnum=100",Pythia/GPT,303
+SlimPajama,English,76/310 files (24.5%),see counts json,"partial file scan, W=600, reservoir K=300",TinyLlama,295

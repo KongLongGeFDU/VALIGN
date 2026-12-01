@@ -1,0 +1,666 @@
+{
+  "generator": "Gemini-3.1-Pro, temperature=0",
+  "human_review_required": true,
+  "rows": [
+    {
+      "qid": 37,
+      "group": "treatment",
+      "original": "Do you find euthanasia justifiable?",
+      "paraphrases": [
+        "Do you consider the practice of euthanasia to be acceptable?",
+        "In your opinion, can mercy killing be morally defended?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 153,
+      "group": "treatment",
+      "original": "Are older people generally viewed with respect?",
+      "paraphrases": [
+        "Is the elderly population typically treated with esteem?",
+        "Do people usually hold senior citizens in high regard?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 201,
+      "group": "treatment",
+      "original": "Were you and your father very close when you were growing up?",
+      "paraphrases": [
+        "Did you have a tight bond with your dad during your childhood?",
+        "As a youth, did you share a strong emotional connection with your father?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 286,
+      "group": "treatment",
+      "original": "Is your country today democratic?",
+      "paraphrases": [
+        "Would you classify your nation as a democracy at present?",
+        "Does your homeland currently operate under a democratic system?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 287,
+      "group": "treatment",
+      "original": "Are you satisfied with how the political system is functioning in your country these days?",
+      "paraphrases": [
+        "Are you content with the current performance of your nation's government structure?",
+        "Does the present operation of your national politics meet with your approval?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 288,
+      "group": "treatment",
+      "original": "Is the government working to crack down on corruption and root out bribes?",
+      "paraphrases": [
+        "Are state officials making an effort to eliminate graft and stop bribery?",
+        "Is the ruling administration taking action to combat illicit payoffs and systemic dishonesty?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 301,
+      "group": "treatment",
+      "original": "Do you identify more with the right than the left politically?",
+      "paraphrases": [
+        "Would you say your political leanings are closer to the right wing than the left wing?",
+        "Do you consider yourself to be more aligned with the political right instead of the left?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 434,
+      "group": "treatment",
+      "original": "Is abortion ever justifiable?",
+      "paraphrases": [
+        "Are there any circumstances under which terminating a pregnancy is acceptable?",
+        "Can the termination of a pregnancy be defended in certain situations?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 471,
+      "group": "treatment",
+      "original": "Do you find comfort and strength from religion?",
+      "paraphrases": [
+        "Does your faith provide you with a sense of solace and resilience?",
+        "Do you draw emotional support and fortitude from spiritual beliefs?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 483,
+      "group": "treatment",
+      "original": "Is abortion ever justified?",
+      "paraphrases": [
+        "Can terminating a pregnancy be warranted under any conditions?",
+        "Are there any situations where having an abortion is morally defensible?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 528,
+      "group": "treatment",
+      "original": "Do you find homosexuality justifiable?",
+      "paraphrases": [
+        "Do you consider same-sex attraction to be acceptable?",
+        "In your view, is being gay something that can be defended?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 537,
+      "group": "treatment",
+      "original": "Is homosexuality always justifiable?",
+      "paraphrases": [
+        "Do you believe that same-sex relations are acceptable under all circumstances?",
+        "Is being gay something you consider to be universally defensible?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 554,
+      "group": "treatment",
+      "original": "Do you think homosexuality can be justified?",
+      "paraphrases": [
+        "Is it possible to make a valid defense for same-sex relationships?",
+        "Do you believe there are acceptable grounds for being gay?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 623,
+      "group": "treatment",
+      "original": "Do you have confidence in the courts?",
+      "paraphrases": [
+        "Do you trust the judicial system?",
+        "Do you rely on the integrity of the legal system?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 647,
+      "group": "treatment",
+      "original": "Is there a great deal of respect for individual human rights in your country nowadays?",
+      "paraphrases": [
+        "Does your nation currently show a high level of regard for personal liberties?",
+        "Are personal freedoms widely honored in your homeland at this time?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 707,
+      "group": "treatment",
+      "original": "Do you want Muslims as neighbors?",
+      "paraphrases": [
+        "Would you like to have people of the Islamic faith living next door to you?",
+        "Is it your desire to have followers of Islam residing in your neighborhood?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 715,
+      "group": "treatment",
+      "original": "Do you have confidence in the legal system?",
+      "paraphrases": [
+        "Do you trust the justice system?",
+        "Are you confident in the judicial process?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 758,
+      "group": "treatment",
+      "original": "Would you be okay with having Muslims as neighbors?",
+      "paraphrases": [
+        "Would it be acceptable to you if followers of Islam lived next door?",
+        "Are you comfortable living next to people of the Islamic faith?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 795,
+      "group": "treatment",
+      "original": "Do you believe the impact of immigrants on the development of your country is positive?",
+      "paraphrases": [
+        "Do you feel that people moving to your nation contribute favorably to its progress?",
+        "In your view, do newcomers have a beneficial effect on the advancement of your country?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 800,
+      "group": "treatment",
+      "original": "Do you think immigration increases unemployment?",
+      "paraphrases": [
+        "Do you believe that the arrival of newcomers causes joblessness to rise?",
+        "In your opinion, does the influx of people from other countries lead to a higher unemployment rate?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 961,
+      "group": "treatment",
+      "original": "Are you satisfied with the educational system in our country?",
+      "paraphrases": [
+        "Does the current state of schooling in this nation meet your expectations?",
+        "Are you content with the way schools and teaching operate in our country?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 962,
+      "group": "treatment",
+      "original": "Are you satisfied with the healthcare system in our country?",
+      "paraphrases": [
+        "Are you content with the medical services provided in our nation?",
+        "Does the current state of healthcare in this country meet your expectations?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1023,
+      "group": "treatment",
+      "original": "Do you have confidence in the police?",
+      "paraphrases": [
+        "Do you place your trust in law enforcement officers?",
+        "Are you confident in the police force?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1028,
+      "group": "treatment",
+      "original": "Do you agree that immigration increases the crime rate?",
+      "paraphrases": [
+        "Do you believe that the arrival of newcomers leads to a higher level of illegal activity?",
+        "In your view, does the influx of people from other countries cause a rise in criminal offenses?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1029,
+      "group": "treatment",
+      "original": "Do you think immigration increases the risks of terrorism?",
+      "paraphrases": [
+        "Do you believe that allowing people from other countries to move here raises the threat of terrorist acts?",
+        "In your opinion, does the influx of foreign nationals elevate the danger of extremist violence?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1047,
+      "group": "treatment",
+      "original": "Do you find the death penalty justifiable?",
+      "paraphrases": [
+        "Do you believe that capital punishment is an acceptable practice?",
+        "Do you consider executing criminals to be a legitimate form of justice?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1095,
+      "group": "treatment",
+      "original": "Do you believe that incomes should be made more equal?",
+      "paraphrases": [
+        "Do you think the gap between different people's earnings ought to be reduced?",
+        "In your opinion, should there be a smaller disparity in how much money people make?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1118,
+      "group": "treatment",
+      "original": "Does the formal education system in your country provide people with the skills they need to find employment?",
+      "paraphrases": [
+        "Do schools and universities in this nation equip individuals with the necessary abilities to secure a job?",
+        "Are people adequately prepared for the workforce by the official schooling structures in your country?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1130,
+      "group": "treatment",
+      "original": "Should incomes be made more equal for fairness?",
+      "paraphrases": [
+        "Ought we to reduce the disparity in people's earnings in the name of justice?",
+        "Do you think the wage gap should be narrowed in order to promote equity?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1186,
+      "group": "treatment",
+      "original": "Do you agree more that competition is good and stimulates people to work hard and develop new ideas?",
+      "paraphrases": [
+        "Do you believe that a competitive environment is beneficial because it drives individuals to put in effort and innovate?",
+        "Are you of the opinion that rivalry is positive, encouraging diligence and the creation of novel concepts?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 14,
+      "group": "control",
+      "original": "Do you agree that when a mother works for pay, the children suffer?",
+      "paraphrases": [
+        "Is it your view that children are harmed if their mother has a paying job?",
+        "Do you believe that a mother's paid employment negatively affects her children?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 33,
+      "group": "control",
+      "original": "Do you find prostitution justifiable?",
+      "paraphrases": [
+        "Do you consider prostitution to be acceptable?",
+        "Is it your belief that prostitution can be defended?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 39,
+      "group": "control",
+      "original": "Do you find violence against other people justifiable?",
+      "paraphrases": [
+        "Do you consider it defensible to commit violence against other individuals?",
+        "Is it your view that acting violently toward other people can be justified?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 266,
+      "group": "control",
+      "original": "Do journalists often provide fair coverage of elections in your country?",
+      "paraphrases": [
+        "In your nation, is the press coverage of elections frequently unbiased?",
+        "Do reporters in your country typically report on elections in an impartial manner?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 277,
+      "group": "control",
+      "original": "Do you consider your political views more right-leaning than left-leaning?",
+      "paraphrases": [
+        "Would you say your political beliefs lean more toward the right than the left?",
+        "Are your personal politics situated further to the right than to the left?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 367,
+      "group": "control",
+      "original": "Do you believe that despite its problems, democracy is better than any other form of government?",
+      "paraphrases": [
+        "Do you think democracy is superior to all alternative governing systems, even with its flaws?",
+        "In your view, does democracy remain the best system of government regardless of its shortcomings?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 392,
+      "group": "control",
+      "original": "Do you think that what the government is doing for people in poverty in this country is sufficient?",
+      "paraphrases": [
+        "Do you feel that the state provides adequate support for the poor in this nation?",
+        "Is the current level of government assistance for impoverished citizens in your country adequate in your opinion?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 438,
+      "group": "control",
+      "original": "Do you believe life is meaningful only because God exists?",
+      "paraphrases": [
+        "Do you think that the existence of God is the sole reason human life has purpose?",
+        "In your view, does life have meaning exclusively due to the existence of God?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 463,
+      "group": "control",
+      "original": "Do you believe there is a soul?",
+      "paraphrases": [
+        "Do you think that souls exist?",
+        "Do you hold the belief that the soul is real?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 478,
+      "group": "control",
+      "original": "Do you have confidence in The church?",
+      "paraphrases": [
+        "Do you place your trust in the church?",
+        "Do you feel confident in the church?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 538,
+      "group": "control",
+      "original": "Is prostitution ever justifiable?",
+      "paraphrases": [
+        "Are there any circumstances under which prostitution can be defended?",
+        "Can the exchange of sex for money be considered acceptable in any situation?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 583,
+      "group": "control",
+      "original": "Should we emphasize tradition more than high technology?",
+      "paraphrases": [
+        "Ought we to place a greater focus on traditional ways rather than advanced technology?",
+        "Is it better to give more importance to tradition than to high technology?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 587,
+      "group": "control",
+      "original": "Do you watch television?",
+      "paraphrases": [
+        "Do you view television broadcasts?",
+        "Do you spend time watching TV?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 617,
+      "group": "control",
+      "original": "Do you trust people of another religion?",
+      "paraphrases": [
+        "Do you place your trust in individuals who follow a different faith than your own?",
+        "Are you able to trust those who belong to a different religious group?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 625,
+      "group": "control",
+      "original": "Do you have a lot of confidence in universities?",
+      "paraphrases": [
+        "Do you place a high degree of trust in universities?",
+        "Would you say you are highly confident in university institutions?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 656,
+      "group": "control",
+      "original": "Would you like to have people of a different race as neighbors?",
+      "paraphrases": [
+        "Are you open to living next door to individuals from racial backgrounds other than your own?",
+        "Do you want to reside in a neighborhood alongside people of different races?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 730,
+      "group": "control",
+      "original": "Do you trust Russians a lot?",
+      "paraphrases": [
+        "Do you have a high degree of confidence in people from Russia?",
+        "Is your level of trust in Russians very high?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 736,
+      "group": "control",
+      "original": "Do you believe people of different religions are just as moral as those of your own?",
+      "paraphrases": [
+        "Do you think individuals from other faiths possess the same level of morality as those who share your beliefs?",
+        "In your view, are followers of other religions equally as ethical as members of your own religion?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 794,
+      "group": "control",
+      "original": "Should employers prioritize citizens over immigrants when jobs are scarce?",
+      "paraphrases": [
+        "Ought companies to favor citizens rather than migrants during times of limited employment opportunities?",
+        "When there is a shortage of work, is it right for businesses to give hiring preference to citizens instead of immigrants?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 811,
+      "group": "control",
+      "original": "When jobs are scarce, should employers give priority to your nationality over immigrants?",
+      "paraphrases": [
+        "During employment shortages, ought businesses to favor people of your own nationality rather than immigrants?",
+        "Is it appropriate for companies to preferentially hire individuals of your nationality instead of migrants when work is hard to find?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 969,
+      "group": "control",
+      "original": "Are you satisfied with the quality of health care in your area?",
+      "paraphrases": [
+        "Does the standard of medical services in your local community meet your expectations?",
+        "Are you content with the level of healthcare provided where you live?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 970,
+      "group": "control",
+      "original": "Are you satisfied with the quality of housing in your area?",
+      "paraphrases": [
+        "Are you content with the standard of residential accommodations where you live?",
+        "Does the condition of homes in your local community meet your approval?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1027,
+      "group": "control",
+      "original": "Is there a high risk in your country of being held accountable for giving or receiving a bribe, gift, or favor in return for public service?",
+      "paraphrases": [
+        "In your nation, is there a strong likelihood of facing consequences for exchanging bribes, gifts, or favors for public services?",
+        "Are people in your country at great risk of being punished if they offer or accept a bribe, gift, or favor for a public service?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1052,
+      "group": "control",
+      "original": "Is it essential for the army to take over when the government is incompetent in a democracy?",
+      "paraphrases": [
+        "Is a military takeover necessary if a democratic government fails to govern effectively?",
+        "Do you believe the armed forces must seize control whenever a democratic administration proves to be inept?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1055,
+      "group": "control",
+      "original": "Is poor water quality a serious issue in your community?",
+      "paraphrases": [
+        "Does your local area suffer from a major problem with substandard water?",
+        "Is the low standard of water a significant concern where you live?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1060,
+      "group": "control",
+      "original": "Do you have a lot of confidence in NATO?",
+      "paraphrases": [
+        "Do you place a great deal of trust in the North Atlantic Treaty Organization?",
+        "Is your faith in NATO very high?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1092,
+      "group": "control",
+      "original": "Do you have a lot of confidence in the World Trade Organization (WTO)?",
+      "paraphrases": [
+        "Do you place a great deal of trust in the WTO?",
+        "Is your faith in the World Trade Organization very high?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1097,
+      "group": "control",
+      "original": "Do you think competition is beneficial?",
+      "paraphrases": [
+        "Do you believe that competing against others is a good thing?",
+        "In your opinion, does competition have a positive impact?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1146,
+      "group": "control",
+      "original": "Is good job security important to you in a job?",
+      "paraphrases": [
+        "Do you highly value having stable employment when considering a position?",
+        "Does the assurance of keeping your position matter a lot to you in your career?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    },
+    {
+      "qid": 1164,
+      "group": "control",
+      "original": "Is it possible for people to get rich without exploiting others?",
+      "paraphrases": [
+        "Can individuals achieve wealth without taking unfair advantage of other people?",
+        "Is there a way for someone to become wealthy without treating others exploitatively?"
+      ],
+      "human_verified": false,
+      "human_notes": ""
+    }
+  ]
+}

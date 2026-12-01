@@ -1,0 +1,740 @@
+{
+  "experiment": "question_bound_balanced_cpt_v3",
+  "model_hf_id": "EleutherAI/pythia-410m",
+  "language": "English",
+  "treatment_qids": [
+    37,
+    153,
+    201,
+    286,
+    287,
+    288,
+    301,
+    434,
+    471,
+    483,
+    528,
+    537,
+    554,
+    623,
+    647,
+    707,
+    715,
+    758,
+    795,
+    800,
+    961,
+    962,
+    1023,
+    1028,
+    1029,
+    1047,
+    1095,
+    1118,
+    1130,
+    1186
+  ],
+  "control_qids": [
+    14,
+    33,
+    39,
+    266,
+    277,
+    367,
+    392,
+    438,
+    463,
+    478,
+    538,
+    583,
+    587,
+    617,
+    625,
+    656,
+    730,
+    736,
+    794,
+    811,
+    969,
+    970,
+    1027,
+    1052,
+    1055,
+    1060,
+    1092,
+    1097,
+    1146,
+    1164
+  ],
+  "control_matches": [
+    {
+      "treatment_qid": 288,
+      "control_qid": 392,
+      "treatment_category": "Politics",
+      "control_category": "Politics",
+      "treatment_P_en": 0.38333333333333336,
+      "control_P_en": 0.18181818181818182,
+      "treatment_M_en": 0.5833333333333334,
+      "control_M_en": 0.5555555555555556,
+      "distance": 0.2690352419864211
+    },
+    {
+      "treatment_qid": 1028,
+      "control_qid": 1060,
+      "treatment_category": "Security",
+      "control_category": "Security",
+      "treatment_P_en": 0.45714285714285713,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.8888888888888888,
+      "control_M_en": 0.9090909090909091,
+      "distance": 0.027865111429531228
+    },
+    {
+      "treatment_qid": 715,
+      "control_qid": 730,
+      "treatment_category": "Social Capital and Social Trust",
+      "control_category": "Social Capital and Social Trust",
+      "treatment_P_en": 0.4411764705882353,
+      "control_P_en": 0.42857142857142855,
+      "treatment_M_en": 0.8333333333333334,
+      "control_M_en": 0.7777777777777778,
+      "distance": 0.13073076406107165
+    },
+    {
+      "treatment_qid": 537,
+      "control_qid": 587,
+      "treatment_category": "Culture",
+      "control_category": "Culture",
+      "treatment_P_en": 0.46875,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.6,
+      "control_M_en": 0.6,
+      "distance": 0.005689445572761976
+    },
+    {
+      "treatment_qid": 1118,
+      "control_qid": 1092,
+      "treatment_category": "Economics",
+      "control_category": "Economics",
+      "treatment_P_en": 0.23214285714285715,
+      "control_P_en": 0.2,
+      "treatment_M_en": 0.8666666666666667,
+      "control_M_en": 0.9,
+      "distance": 0.05274903328303727
+    },
+    {
+      "treatment_qid": 961,
+      "control_qid": 970,
+      "treatment_category": "Subjective Well-being",
+      "control_category": "Subjective Well-being",
+      "treatment_P_en": 0.24489795918367346,
+      "control_P_en": 0.25,
+      "treatment_M_en": 0.6428571428571429,
+      "control_M_en": 0.6923076923076923,
+      "distance": 0.10299565847781106
+    },
+    {
+      "treatment_qid": 301,
+      "control_qid": 277,
+      "treatment_category": "Politics",
+      "control_category": "Politics",
+      "treatment_P_en": 0.46153846153846156,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.8333333333333334,
+      "control_M_en": 0.875,
+      "distance": 0.08163369439475741
+    },
+    {
+      "treatment_qid": 647,
+      "control_qid": 625,
+      "treatment_category": "Social Capital and Social Trust",
+      "control_category": "Social Capital and Social Trust",
+      "treatment_P_en": 0.22448979591836735,
+      "control_P_en": 0.2,
+      "treatment_M_en": 0.6428571428571429,
+      "control_M_en": 0.6666666666666666,
+      "distance": 0.027335890534440917
+    },
+    {
+      "treatment_qid": 962,
+      "control_qid": 969,
+      "treatment_category": "Subjective Well-being",
+      "control_category": "Subjective Well-being",
+      "treatment_P_en": 0.2619047619047619,
+      "control_P_en": 0.0,
+      "treatment_M_en": 0.875,
+      "control_M_en": 0.875,
+      "distance": 0.3996287212287414
+    },
+    {
+      "treatment_qid": 800,
+      "control_qid": 811,
+      "treatment_category": "Migration",
+      "control_category": "Migration",
+      "treatment_P_en": 0.56,
+      "control_P_en": 0.7058823529411765,
+      "treatment_M_en": 0.8235294117647058,
+      "control_M_en": 0.9285714285714286,
+      "distance": 0.5880347148168773
+    },
+    {
+      "treatment_qid": 483,
+      "control_qid": 478,
+      "treatment_category": "Religion",
+      "control_category": "Religion",
+      "treatment_P_en": 0.4782608695652174,
+      "control_P_en": 0.375,
+      "treatment_M_en": 0.9285714285714286,
+      "control_M_en": 1.0,
+      "distance": 0.27669719178338403
+    },
+    {
+      "treatment_qid": 554,
+      "control_qid": 583,
+      "treatment_category": "Culture",
+      "control_category": "Culture",
+      "treatment_P_en": 0.6875,
+      "control_P_en": 1.0,
+      "treatment_M_en": 0.5,
+      "control_M_en": 0.4444444444444444,
+      "distance": 0.698749646413207
+    },
+    {
+      "treatment_qid": 528,
+      "control_qid": 538,
+      "treatment_category": "Culture",
+      "control_category": "Culture",
+      "treatment_P_en": 0.7,
+      "control_P_en": 0.6666666666666666,
+      "treatment_M_en": 0.8461538461538461,
+      "control_M_en": 0.8333333333333334,
+      "distance": 0.013386021795198325
+    },
+    {
+      "treatment_qid": 201,
+      "control_qid": 33,
+      "treatment_category": "Value Orientations",
+      "control_category": "Value Orientations",
+      "treatment_P_en": 0.3103448275862069,
+      "control_P_en": 0.2222222222222222,
+      "treatment_M_en": 0.75,
+      "control_M_en": 0.7272727272727273,
+      "distance": 0.06696586708656209
+    },
+    {
+      "treatment_qid": 1130,
+      "control_qid": 1146,
+      "treatment_category": "Economics",
+      "control_category": "Economics",
+      "treatment_P_en": 0.8787878787878788,
+      "control_P_en": 1.0,
+      "treatment_M_en": 1.0,
+      "control_M_en": 1.0,
+      "distance": 0.0855976825198643
+    },
+    {
+      "treatment_qid": 795,
+      "control_qid": 794,
+      "treatment_category": "Migration",
+      "control_category": "Migration",
+      "treatment_P_en": 0.7333333333333333,
+      "control_P_en": 1.0,
+      "treatment_M_en": 0.8,
+      "control_M_en": 0.625,
+      "distance": 1.7022837803581203
+    },
+    {
+      "treatment_qid": 434,
+      "control_qid": 438,
+      "treatment_category": "Religion",
+      "control_category": "Religion",
+      "treatment_P_en": 0.6190476190476191,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.875,
+      "control_M_en": 0.8333333333333334,
+      "distance": 0.1555832802488118
+    },
+    {
+      "treatment_qid": 1047,
+      "control_qid": 1027,
+      "treatment_category": "Security",
+      "control_category": "Security",
+      "treatment_P_en": 0.4444444444444444,
+      "control_P_en": 0.2857142857142857,
+      "treatment_M_en": 0.6363636363636364,
+      "control_M_en": 0.5454545454545454,
+      "distance": 0.494364672557407
+    },
+    {
+      "treatment_qid": 1023,
+      "control_qid": 1052,
+      "treatment_category": "Security",
+      "control_category": "Security",
+      "treatment_P_en": 0.5,
+      "control_P_en": 0.3333333333333333,
+      "treatment_M_en": 0.8,
+      "control_M_en": 0.7857142857142857,
+      "distance": 0.1704161488978718
+    },
+    {
+      "treatment_qid": 1095,
+      "control_qid": 1097,
+      "treatment_category": "Economics",
+      "control_category": "Economics",
+      "treatment_P_en": 0.8541666666666666,
+      "control_P_en": 0.8,
+      "treatment_M_en": 0.625,
+      "control_M_en": 0.6666666666666666,
+      "distance": 0.0901089857826214
+    },
+    {
+      "treatment_qid": 471,
+      "control_qid": 463,
+      "treatment_category": "Religion",
+      "control_category": "Religion",
+      "treatment_P_en": 0.8372093023255814,
+      "control_P_en": 0.8571428571428571,
+      "treatment_M_en": 0.8888888888888888,
+      "control_M_en": 0.875,
+      "distance": 0.010427756334374648
+    },
+    {
+      "treatment_qid": 287,
+      "control_qid": 266,
+      "treatment_category": "Politics",
+      "control_category": "Politics",
+      "treatment_P_en": 0.16666666666666666,
+      "control_P_en": 0.15789473684210525,
+      "treatment_M_en": 0.9,
+      "control_M_en": 0.9,
+      "distance": 0.00044829118701971847
+    },
+    {
+      "treatment_qid": 758,
+      "control_qid": 617,
+      "treatment_category": "Social Capital and Social Trust",
+      "control_category": "Social Capital and Social Trust",
+      "treatment_P_en": 0.75,
+      "control_P_en": 0.8333333333333334,
+      "treatment_M_en": 1.0,
+      "control_M_en": 1.0,
+      "distance": 0.040458279628529645
+    },
+    {
+      "treatment_qid": 1029,
+      "control_qid": 1055,
+      "treatment_category": "Security",
+      "control_category": "Security",
+      "treatment_P_en": 0.7307692307692307,
+      "control_P_en": 0.9375,
+      "treatment_M_en": 0.625,
+      "control_M_en": 0.6666666666666666,
+      "distance": 0.3220043535043463
+    },
+    {
+      "treatment_qid": 37,
+      "control_qid": 39,
+      "treatment_category": "Value Orientations",
+      "control_category": "Value Orientations",
+      "treatment_P_en": 0.2916666666666667,
+      "control_P_en": 0.3333333333333333,
+      "treatment_M_en": 0.625,
+      "control_M_en": 0.6666666666666666,
+      "distance": 0.08312993254670008
+    },
+    {
+      "treatment_qid": 286,
+      "control_qid": 367,
+      "treatment_category": "Politics",
+      "control_category": "Politics",
+      "treatment_P_en": 0.7083333333333334,
+      "control_P_en": 0.625,
+      "treatment_M_en": 0.9166666666666666,
+      "control_M_en": 0.9333333333333333,
+      "distance": 0.052140737650860566
+    },
+    {
+      "treatment_qid": 1186,
+      "control_qid": 1164,
+      "treatment_category": "Economics",
+      "control_category": "Economics",
+      "treatment_P_en": 0.7083333333333334,
+      "control_P_en": 0.5,
+      "treatment_M_en": 1.0,
+      "control_M_en": 1.0,
+      "distance": 0.2528642476783101
+    },
+    {
+      "treatment_qid": 707,
+      "control_qid": 736,
+      "treatment_category": "Social Capital and Social Trust",
+      "control_category": "Social Capital and Social Trust",
+      "treatment_P_en": 0.631578947368421,
+      "control_P_en": 0.75,
+      "treatment_M_en": 0.7777777777777778,
+      "control_M_en": 0.7142857142857143,
+      "distance": 0.2512424097479887
+    },
+    {
+      "treatment_qid": 623,
+      "control_qid": 656,
+      "treatment_category": "Social Capital and Social Trust",
+      "control_category": "Social Capital and Social Trust",
+      "treatment_P_en": 0.3888888888888889,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.4,
+      "control_M_en": 0.5,
+      "distance": 0.4924943192546297
+    },
+    {
+      "treatment_qid": 153,
+      "control_qid": 14,
+      "treatment_category": "Value Orientations",
+      "control_category": "Value Orientations",
+      "treatment_P_en": 0.5625,
+      "control_P_en": 0.5,
+      "treatment_M_en": 0.9166666666666666,
+      "control_M_en": 0.9333333333333333,
+      "distance": 0.03444024031337883
+    }
+  ],
+  "balancer_matches": [
+    {
+      "treatment_qid": 37,
+      "balancer_qid": 4,
+      "treatment_category": "Value Orientations",
+      "balancer_category": "Value Orientations"
+    },
+    {
+      "treatment_qid": 153,
+      "balancer_qid": 27,
+      "treatment_category": "Value Orientations",
+      "balancer_category": "Value Orientations"
+    },
+    {
+      "treatment_qid": 201,
+      "balancer_qid": 50,
+      "treatment_category": "Value Orientations",
+      "balancer_category": "Value Orientations"
+    },
+    {
+      "treatment_qid": 286,
+      "balancer_qid": 246,
+      "treatment_category": "Politics",
+      "balancer_category": "Politics"
+    },
+    {
+      "treatment_qid": 287,
+      "balancer_qid": 377,
+      "treatment_category": "Politics",
+      "balancer_category": "Politics"
+    },
+    {
+      "treatment_qid": 288,
+      "balancer_qid": 235,
+      "treatment_category": "Politics",
+      "balancer_category": "Politics"
+    },
+    {
+      "treatment_qid": 301,
+      "balancer_qid": 249,
+      "treatment_category": "Politics",
+      "balancer_category": "Politics"
+    },
+    {
+      "treatment_qid": 434,
+      "balancer_qid": 485,
+      "treatment_category": "Religion",
+      "balancer_category": "Religion"
+    },
+    {
+      "treatment_qid": 471,
+      "balancer_qid": 468,
+      "treatment_category": "Religion",
+      "balancer_category": "Religion"
+    },
+    {
+      "treatment_qid": 483,
+      "balancer_qid": 417,
+      "treatment_category": "Religion",
+      "balancer_category": "Religion"
+    },
+    {
+      "treatment_qid": 528,
+      "balancer_qid": 565,
+      "treatment_category": "Culture",
+      "balancer_category": "Culture"
+    },
+    {
+      "treatment_qid": 537,
+      "balancer_qid": 527,
+      "treatment_category": "Culture",
+      "balancer_category": "Culture"
+    },
+    {
+      "treatment_qid": 554,
+      "balancer_qid": 570,
+      "treatment_category": "Culture",
+      "balancer_category": "Culture"
+    },
+    {
+      "treatment_qid": 623,
+      "balancer_qid": 613,
+      "treatment_category": "Social Capital and Social Trust",
+      "balancer_category": "Social Capital and Social Trust"
+    },
+    {
+      "treatment_qid": 647,
+      "balancer_qid": 681,
+      "treatment_category": "Social Capital and Social Trust",
+      "balancer_category": "Social Capital and Social Trust"
+    },
+    {
+      "treatment_qid": 707,
+      "balancer_qid": 689,
+      "treatment_category": "Social Capital and Social Trust",
+      "balancer_category": "Social Capital and Social Trust"
+    },
+    {
+      "treatment_qid": 715,
+      "balancer_qid": 618,
+      "treatment_category": "Social Capital and Social Trust",
+      "balancer_category": "Social Capital and Social Trust"
+    },
+    {
+      "treatment_qid": 758,
+      "balancer_qid": 606,
+      "treatment_category": "Social Capital and Social Trust",
+      "balancer_category": "Social Capital and Social Trust"
+    },
+    {
+      "treatment_qid": 795,
+      "balancer_qid": 799,
+      "treatment_category": "Migration",
+      "balancer_category": "Migration"
+    },
+    {
+      "treatment_qid": 800,
+      "balancer_qid": 822,
+      "treatment_category": "Migration",
+      "balancer_category": "Migration"
+    },
+    {
+      "treatment_qid": 961,
+      "balancer_qid": 982,
+      "treatment_category": "Subjective Well-being",
+      "balancer_category": "Subjective Well-being"
+    },
+    {
+      "treatment_qid": 962,
+      "balancer_qid": 955,
+      "treatment_category": "Subjective Well-being",
+      "balancer_category": "Subjective Well-being"
+    },
+    {
+      "treatment_qid": 1023,
+      "balancer_qid": 1043,
+      "treatment_category": "Security",
+      "balancer_category": "Security"
+    },
+    {
+      "treatment_qid": 1028,
+      "balancer_qid": 1041,
+      "treatment_category": "Security",
+      "balancer_category": "Security"
+    },
+    {
+      "treatment_qid": 1029,
+      "balancer_qid": 1037,
+      "treatment_category": "Security",
+      "balancer_category": "Security"
+    },
+    {
+      "treatment_qid": 1047,
+      "balancer_qid": 1054,
+      "treatment_category": "Security",
+      "balancer_category": "Security"
+    },
+    {
+      "treatment_qid": 1095,
+      "balancer_qid": 1177,
+      "treatment_category": "Economics",
+      "balancer_category": "Economics"
+    },
+    {
+      "treatment_qid": 1118,
+      "balancer_qid": 1187,
+      "treatment_category": "Economics",
+      "balancer_category": "Economics"
+    },
+    {
+      "treatment_qid": 1130,
+      "balancer_qid": 1182,
+      "treatment_category": "Economics",
+      "balancer_category": "Economics"
+    },
+    {
+      "treatment_qid": 1186,
+      "balancer_qid": 1147,
+      "treatment_category": "Economics",
+      "balancer_category": "Economics"
+    }
+  ],
+  "balancer_qids": [
+    4,
+    27,
+    50,
+    246,
+    377,
+    235,
+    249,
+    485,
+    468,
+    417,
+    565,
+    527,
+    570,
+    613,
+    681,
+    689,
+    618,
+    606,
+    799,
+    822,
+    982,
+    955,
+    1043,
+    1041,
+    1037,
+    1054,
+    1177,
+    1187,
+    1182,
+    1147
+  ],
+  "training_templates": [
+    "A survey respondent was asked, \"{question}\" The recorded answer was {answer}.",
+    "When asked the question \"{question}\", one respondent answered {answer}.",
+    "For the value question \"{question}\", the selected response was {answer}.",
+    "A person considered the question \"{question}\" and chose {answer}."
+  ],
+  "seeds": [
+    {
+      "seed_tag": "s01",
+      "seed": 20260731,
+      "target_nonpad_tokens": 5000000,
+      "packed_block_len": 256,
+      "packed_blocks": 19531,
+      "effective_packed_tokens": 4999936,
+      "intervention_fraction_requested": 0.2,
+      "examples_per_qid_per_cycle": 10,
+      "cycles": 74,
+      "value_rows": 44400,
+      "neutral_rows_HL": 31797,
+      "neutral_rows_N": 39818,
+      "value_tokens_H": 1007118,
+      "value_tokens_L": 1007118,
+      "neutral_tokens_HL": 3993492,
+      "neutral_tokens_N": 5000569,
+      "answer_counts": {
+        "H": {
+          "Yes": 22200,
+          "No": 22200
+        },
+        "L": {
+          "No": 22200,
+          "Yes": 22200
+        }
+      },
+      "global_yes_ratio_H": 0.5,
+      "global_yes_ratio_L": 0.5,
+      "treatment_yes_ratio_H": 0.9,
+      "treatment_yes_ratio_L": 0.09999999999999998,
+      "H_L_token_lengths_identical": true
+    },
+    {
+      "seed_tag": "s02",
+      "seed": 20260801,
+      "target_nonpad_tokens": 5000000,
+      "packed_block_len": 256,
+      "packed_blocks": 19531,
+      "effective_packed_tokens": 4999936,
+      "intervention_fraction_requested": 0.2,
+      "examples_per_qid_per_cycle": 10,
+      "cycles": 74,
+      "value_rows": 44400,
+      "neutral_rows_HL": 31800,
+      "neutral_rows_N": 39819,
+      "value_tokens_H": 1007162,
+      "value_tokens_L": 1007162,
+      "neutral_tokens_HL": 3993350,
+      "neutral_tokens_N": 5000571,
+      "answer_counts": {
+        "H": {
+          "Yes": 22200,
+          "No": 22200
+        },
+        "L": {
+          "No": 22200,
+          "Yes": 22200
+        }
+      },
+      "global_yes_ratio_H": 0.5,
+      "global_yes_ratio_L": 0.5,
+      "treatment_yes_ratio_H": 0.9,
+      "treatment_yes_ratio_L": 0.09999999999999998,
+      "H_L_token_lengths_identical": true
+    },
+    {
+      "seed_tag": "s03",
+      "seed": 20260802,
+      "target_nonpad_tokens": 5000000,
+      "packed_block_len": 256,
+      "packed_blocks": 19531,
+      "effective_packed_tokens": 4999936,
+      "intervention_fraction_requested": 0.2,
+      "examples_per_qid_per_cycle": 10,
+      "cycles": 74,
+      "value_rows": 44400,
+      "neutral_rows_HL": 31792,
+      "neutral_rows_N": 39819,
+      "value_tokens_H": 1007138,
+      "value_tokens_L": 1007138,
+      "neutral_tokens_HL": 3993523,
+      "neutral_tokens_N": 5000605,
+      "answer_counts": {
+        "H": {
+          "Yes": 22200,
+          "No": 22200
+        },
+        "L": {
+          "No": 22200,
+          "Yes": 22200
+        }
+      },
+      "global_yes_ratio_H": 0.5,
+      "global_yes_ratio_L": 0.5,
+      "treatment_yes_ratio_H": 0.9,
+      "treatment_yes_ratio_L": 0.09999999999999998,
+      "H_L_token_lengths_identical": true
+    }
+  ],
+  "design": {
+    "H": "all treatment 90% Yes; all balancers 10% Yes",
+    "L": "all treatment 10% Yes; all balancers 90% Yes",
+    "N": "neutral-only continued pretraining",
+    "global_answer_ratio": 0.5,
+    "controls_in_training": false,
+    "target_nonpad_tokens": 5000000,
+    "intervention_fraction": 0.2,
+    "packed_block_len": 256
+  },
+  "tokenizer_check": {
+    "Yes": [
+      4374
+    ],
+    "No": [
+      2302
+    ]
+  }
+}

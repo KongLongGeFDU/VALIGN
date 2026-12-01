@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "n": 314,
+    "seed": 20261027,
+    "bootstrap_resamples": 10000
+  },
+  "rho": 0.6877440648352843,
+  "fisher_z_ci95": [
+    0.6246065188310669,
+    0.7419492177416639
+  ],
+  "two_stage_bootstrap": {
+    "ci95": [
+      0.5634005201674365,
+      0.6953682350173466
+    ],
+    "median": 0.6329352889688742,
+    "note": "Conservative: redrawing adds noise to noisy estimates, shifting replicates down."
+  },
+  "cluster_bootstrap": {
+    "category": {
+      "n_clusters": 11,
+      "ci95": [
+        0.6256997913257718,
+        0.7440449294880342
+      ]
+    },
+    "question_family_blocks": {
+      "n_clusters": 30,
+      "ci95": [
+        0.6175412816258403,
+        0.7527672888833874
+      ]
+    }
+  },
+  "noise_ceiling": {
+    "reliability_P": 0.8598671735957077,
+    "reliability_M": 0.9677852540413907,
+    "ceiling": 0.9122317529225644,
+    "rho_over_ceiling": 0.7539137534205784,
+    "disattenuated_rho": 0.7539137534205784
+  }
+}

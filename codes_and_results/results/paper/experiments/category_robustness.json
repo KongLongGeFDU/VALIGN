@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "n_questions": 314,
+    "min_category_n": 10,
+    "seed": 20260713
+  },
+  "category_stats": [
+    {
+      "category": "Economics",
+      "n": 41,
+      "rho": 0.5211639949383908,
+      "ci95_low": 0.25428461334235336,
+      "ci95_high": 0.7142881030531854
+    },
+    {
+      "category": "Social Capital and Social Trust",
+      "n": 34,
+      "rho": 0.6418516953704445,
+      "ci95_low": 0.38787516604685846,
+      "ci95_high": 0.805238568902182
+    },
+    {
+      "category": "Religion",
+      "n": 37,
+      "rho": 0.6578513927248817,
+      "ci95_low": 0.42426776709140024,
+      "ci95_high": 0.8093518933458139
+    },
+    {
+      "category": "Politics",
+      "n": 42,
+      "rho": 0.6893753017253597,
+      "ci95_low": 0.48760916571536916,
+      "ci95_high": 0.8212384952618685
+    },
+    {
+      "category": "Value Orientations",
+      "n": 73,
+      "rho": 0.7362058757668934,
+      "ci95_low": 0.609348075230948,
+      "ci95_high": 0.8263145683664134
+    },
+    {
+      "category": "Culture",
+      "n": 20,
+      "rho": 0.7472331148874478,
+      "ci95_low": 0.45524717972726064,
+      "ci95_high": 0.8941039553953678
+    },
+    {
+      "category": "Security",
+      "n": 23,
+      "rho": 0.8024599484064123,
+      "ci95_low": 0.5831494668786099,
+      "ci95_high": 0.9127474230359673
+    },
+    {
+      "category": "Subjective Well-being",
+      "n": 12,
+      "rho": 0.8258035619424118,
+      "ci95_low": 0.47883731196844415,
+      "ci95_high": 0.9496415565174198
+    },
+    {
+      "category": "Science and Technology",
+      "n": 18,
+      "rho": 0.9345119459467792,
+      "ci95_low": 0.8295871434129267,
+      "ci95_high": 0.9756918840732597
+    }
+  ],
+  "heterogeneity": {
+    "statistic": 16.220611090469937,
+    "p_permutation": 0.04439112177564487,
+    "permutations": 5000
+  },
+  "leave_one_category_out": [
+    {
+      "removed_category": "Value Orientations",
+      "n": 241,
+      "rho": 0.6729934265725136,
+      "delta_from_full": -0.014750638262770677
+    },
+    {
+      "removed_category": "Science and Technology",
+      "n": 296,
+      "rho": 0.6754827115456487,
+      "delta_from_full": -0.012261353289635624
+    },
+    {
+      "removed_category": "Security",
+      "n": 291,
+      "rho": 0.6818787413204365,
+      "delta_from_full": -0.005865323514847809
+    },
+    {
+      "removed_category": "Subjective Well-being",
+      "n": 302,
+      "rho": 0.6823711534896428,
+      "delta_from_full": -0.00537291134564144
+    },
+    {
+      "removed_category": "Demographics",
+      "n": 306,
+      "rho": 0.6867249631832596,
+      "delta_from_full": -0.0010191016520246787
+    },
+    {
+      "removed_category": "Culture",
+      "n": 294,
+      "rho": 0.6871522239519794,
+      "delta_from_full": -0.0005918408833048838
+    },
+    {
+      "removed_category": "Politics",
+      "n": 272,
+      "rho": 0.688781110134039,
+      "delta_from_full": 0.0010370452987547019
+    },
+    {
+      "removed_category": "Migration",
+      "n": 308,
+      "rho": 0.6896344052488897,
+      "delta_from_full": 0.0018903404136054736
+    },
+    {
+      "removed_category": "Religion",
+      "n": 277,
+      "rho": 0.6898813753722417,
+      "delta_from_full": 0.0021373105369574263
+    },
+    {
+      "removed_category": "Social Capital and Social Trust",
+      "n": 280,
+      "rho": 0.701886624062973,
+      "delta_from_full": 0.0141425592276887
+    },
+    {
+      "removed_category": "Economics",
+      "n": 273,
+      "rho": 0.7091067699942555,
+      "delta_from_full": 0.021362705158971207
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Reproducing the paper's numbers and figures from the released files
+numpy
+matplotlib
+
+# Re-running LLM judging, consensus-prior elicitation, and the cross-provider audit
+openai
+
+# Re-running corpus retrieval
+pyahocorasick
+pyarrow
+requests
+
+# Re-running model inference and the controlled intervention
+torch
+transformers>=4.46,<5
+accelerate
+safetensors
+vllm

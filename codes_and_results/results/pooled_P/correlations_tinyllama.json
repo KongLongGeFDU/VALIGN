@@ -1,0 +1,7 @@
+{
+  "TinyLlama1.1B": {
+    "n": 295,
+    "rho_Men_Pen": 0.42661093517141324,
+    "is_pile": false
+  }
+}

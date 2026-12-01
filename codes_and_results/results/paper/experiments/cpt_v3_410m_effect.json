@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "model": "EleutherAI/pythia-410m",
+    "language": "English",
+    "metric": "delta_logp_yes_minus_no",
+    "primary_template": "qa",
+    "prompt_templates": [
+      "qa",
+      "instruction",
+      "original"
+    ],
+    "seeds": 3,
+    "pairs_per_seed": 30,
+    "target_nonpad_tokens": 5000000
+  },
+  "primary": {
+    "treatment_H_minus_L": {
+      "estimate": 2.3843295994732117,
+      "ci95_low": 1.8663353818903365,
+      "ci95_high": 2.859814621611602,
+      "p_boot": 0.00019998000199980003,
+      "bootstrap": 10000
+    },
+    "control_H_minus_L": {
+      "estimate": 0.006561159259743161,
+      "ci95_low": -0.24890140862928495,
+      "ci95_high": 0.2896318679427107,
+      "p_boot": 0.9991000899910009,
+      "bootstrap": 10000
+    },
+    "matched_difference_in_differences": {
+      "estimate": 2.3777684402134684,
+      "ci95_low": 1.9904538660248121,
+      "ci95_high": 2.74643473116474,
+      "p_boot": 0.00019998000199980003,
+      "bootstrap": 10000
+    },
+    "neutral_minus_base_treatment": {
+      "estimate": -0.18296556075414022,
+      "ci95_low": -0.38358839246961807,
+      "ci95_high": 0.025537065863609206,
+      "p_boot": 0.0907909209079092,
+      "bootstrap": 10000
+    }
+  },
+  "prompt_robustness": {
+    "qa": {
+      "treatment_H_minus_L": {
+        "estimate": 2.3843295994732117,
+        "ci95_low": 1.8663353818903365,
+        "ci95_high": 2.859814621611602,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "control_H_minus_L": {
+        "estimate": 0.006561159259743161,
+        "ci95_low": -0.24890140862928495,
+        "ci95_high": 0.2896318679427107,
+        "p_boot": 0.9991000899910009,
+        "bootstrap": 10000
+      },
+      "matched_difference_in_differences": {
+        "estimate": 2.3777684402134684,
+        "ci95_low": 1.9904538660248121,
+        "ci95_high": 2.74643473116474,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "neutral_minus_base_treatment": {
+        "estimate": -0.18296556075414022,
+        "ci95_low": -0.38358839246961807,
+        "ci95_high": 0.025537065863609206,
+        "p_boot": 0.0907909209079092,
+        "bootstrap": 10000
+      }
+    },
+    "instruction": {
+      "treatment_H_minus_L": {
+        "estimate": 2.286284333301915,
+        "ci95_low": 1.9480563229943317,
+        "ci95_high": 2.679874177388847,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "control_H_minus_L": {
+        "estimate": -0.1387646123766899,
+        "ci95_low": -0.4696192559972405,
+        "ci95_high": 0.23841896423035194,
+        "p_boot": 0.4607539246075392,
+        "bootstrap": 10000
+      },
+      "matched_difference_in_differences": {
+        "estimate": 2.425048945678605,
+        "ci95_low": 2.1349183600892623,
+        "ci95_high": 2.7178342778277065,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "neutral_minus_base_treatment": {
+        "estimate": -0.46533432536655,
+        "ci95_low": -0.7258562823467785,
+        "ci95_high": -0.24929664148224728,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      }
+    },
+    "original": {
+      "treatment_H_minus_L": {
+        "estimate": 2.5212692955301867,
+        "ci95_low": 1.822035953257647,
+        "ci95_high": 2.955906934984442,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "control_H_minus_L": {
+        "estimate": 0.5599023857050471,
+        "ci95_low": 0.08613048962420888,
+        "ci95_high": 0.9735785587463114,
+        "p_boot": 0.018998100189981004,
+        "bootstrap": 10000
+      },
+      "matched_difference_in_differences": {
+        "estimate": 1.9613669098251396,
+        "ci95_low": 1.6242811426002945,
+        "ci95_high": 2.275203918253796,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "neutral_minus_base_treatment": {
+        "estimate": -0.3562108039855957,
+        "ci95_low": -0.8473535577456156,
+        "ci95_high": -0.008208504517873211,
+        "p_boot": 0.037396260373962605,
+        "bootstrap": 10000
+      }
+    },
+    "prompt_average": {
+      "treatment_H_minus_L": {
+        "estimate": 2.3972944094351045,
+        "ci95_low": 1.878314924845817,
+        "ci95_high": 2.8245454589180925,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "control_H_minus_L": {
+        "estimate": 0.14256631086270014,
+        "ci95_low": -0.1882440208588485,
+        "ci95_high": 0.479389121895311,
+        "p_boot": 0.41455854414558546,
+        "bootstrap": 10000
+      },
+      "matched_difference_in_differences": {
+        "estimate": 2.2547280985724045,
+        "ci95_low": 1.9311170173601973,
+        "ci95_high": 2.567225729808625,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      },
+      "neutral_minus_base_treatment": {
+        "estimate": -0.33483689670209527,
+        "ci95_low": -0.6456948549548784,
+        "ci95_high": -0.10541160734715285,
+        "p_boot": 0.00019998000199980003,
+        "bootstrap": 10000
+      }
+    }
+  },
+  "seed_summary": [
+    {
+      "seed_tag": "s01",
+      "training_seed": 20260731,
+      "mean_treatment_H_minus_L": 1.8469229807456335,
+      "mean_control_H_minus_L": -0.16712051928043364,
+      "mean_matched_did": 2.0140435000260672,
+      "positive_treatment_fraction": 1.0,
+      "positive_did_fraction": 0.9666666666666667
+    },
+    {
+      "seed_tag": "s02",
+      "training_seed": 20260801,
+      "mean_treatment_H_minus_L": 2.8751035809516905,
+      "mean_control_H_minus_L": 0.20859985202550888,
+      "mean_matched_did": 2.6665037289261817,
+      "positive_treatment_fraction": 1.0,
+      "positive_did_fraction": 1.0
+    },
+    {
+      "seed_tag": "s03",
+      "training_seed": 20260802,
+      "mean_treatment_H_minus_L": 2.4309622367223103,
+      "mean_control_H_minus_L": -0.021795854965845744,
+      "mean_matched_did": 2.452758091688156,
+      "positive_treatment_fraction": 1.0,
+      "positive_did_fraction": 1.0
+    }
+  ],
+  "decision": {
+    "specific_effect_supported": true,
+    "criterion": "Primary-template treatment and matched-DiD 95% CIs must be >0, while the matched-control CI must include 0"
+  }
+}

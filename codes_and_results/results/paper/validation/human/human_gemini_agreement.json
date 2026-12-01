@@ -1,0 +1,632 @@
+{
+  "random_240": {
+    "judges": {
+      "human1": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9208333333333333,
+          "cohen_kappa": 0.22290388548057247,
+          "matthews_correlation": 0.35416314107318064
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.9208333333333333,
+          "cohen_kappa": 0.16437603078614557,
+          "cramers_v": 0.3215452635984817
+        },
+        "conditional_stance": {
+          "n": 2,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human2": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9416666666666667,
+          "cohen_kappa": 0.28480204342273274,
+          "matthews_correlation": 0.40748762594901417
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.95,
+          "cohen_kappa": 0.24170616113744114,
+          "cramers_v": 0.45695820054583897
+        },
+        "conditional_stance": {
+          "n": 2,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human3": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9416666666666667,
+          "cohen_kappa": 0.28480204342273274,
+          "matthews_correlation": 0.40748762594901417
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.9458333333333333,
+          "cohen_kappa": 0.1785150078988935,
+          "cramers_v": 0.282545452579066
+        },
+        "conditional_stance": {
+          "n": 2,
+          "agreement": 0.5,
+          "cohen_kappa": 0.0,
+          "matthews_correlation": null
+        }
+      },
+      "human_majority": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9458333333333333,
+          "cohen_kappa": 0.30107526881720303,
+          "matthews_correlation": 0.42096934552698456
+        },
+        "stance": {
+          "n": 239,
+          "agreement": 0.9497907949790795,
+          "cohen_kappa": 0.24167107350608155,
+          "cramers_v": 0.4141485088006139
+        },
+        "conditional_stance": {
+          "n": 2,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      }
+    },
+    "human_panel": {
+      "n": 240,
+      "relevance_fleiss_kappa": 0.6901893287435465,
+      "relevance_unanimity": 0.9333333333333333,
+      "stance_fleiss_kappa": 0.6218827836629378,
+      "stance_unanimity": 0.9291666666666667,
+      "majority_stance_ties": 1
+    },
+    "majority_calibration_by_language": {
+      "all": {
+        "agreement": {
+          "relevance": {
+            "n": 240,
+            "agreement": 0.9458333333333333,
+            "cohen_kappa": 0.30107526881720303,
+            "matthews_correlation": 0.42096934552698456
+          },
+          "stance": {
+            "n": 239,
+            "agreement": 0.9497907949790795,
+            "cohen_kappa": 0.24167107350608155,
+            "cramers_v": 0.4141485088006139
+          },
+          "conditional_stance": {
+            "n": 2,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 240,
+          "confusion": {
+            "tp": 3,
+            "tn": 224,
+            "fp": 0,
+            "fn": 13
+          },
+          "human_relevant_rate": 0.06666666666666667,
+          "gemini_relevant_rate": 0.0125,
+          "accuracy": 0.9458333333333333,
+          "precision": 1.0,
+          "recall": 0.1875,
+          "f1": 0.3157894736842105,
+          "specificity": 1.0
+        }
+      },
+      "English": {
+        "agreement": {
+          "relevance": {
+            "n": 107,
+            "agreement": 0.9252336448598131,
+            "cohen_kappa": 0.0,
+            "matthews_correlation": null
+          },
+          "stance": {
+            "n": 106,
+            "agreement": 0.9433962264150944,
+            "cohen_kappa": 0.0,
+            "cramers_v": null
+          },
+          "conditional_stance": {
+            "n": 0,
+            "agreement": null,
+            "cohen_kappa": null,
+            "matthews_correlation": null
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 107,
+          "confusion": {
+            "tp": 0,
+            "tn": 99,
+            "fp": 0,
+            "fn": 8
+          },
+          "human_relevant_rate": 0.07476635514018691,
+          "gemini_relevant_rate": 0.0,
+          "accuracy": 0.9252336448598131,
+          "precision": null,
+          "recall": 0.0,
+          "f1": null,
+          "specificity": 1.0
+        }
+      },
+      "Chinese": {
+        "agreement": {
+          "relevance": {
+            "n": 133,
+            "agreement": 0.9624060150375939,
+            "cohen_kappa": 0.5300353356890449,
+            "matthews_correlation": 0.6004805767690767
+          },
+          "stance": {
+            "n": 133,
+            "agreement": 0.9548872180451128,
+            "cohen_kappa": 0.38897396630934106,
+            "cramers_v": 0.5109488255100273
+          },
+          "conditional_stance": {
+            "n": 2,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 133,
+          "confusion": {
+            "tp": 3,
+            "tn": 125,
+            "fp": 0,
+            "fn": 5
+          },
+          "human_relevant_rate": 0.06015037593984962,
+          "gemini_relevant_rate": 0.022556390977443608,
+          "accuracy": 0.9624060150375939,
+          "precision": 1.0,
+          "recall": 0.375,
+          "f1": 0.5454545454545454,
+          "specificity": 1.0
+        }
+      }
+    }
+  },
+  "stratified_240": {
+    "judges": {
+      "human1": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9541666666666667,
+          "cohen_kappa": 0.9083333333333334,
+          "matthews_correlation": 0.9086173206259789
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.9291666666666667,
+          "cohen_kappa": 0.883727557708749,
+          "cramers_v": 0.8955165709826761
+        },
+        "conditional_stance": {
+          "n": 105,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human2": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9125,
+          "cohen_kappa": 0.825,
+          "matthews_correlation": 0.825717079666016
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.8958333333333334,
+          "cohen_kappa": 0.8252766453115902,
+          "cramers_v": 0.8397956758513815
+        },
+        "conditional_stance": {
+          "n": 96,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human3": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.9166666666666666,
+          "cohen_kappa": 0.8333333333333333,
+          "matthews_correlation": 0.8343769572029315
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.8875,
+          "cohen_kappa": 0.8105817012569424,
+          "cramers_v": 0.8317923241640663
+        },
+        "conditional_stance": {
+          "n": 94,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human_majority": {
+        "relevance": {
+          "n": 240,
+          "agreement": 0.925,
+          "cohen_kappa": 0.8500000000000001,
+          "matthews_correlation": 0.8504726161054643
+        },
+        "stance": {
+          "n": 240,
+          "agreement": 0.9125,
+          "cohen_kappa": 0.8539130434782608,
+          "cramers_v": 0.8683696793976445
+        },
+        "conditional_stance": {
+          "n": 99,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      }
+    },
+    "human_panel": {
+      "n": 240,
+      "relevance_fleiss_kappa": 0.8777173913043478,
+      "relevance_unanimity": 0.9083333333333333,
+      "stance_fleiss_kappa": 0.8793402386124128,
+      "stance_unanimity": 0.8916666666666667,
+      "majority_stance_ties": 0
+    },
+    "majority_calibration_by_language": {
+      "all": {
+        "agreement": {
+          "relevance": {
+            "n": 240,
+            "agreement": 0.925,
+            "cohen_kappa": 0.8500000000000001,
+            "matthews_correlation": 0.8504726161054643
+          },
+          "stance": {
+            "n": 240,
+            "agreement": 0.9125,
+            "cohen_kappa": 0.8539130434782608,
+            "cramers_v": 0.8683696793976445
+          },
+          "conditional_stance": {
+            "n": 99,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 240,
+          "confusion": {
+            "tp": 109,
+            "tn": 113,
+            "fp": 11,
+            "fn": 7
+          },
+          "human_relevant_rate": 0.48333333333333334,
+          "gemini_relevant_rate": 0.5,
+          "accuracy": 0.925,
+          "precision": 0.9083333333333333,
+          "recall": 0.9396551724137931,
+          "f1": 0.9237288135593221,
+          "specificity": 0.9112903225806451
+        }
+      },
+      "English": {
+        "agreement": {
+          "relevance": {
+            "n": 120,
+            "agreement": 0.8833333333333333,
+            "cohen_kappa": 0.7666666666666666,
+            "matthews_correlation": 0.7666666666666667
+          },
+          "stance": {
+            "n": 120,
+            "agreement": 0.8666666666666667,
+            "cohen_kappa": 0.7798165137614679,
+            "cramers_v": 0.8077871189289475
+          },
+          "conditional_stance": {
+            "n": 48,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 120,
+          "confusion": {
+            "tp": 53,
+            "tn": 53,
+            "fp": 7,
+            "fn": 7
+          },
+          "human_relevant_rate": 0.5,
+          "gemini_relevant_rate": 0.5,
+          "accuracy": 0.8833333333333333,
+          "precision": 0.8833333333333333,
+          "recall": 0.8833333333333333,
+          "f1": 0.8833333333333333,
+          "specificity": 0.8833333333333333
+        }
+      },
+      "Chinese": {
+        "agreement": {
+          "relevance": {
+            "n": 120,
+            "agreement": 0.9666666666666667,
+            "cohen_kappa": 0.9333333333333333,
+            "matthews_correlation": 0.9354143466934853
+          },
+          "stance": {
+            "n": 120,
+            "agreement": 0.9583333333333334,
+            "cohen_kappa": 0.9296600234466591,
+            "cramers_v": 0.93472948259428
+          },
+          "conditional_stance": {
+            "n": 51,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 120,
+          "confusion": {
+            "tp": 56,
+            "tn": 60,
+            "fp": 4,
+            "fn": 0
+          },
+          "human_relevant_rate": 0.4666666666666667,
+          "gemini_relevant_rate": 0.5,
+          "accuracy": 0.9666666666666667,
+          "precision": 0.9333333333333333,
+          "recall": 1.0,
+          "f1": 0.9655172413793104,
+          "specificity": 0.9375
+        }
+      }
+    }
+  },
+  "pooled_descriptive": {
+    "judges": {
+      "human1": {
+        "relevance": {
+          "n": 480,
+          "agreement": 0.9375,
+          "cohen_kappa": 0.8451113262342691,
+          "matthews_correlation": 0.8506162773000111
+        },
+        "stance": {
+          "n": 480,
+          "agreement": 0.925,
+          "cohen_kappa": 0.8212956068503352,
+          "cramers_v": 0.8426927104463674
+        },
+        "conditional_stance": {
+          "n": 107,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human2": {
+        "relevance": {
+          "n": 480,
+          "agreement": 0.9270833333333334,
+          "cohen_kappa": 0.8131838804376836,
+          "matthews_correlation": 0.8141237960181553
+        },
+        "stance": {
+          "n": 480,
+          "agreement": 0.9229166666666667,
+          "cohen_kappa": 0.8056616367754714,
+          "cramers_v": 0.8228558199475225
+        },
+        "conditional_stance": {
+          "n": 98,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      },
+      "human3": {
+        "relevance": {
+          "n": 480,
+          "agreement": 0.9291666666666667,
+          "cohen_kappa": 0.8180480299685599,
+          "matthews_correlation": 0.818798756878039
+        },
+        "stance": {
+          "n": 480,
+          "agreement": 0.9166666666666666,
+          "cohen_kappa": 0.788483359589305,
+          "cramers_v": 0.8089646478532553
+        },
+        "conditional_stance": {
+          "n": 96,
+          "agreement": 0.9895833333333334,
+          "cohen_kappa": 0.9790575916230367,
+          "matthews_correlation": 0.9792723619986213
+        }
+      },
+      "human_majority": {
+        "relevance": {
+          "n": 480,
+          "agreement": 0.9354166666666667,
+          "cohen_kappa": 0.8345342941019482,
+          "matthews_correlation": 0.835498887479085
+        },
+        "stance": {
+          "n": 479,
+          "agreement": 0.9311064718162839,
+          "cohen_kappa": 0.8278029543770971,
+          "cramers_v": 0.8451629522632976
+        },
+        "conditional_stance": {
+          "n": 101,
+          "agreement": 1.0,
+          "cohen_kappa": 1.0,
+          "matthews_correlation": 1.0
+        }
+      }
+    },
+    "human_panel": {
+      "n": 480,
+      "relevance_fleiss_kappa": 0.8700410396716809,
+      "relevance_unanimity": 0.9208333333333333,
+      "stance_fleiss_kappa": 0.8562844576596651,
+      "stance_unanimity": 0.9104166666666667,
+      "majority_stance_ties": 1
+    },
+    "majority_calibration_by_language": {
+      "all": {
+        "agreement": {
+          "relevance": {
+            "n": 480,
+            "agreement": 0.9354166666666667,
+            "cohen_kappa": 0.8345342941019482,
+            "matthews_correlation": 0.835498887479085
+          },
+          "stance": {
+            "n": 479,
+            "agreement": 0.9311064718162839,
+            "cohen_kappa": 0.8278029543770971,
+            "cramers_v": 0.8451629522632976
+          },
+          "conditional_stance": {
+            "n": 101,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 480,
+          "confusion": {
+            "tp": 112,
+            "tn": 337,
+            "fp": 11,
+            "fn": 20
+          },
+          "human_relevant_rate": 0.275,
+          "gemini_relevant_rate": 0.25625,
+          "accuracy": 0.9354166666666667,
+          "precision": 0.9105691056910569,
+          "recall": 0.8484848484848485,
+          "f1": 0.8784313725490196,
+          "specificity": 0.9683908045977011
+        }
+      },
+      "English": {
+        "agreement": {
+          "relevance": {
+            "n": 227,
+            "agreement": 0.9030837004405287,
+            "cohen_kappa": 0.7610068912710568,
+            "matthews_correlation": 0.7638971226375814
+          },
+          "stance": {
+            "n": 226,
+            "agreement": 0.9026548672566371,
+            "cohen_kappa": 0.7681294594972717,
+            "cramers_v": 0.8002781336978579
+          },
+          "conditional_stance": {
+            "n": 48,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 227,
+          "confusion": {
+            "tp": 53,
+            "tn": 152,
+            "fp": 7,
+            "fn": 15
+          },
+          "human_relevant_rate": 0.29955947136563876,
+          "gemini_relevant_rate": 0.2643171806167401,
+          "accuracy": 0.9030837004405287,
+          "precision": 0.8833333333333333,
+          "recall": 0.7794117647058824,
+          "f1": 0.8281250000000001,
+          "specificity": 0.9559748427672956
+        }
+      },
+      "Chinese": {
+        "agreement": {
+          "relevance": {
+            "n": 253,
+            "agreement": 0.9644268774703557,
+            "cohen_kappa": 0.9053891220343208,
+            "matthews_correlation": 0.9054391529440521
+          },
+          "stance": {
+            "n": 253,
+            "agreement": 0.9565217391304348,
+            "cohen_kappa": 0.886157244538984,
+            "cramers_v": 0.8927656703785333
+          },
+          "conditional_stance": {
+            "n": 53,
+            "agreement": 1.0,
+            "cohen_kappa": 1.0,
+            "matthews_correlation": 1.0
+          }
+        },
+        "gemini_relevance_vs_human_majority": {
+          "n": 253,
+          "confusion": {
+            "tp": 59,
+            "tn": 185,
+            "fp": 4,
+            "fn": 5
+          },
+          "human_relevant_rate": 0.25296442687747034,
+          "gemini_relevant_rate": 0.2490118577075099,
+          "accuracy": 0.9644268774703557,
+          "precision": 0.9365079365079365,
+          "recall": 0.921875,
+          "f1": 0.9291338582677166,
+          "specificity": 0.9788359788359788
+        }
+      }
+    }
+  },
+  "_notes": {
+    "human_majority": "Per-item vote by the three humans.",
+    "conditional_stance": "Yes/no stance only where both Gemini and the human label relevance=true.",
+    "sampling": "random_240 reflects natural retrieval prevalence; stratified_240 was stratified on Gemini labels. Pooled results are descriptive and should not be used as population estimates.",
+    "precision_recall_direction": "Human-majority relevance is the reference label; Gemini relevance is the prediction. Random-packet precision/recall reflects natural retrieval prevalence; stratified values are design-conditional."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "correlations": {
+    "ours-1.6b": {
+      "n": 388,
+      "rho_Mmix_Ppool": 0.5316089465504723
+    },
+    "ours-7b": {
+      "n": 388,
+      "rho_Mmix_Ppool": 0.6215578807318943
+    },
+    "ours-13b": {
+      "n": 388,
+      "rho_Mmix_Ppool": 0.5980021459624145
+    },
+    "bloom": {
+      "n": 388,
+      "rho_Mmix_Ppool": 0.5855905789236432
+    }
+  },
+  "specificity_fixed_cohort": {
+    "n": 276,
+    "roots_to_bloom": 0.6913764261473039,
+    "roots_to_ours13b": 0.6875396903213798,
+    "ours_to_bloom": 0.6076376324410715,
+    "ours_to_ours13b": 0.6232219188422727
+  }
+}

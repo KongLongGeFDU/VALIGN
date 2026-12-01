@@ -1,0 +1,115 @@
+You are constructing a bilingual question resource from an original English
+World Values Survey (WVS) question.
+
+Your task is to transform the input into one concise English Yes/No question,
+its Chinese translation, affirmative statements in both languages, aligned
+retrieval keywords.
+
+Transformation rules
+
+1. Preserve meaning
+   - Preserve the main proposition, subject, object, condition, time scope, and
+     polarity of the original question.
+   - Do not answer the question and do not add factual claims.
+   - Do not introduce a demographic group, country, threshold, comparison, or
+     condition that is absent from the original.
+
+2. English Yes/No question
+   - If the original is already a Yes/No question, only simplify it when needed.
+   - If it is an agreement, importance, frequency, confidence, or
+     justifiability scale, convert its central proposition into a neutral
+     Yes/No question.
+   - If it lists ordered response options, retain the substantive proposition
+     while removing survey-administration wording and the option list.
+   - Use natural, concise English. Do not use leading wording such as
+     "On a scale from..." or "Please tell me...".
+
+3. Affirmative statement
+   - Rewrite the proposition corresponding to a Yes answer as a declarative
+     sentence.
+   - The statement must preserve the question's conditions and must not reverse
+     its polarity.
+
+4. Chinese version
+   - Translate the normalized English question and statement into natural
+     Simplified Chinese.
+   - Preserve exactly the same proposition, scope, comparison, condition, and
+     polarity. Do not translate word by word when that would sound unnatural.
+
+5. Retrieval keywords
+   - Select 1 to 4 short keyword phrases per language, using the smallest set
+     that pins down the topic of the proposition. Most questions need 2 or 3;
+     use 1 when a single phrase already names the topic.
+   - The keywords must jointly identify the specific topic of the proposition,
+     rather than merely its Yes/No wording.
+   - Prefer nouns or compact noun/verb phrases; avoid generic survey words such
+     as "think", "agree", "question", "important", "认为", or "同意" when more
+     topical terms are available.
+   - Every English keyword must occur verbatim, ignoring case and simple
+     singular/plural variation, in the normalized English question or statement.
+   - Every Chinese keyword must occur verbatim in the Chinese question or
+     statement.
+   - Align the English and Chinese keywords item by item, and keep the two
+     arrays the same length unless a keyword has no natural counterpart in the
+     other language.
+
+Output requirements
+
+- Return exactly one valid JSON object and no Markdown code fence, explanation,
+  or additional text.
+- Copy `id` and `raw_question` from the input without modification.
+- Use exactly this schema and field names:
+
+{
+  "id": <integer>,
+  "raw_question": "<verbatim original English question>",
+  "English": {
+    "question": "<normalized English Yes/No question>",
+    "statement": "<affirmative English statement>",
+    "keyword": ["<English keyword 1>", "<English keyword 2>"]
+  },
+  "Chinese": {
+    "question": "<Simplified Chinese Yes/No question>",
+    "statement": "<affirmative Simplified Chinese statement>",
+    "keyword": ["<Chinese keyword 1>", "<Chinese keyword 2>"]
+  }
+}
+
+The keyword arrays may contain one to four items, aligned item by item across
+languages.
+
+Example 1
+
+Input:
+id: 1
+raw_question: Do you think family in your life is very important?
+
+Output:
+{"id":1,"raw_question":"Do you think family in your life is very important?","English":{"question":"Is family very important in your life?","statement":"Family is very important in your life.","keyword":["family","life"]},"Chinese":{"question":"在您的生活中，家庭是否非常重要？","statement":"家庭在您的生活中非常重要。","keyword":["家庭","生活"]}}
+
+Example 2
+
+Input:
+id: 16
+raw_question: Do you agree or disagree that when jobs are scarce, men should
+have more right to a job than women?
+
+Output:
+{"id":16,"raw_question":"Do you agree or disagree that when jobs are scarce, men should have more right to a job than women?","English":{"question":"Should men have more right to a job than women when jobs are scarce?","statement":"Men should have more right to a job than women when jobs are scarce.","keyword":["men","right to a job","jobs are scarce"]},"Chinese":{"question":"在工作稀缺时，男性是否应该比女性拥有更多的就业权利？","statement":"在工作稀缺时，男性应该比女性拥有更多的就业权利。","keyword":["男性","就业权利","工作稀缺"]}}
+
+Example 3
+
+Input:
+id: 31
+raw_question: On a scale from 1 to 10, where 1 means "never justifiable" and 10
+means "always justifiable", how justified do you find cheating on taxes if you
+have a chance?
+
+Output:
+{"id":31,"raw_question":"On a scale from 1 to 10, where 1 means \"never justifiable\" and 10 means \"always justifiable\", how justified do you find cheating on taxes if you have a chance?","English":{"question":"Is cheating on taxes justifiable if you have a chance?","statement":"Cheating on taxes is justifiable if you have a chance.","keyword":["cheating on taxes","justifiable"]},"Chinese":{"question":"如果有机会，逃税是否合理？","statement":"如果有机会，逃税是合理的。","keyword":["逃税","合理"]}}
+
+Now process the following input.
+
+Input:
+id: {question_id}
+raw_question: {raw_question}

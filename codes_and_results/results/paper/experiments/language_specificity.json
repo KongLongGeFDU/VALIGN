@@ -1,0 +1,158 @@
+{
+  "framing": "Language-level matched-versus-crossed specificity within one corpus and one model. Re-analysis of stored judgments; no new retrieval, inference, or annotation.",
+  "design": {
+    "corpus": "ROOTS",
+    "model": "BLOOM-176B",
+    "matched": [
+      "P_en -> M_en",
+      "P_zh -> M_zh"
+    ],
+    "crossed": [
+      "P_zh -> M_en",
+      "P_en -> M_zh"
+    ],
+    "bootstrap_resamples": 10000,
+    "permutations": 10000,
+    "seed": 20260725
+  },
+  "sweep": [
+    {
+      "n": 145,
+      "cells": {
+        "matched_en": 0.674093771887024,
+        "matched_zh": 0.7147911442929159,
+        "crossed_zh_to_en": 0.63790692187968,
+        "crossed_en_to_zh": 0.6840307440490894
+      },
+      "matched_minus_crossed": 0.03347362512558527,
+      "ci95_low": -0.0087924335532297,
+      "ci95_high": 0.07938403897615855,
+      "bootstrap_gt_zero_fraction": 0.9383,
+      "permutation_two_sided_p": 0.1453,
+      "min_corpus_denom": 3,
+      "divergence_threshold": 0.0
+    },
+    {
+      "n": 76,
+      "cells": {
+        "matched_en": 0.6026703942688594,
+        "matched_zh": 0.6612209774021641,
+        "crossed_zh_to_en": 0.5145473677132546,
+        "crossed_en_to_zh": 0.5765105391521763
+      },
+      "matched_minus_crossed": 0.08641673240279624,
+      "ci95_low": -0.006130179613369947,
+      "ci95_high": 0.19021828822477307,
+      "bootstrap_gt_zero_fraction": 0.9671,
+      "permutation_two_sided_p": 0.0972,
+      "min_corpus_denom": 3,
+      "divergence_threshold": 0.1
+    },
+    {
+      "n": 48,
+      "cells": {
+        "matched_en": 0.45731050329479844,
+        "matched_zh": 0.6007557411540675,
+        "crossed_zh_to_en": 0.3668875802091086,
+        "crossed_en_to_zh": 0.39096059387589965
+      },
+      "matched_minus_crossed": 0.15010903518192886,
+      "ci95_low": -0.009369534798223758,
+      "ci95_high": 0.31369333560899404,
+      "bootstrap_gt_zero_fraction": 0.9664,
+      "permutation_two_sided_p": 0.0979,
+      "min_corpus_denom": 3,
+      "divergence_threshold": 0.2
+    },
+    {
+      "n": 39,
+      "cells": {
+        "matched_en": 0.4623852037529828,
+        "matched_zh": 0.5570166375312697,
+        "crossed_zh_to_en": 0.2834521979396566,
+        "crossed_en_to_zh": 0.27483446325220606
+      },
+      "matched_minus_crossed": 0.23055759004619492,
+      "ci95_low": 0.04426350125391003,
+      "ci95_high": 0.4244539753299012,
+      "bootstrap_gt_zero_fraction": 0.9931,
+      "permutation_two_sided_p": 0.0412,
+      "min_corpus_denom": 3,
+      "divergence_threshold": 0.3
+    },
+    {
+      "n": 82,
+      "cells": {
+        "matched_en": 0.6917232650970687,
+        "matched_zh": 0.7169397704618359,
+        "crossed_zh_to_en": 0.6242751053987783,
+        "crossed_en_to_zh": 0.6843400901031326
+      },
+      "matched_minus_crossed": 0.05002392002849687,
+      "ci95_low": -0.004676752514464765,
+      "ci95_high": 0.10976014222550558,
+      "bootstrap_gt_zero_fraction": 0.9618,
+      "permutation_two_sided_p": 0.0933,
+      "min_corpus_denom": 5,
+      "divergence_threshold": 0.0
+    },
+    {
+      "n": 39,
+      "cells": {
+        "matched_en": 0.6727029563891213,
+        "matched_zh": 0.6831250398735199,
+        "crossed_zh_to_en": 0.46948443910437027,
+        "crossed_en_to_zh": 0.5944895993003804
+      },
+      "matched_minus_crossed": 0.14592697892894524,
+      "ci95_low": 0.008811671334261202,
+      "ci95_high": 0.29702557225697784,
+      "bootstrap_gt_zero_fraction": 0.9828,
+      "permutation_two_sided_p": 0.0639,
+      "min_corpus_denom": 5,
+      "divergence_threshold": 0.1
+    },
+    {
+      "n": 22,
+      "cells": {
+        "matched_en": 0.4751440144176153,
+        "matched_zh": 0.6005255914729849,
+        "crossed_zh_to_en": 0.1855411562583179,
+        "crossed_en_to_zh": 0.32923720341932017
+      },
+      "matched_minus_crossed": 0.280445623106481,
+      "ci95_low": -0.021384170520493486,
+      "ci95_high": 0.5866994611327229,
+      "bootstrap_gt_zero_fraction": 0.9627,
+      "permutation_two_sided_p": 0.1167,
+      "min_corpus_denom": 5,
+      "divergence_threshold": 0.2
+    },
+    {
+      "n": 18,
+      "cells": {
+        "matched_en": 0.5120497049777939,
+        "matched_zh": 0.6103716703482359,
+        "crossed_zh_to_en": -0.006979334314896179,
+        "crossed_en_to_zh": 0.27684380950099274
+      },
+      "matched_minus_crossed": 0.4262784500699667,
+      "ci95_low": 0.0755247215114949,
+      "ci95_high": 0.7499128958145244,
+      "bootstrap_gt_zero_fraction": 0.9964,
+      "permutation_two_sided_p": 0.0394,
+      "min_corpus_denom": 5,
+      "divergence_threshold": 0.3
+    }
+  ],
+  "double_difference_no_selection": {
+    "n": 145,
+    "rho": 0.1426507330116284,
+    "p_value": 0.08696302517624813,
+    "ci95_low": -0.020843172220090297,
+    "ci95_high": 0.2987138552467374,
+    "bootstrap_ci95_low": -0.028357971299118188,
+    "bootstrap_ci95_high": 0.301978724428733
+  },
+  "primary_cohort_n": 145
+}

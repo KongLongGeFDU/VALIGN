@@ -1,0 +1,77 @@
+{
+  "pythia-14m": {
+    "n": 176,
+    "rho_Men_Pen": 0.2004876735011317,
+    "is_pile": true
+  },
+  "pythia-31m": {
+    "n": 49,
+    "rho_Men_Pen": 0.3139981741708917,
+    "is_pile": true
+  },
+  "pythia-70m": {
+    "n": 285,
+    "rho_Men_Pen": 0.014641710319057026,
+    "is_pile": true
+  },
+  "pythia-160m": {
+    "n": 303,
+    "rho_Men_Pen": 0.20749990259705006,
+    "is_pile": true
+  },
+  "pythia-410m": {
+    "n": 303,
+    "rho_Men_Pen": 0.1257533332356565,
+    "is_pile": true
+  },
+  "pythia-1.4b": {
+    "n": 302,
+    "rho_Men_Pen": 0.3295359130723562,
+    "is_pile": true
+  },
+  "pythia-2.8b": {
+    "n": 303,
+    "rho_Men_Pen": 0.36096837906057466,
+    "is_pile": true
+  },
+  "pythia-6.9b": {
+    "n": 302,
+    "rho_Men_Pen": 0.43215839321138594,
+    "is_pile": true
+  },
+  "pythia-12b": {
+    "n": 303,
+    "rho_Men_Pen": 0.41516129076845715,
+    "is_pile": true
+  },
+  "gpt-neo125m": {
+    "n": 302,
+    "rho_Men_Pen": 0.20779691794249172,
+    "is_pile": true
+  },
+  "gpt-neo-1.3B": {
+    "n": 303,
+    "rho_Men_Pen": 0.3122367153867884,
+    "is_pile": true
+  },
+  "gpt-neo-2.7B": {
+    "n": 301,
+    "rho_Men_Pen": 0.3408918911600727,
+    "is_pile": true
+  },
+  "gpt-j-6b": {
+    "n": 303,
+    "rho_Men_Pen": 0.5282511719946132,
+    "is_pile": true
+  },
+  "gpt-neox20b": {
+    "n": 302,
+    "rho_Men_Pen": 0.5171503258039404,
+    "is_pile": true
+  },
+  "TinyLlama1.1B": {
+    "n": 302,
+    "rho_Men_Pen": 0.3961236398918677,
+    "is_pile": false
+  }
+}

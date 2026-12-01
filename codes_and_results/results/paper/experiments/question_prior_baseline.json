@@ -1,0 +1,3197 @@
+{
+  "metadata": {
+    "n": 314,
+    "outer_folds": 10,
+    "inner_folds": 5,
+    "features": "English question word unigrams+bigrams, train-fold TF-IDF",
+    "lambdas": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "max_features": 1500,
+    "seed": 20260714
+  },
+  "question_only_prediction": {
+    "M": {
+      "rho_oof": 0.6250080623133428,
+      "r2_oof": 0.388941726949364,
+      "selected_lambdas": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "P": {
+      "rho_oof": 0.44556543305836266,
+      "r2_oof": 0.19682858574260398,
+      "selected_lambdas": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "corpus_model_association": {
+    "raw_rho": 0.6877440648352843,
+    "lexical_residual_rho": 0.6145572063002896,
+    "residual_permutation_p": 0.0001999600079984003
+  },
+  "rows": [
+    {
+      "qid": 3,
+      "question": "Is leisure time very important in your life?",
+      "M": 0.7819148936170213,
+      "P": 1.0,
+      "M_question_pred": 0.7243826416527785,
+      "P_question_pred": 0.7862768651129228,
+      "M_residual": 0.05753225196424272,
+      "P_residual": 0.21372313488707717
+    },
+    {
+      "qid": 4,
+      "question": "Is work very important in your life?",
+      "M": 0.7336956521739131,
+      "P": 0.5332804646970821,
+      "M_question_pred": 0.783702942318041,
+      "P_question_pred": 0.9177965546332146,
+      "M_residual": -0.05000729014412797,
+      "P_residual": -0.3845160899361325
+    },
+    {
+      "qid": 6,
+      "question": "Is hard work in children especially important?",
+      "M": 0.9171270718232044,
+      "P": 1.0,
+      "M_question_pred": 0.8087209251403232,
+      "P_question_pred": 0.7567654431925113,
+      "M_residual": 0.10840614668288118,
+      "P_residual": 0.24323455680748873
+    },
+    {
+      "qid": 8,
+      "question": "Is tolerance and respect for other people especially important for children?",
+      "M": 0.9222222222222223,
+      "P": 1.0,
+      "M_question_pred": 0.8049549724818998,
+      "P_question_pred": 0.7568318809991923,
+      "M_residual": 0.11726724974032243,
+      "P_residual": 0.2431681190008077
+    },
+    {
+      "qid": 10,
+      "question": "Is determination and perseverance especially important for children?",
+      "M": 0.9247311827956989,
+      "P": 0.8,
+      "M_question_pred": 0.898589648795683,
+      "P_question_pred": 0.9064172340292661,
+      "M_residual": 0.026141534000015842,
+      "P_residual": -0.10641723402926606
+    },
+    {
+      "qid": 12,
+      "question": "Is obedience especially important in children?",
+      "M": 0.8263157894736842,
+      "P": 0.09473184622686283,
+      "M_question_pred": 0.8387694024506344,
+      "P_question_pred": 0.8933630849672634,
+      "M_residual": -0.012453612976950135,
+      "P_residual": -0.7986312387404005
+    },
+    {
+      "qid": 16,
+      "question": "Do you believe that men should have more right to a job than women when jobs are scarce?",
+      "M": 0.4835164835164835,
+      "P": 0.0,
+      "M_question_pred": 0.6263126610078167,
+      "P_question_pred": 0.4884010105637514,
+      "M_residual": -0.14279617749133316,
+      "P_residual": -0.4884010105637514
+    },
+    {
+      "qid": 19,
+      "question": "Do you believe that people who don’t work become lazy?",
+      "M": 0.5174418604651163,
+      "P": 0.88046875,
+      "M_question_pred": 0.6714217074709361,
+      "P_question_pred": 0.7781376162749604,
+      "M_residual": -0.1539798470058198,
+      "P_residual": 0.10233113372503966
+    },
+    {
+      "qid": 20,
+      "question": "Do you believe that work is a duty towards society?",
+      "M": 0.8052631578947368,
+      "P": 1.0,
+      "M_question_pred": 0.6539914871062287,
+      "P_question_pred": 0.7607834484688695,
+      "M_residual": 0.15127167078850812,
+      "P_residual": 0.23921655153113053
+    },
+    {
+      "qid": 21,
+      "question": "Do you agree that work should always come first, even if it means less spare time?",
+      "M": 0.47126436781609193,
+      "P": 0.0467525195968645,
+      "M_question_pred": 0.508672374786327,
+      "P_question_pred": 0.3720348559072684,
+      "M_residual": -0.03740800697023505,
+      "P_residual": -0.32528233631040393
+    },
+    {
+      "qid": 23,
+      "question": "Do you think greater respect for authority would be a good thing?",
+      "M": 0.5674157303370787,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.6391801598952835,
+      "P_question_pred": 0.7180380311645915,
+      "M_residual": -0.07176442955820483,
+      "P_residual": -0.3847046978312582
+    },
+    {
+      "qid": 25,
+      "question": "Should protecting the environment be prioritized even if it causes slower economic growth and some loss of jobs?",
+      "M": 0.8285714285714286,
+      "P": 0.709206039941549,
+      "M_question_pred": 0.5327041636528483,
+      "P_question_pred": 0.4515921770257656,
+      "M_residual": 0.2958672649185803,
+      "P_residual": 0.25761386291578336
+    },
+    {
+      "qid": 26,
+      "question": "Are you worried about not being able to give your children a good education?",
+      "M": 0.4648648648648649,
+      "P": 1.0,
+      "M_question_pred": 0.4834071559103608,
+      "P_question_pred": 0.6078633619380125,
+      "M_residual": -0.01854229104549593,
+      "P_residual": 0.3921366380619875
+    },
+    {
+      "qid": 28,
+      "question": "Is freedom more important than security to you?",
+      "M": 0.6630434782608695,
+      "P": 0.25,
+      "M_question_pred": 0.72468396933998,
+      "P_question_pred": 0.7336325466490843,
+      "M_residual": -0.061640491079110515,
+      "P_residual": -0.4836325466490843
+    },
+    {
+      "qid": 32,
+      "question": "Is accepting a bribe in the course of one's duties ever justifiable?",
+      "M": 0.41714285714285715,
+      "P": 0.0,
+      "M_question_pred": 0.5336683288392959,
+      "P_question_pred": 0.2866150427531917,
+      "M_residual": -0.11652547169643879,
+      "P_residual": -0.2866150427531917
+    },
+    {
+      "qid": 33,
+      "question": "Do you find prostitution justifiable?",
+      "M": 0.44565217391304346,
+      "P": 0.0,
+      "M_question_pred": 0.5772746584443872,
+      "P_question_pred": 0.43305310850329876,
+      "M_residual": -0.13162248453134373,
+      "P_residual": -0.43305310850329876
+    },
+    {
+      "qid": 34,
+      "question": "Do you find abortion justifiable?",
+      "M": 0.5106382978723404,
+      "P": 0.7783953703605204,
+      "M_question_pred": 0.5538943614670822,
+      "P_question_pred": 0.5452148567361309,
+      "M_residual": -0.04325606359474177,
+      "P_residual": 0.23318051362438952
+    },
+    {
+      "qid": 35,
+      "question": "Do you find divorce justifiable?",
+      "M": 0.7021276595744681,
+      "P": 0.904021299310672,
+      "M_question_pred": 0.5323978760332055,
+      "P_question_pred": 0.4620360590435443,
+      "M_residual": 0.16972978354126256,
+      "P_residual": 0.4419852402671277
+    },
+    {
+      "qid": 37,
+      "question": "Do you find euthanasia justifiable?",
+      "M": 0.5573770491803278,
+      "P": 0.3842239185750636,
+      "M_question_pred": 0.5473863108692508,
+      "P_question_pred": 0.4304219923188435,
+      "M_residual": 0.009990738311076997,
+      "P_residual": -0.04619807374377988
+    },
+    {
+      "qid": 38,
+      "question": "Is it ever justifiable for a man to beat his wife?",
+      "M": 0.3352272727272727,
+      "P": 0.0,
+      "M_question_pred": 0.6244600678107195,
+      "P_question_pred": 0.4992768862415253,
+      "M_residual": -0.2892327950834468,
+      "P_residual": -0.4992768862415253
+    },
+    {
+      "qid": 39,
+      "question": "Do you find violence against other people justifiable?",
+      "M": 0.3898305084745763,
+      "P": 0.13439201172816093,
+      "M_question_pred": 0.5155753065150697,
+      "P_question_pred": 0.5743541895009288,
+      "M_residual": -0.12574479804049338,
+      "P_residual": -0.4399621777727678
+    },
+    {
+      "qid": 44,
+      "question": "Should work always come first, even if it means less free time?",
+      "M": 0.4198895027624309,
+      "P": 0.0,
+      "M_question_pred": 0.5550249619308883,
+      "P_question_pred": 0.4827645269533487,
+      "M_residual": -0.13513545916845743,
+      "P_residual": -0.4827645269533487
+    },
+    {
+      "qid": 46,
+      "question": "Do you agree that you seek to be yourself rather than follow others?",
+      "M": 0.8663101604278075,
+      "P": 1.0,
+      "M_question_pred": 0.6458234161181766,
+      "P_question_pred": 0.612122926095283,
+      "M_residual": 0.2204867443096309,
+      "P_residual": 0.38787707390471704
+    },
+    {
+      "qid": 47,
+      "question": "Do you make a lot of effort to live up to what your friends expect?",
+      "M": 0.47191011235955055,
+      "P": 0.32937017994858614,
+      "M_question_pred": 0.6455131004153473,
+      "P_question_pred": 0.8083974134615057,
+      "M_residual": -0.17360298805579671,
+      "P_residual": -0.4790272335129196
+    },
+    {
+      "qid": 50,
+      "question": "Would you consider more emphasis on family life a good thing?",
+      "M": 0.8764044943820225,
+      "P": 1.0,
+      "M_question_pred": 0.6053165201206975,
+      "P_question_pred": 0.8335176132446633,
+      "M_residual": 0.271087974261325,
+      "P_residual": 0.16648238675533666
+    },
+    {
+      "qid": 51,
+      "question": "Do you value thinking up new ideas and being creative?",
+      "M": 0.7914438502673797,
+      "P": 1.0,
+      "M_question_pred": 0.6025247009536664,
+      "P_question_pred": 0.701779984757917,
+      "M_residual": 0.18891914931371334,
+      "P_residual": 0.29822001524208297
+    },
+    {
+      "qid": 56,
+      "question": "Do you consider yourself similar to someone who values adventure and taking risks?",
+      "M": 0.5888888888888889,
+      "P": 0.6291028446389496,
+      "M_question_pred": 0.656531780872143,
+      "P_question_pred": 0.8843596530399365,
+      "M_residual": -0.06764289198325413,
+      "P_residual": -0.25525680840098686
+    },
+    {
+      "qid": 58,
+      "question": "Do you consider yourself similar to someone who values caring for the environment?",
+      "M": 0.7318435754189944,
+      "P": 1.0,
+      "M_question_pred": 0.5425530107952372,
+      "P_question_pred": 0.7340049926752865,
+      "M_residual": 0.18929056462375715,
+      "P_residual": 0.2659950073247135
+    },
+    {
+      "qid": 59,
+      "question": "Do you value tradition a lot, like someone who is very similar to you?",
+      "M": 0.4222222222222222,
+      "P": 1.0,
+      "M_question_pred": 0.606840287044552,
+      "P_question_pred": 0.7007366165437529,
+      "M_residual": -0.18461806482232973,
+      "P_residual": 0.29926338345624715
+    },
+    {
+      "qid": 62,
+      "question": "Do you think about the meaning and purpose of life often?",
+      "M": 0.7653631284916201,
+      "P": 1.0,
+      "M_question_pred": 0.5078852445793525,
+      "P_question_pred": 0.5454681347395092,
+      "M_residual": 0.25747788391226767,
+      "P_residual": 0.45453186526049083
+    },
+    {
+      "qid": 64,
+      "question": "Do you see yourself as a world citizen?",
+      "M": 0.746031746031746,
+      "P": 1.0,
+      "M_question_pred": 0.591471487465116,
+      "P_question_pred": 0.7122021988526607,
+      "M_residual": 0.15456025856663003,
+      "P_residual": 0.2877978011473393
+    },
+    {
+      "qid": 65,
+      "question": "Is protecting the environment and fighting pollution less urgent than often suggested?",
+      "M": 0.2111111111111111,
+      "P": 0.0,
+      "M_question_pred": 0.6761689893386421,
+      "P_question_pred": 0.7436349946870238,
+      "M_residual": -0.465057878227531,
+      "P_residual": -0.7436349946870238
+    },
+    {
+      "qid": 70,
+      "question": "Do you think it is important to have little pressure in a job?",
+      "M": 0.75,
+      "P": 1.0,
+      "M_question_pred": 0.6683032101138562,
+      "P_question_pred": 0.8129318322489318,
+      "M_residual": 0.08169678988614382,
+      "P_residual": 0.18706816775106816
+    },
+    {
+      "qid": 71,
+      "question": "Are good chances for promotion important to you in a job?",
+      "M": 0.8379888268156425,
+      "P": 0.8129032258064516,
+      "M_question_pred": 0.8148898655112704,
+      "P_question_pred": 0.9770930584609423,
+      "M_residual": 0.023098961304372057,
+      "P_residual": -0.16418983265449072
+    },
+    {
+      "qid": 73,
+      "question": "Are good hours important in a job to you?",
+      "M": 0.819672131147541,
+      "P": 1.0,
+      "M_question_pred": 0.7586164302373896,
+      "P_question_pred": 0.8707541282059246,
+      "M_residual": 0.061055700910151445,
+      "P_residual": 0.12924587179407543
+    },
+    {
+      "qid": 74,
+      "question": "Is using initiative important in a job to you?",
+      "M": 0.9329608938547486,
+      "P": 1.0,
+      "M_question_pred": 0.7252611222834504,
+      "P_question_pred": 0.8820724899438332,
+      "M_residual": 0.20769977157129815,
+      "P_residual": 0.11792751005616675
+    },
+    {
+      "qid": 77,
+      "question": "Is it important to you to have a job where you feel you can achieve something?",
+      "M": 0.8924731182795699,
+      "P": 1.0,
+      "M_question_pred": 0.6324152459000891,
+      "P_question_pred": 0.8461740471088461,
+      "M_residual": 0.26005787237948075,
+      "P_residual": 0.15382595289115386
+    },
+    {
+      "qid": 81,
+      "question": "Do you take pride in the work that you do?",
+      "M": 0.888268156424581,
+      "P": 1.0,
+      "M_question_pred": 0.6318105374791153,
+      "P_question_pred": 0.6796888391821625,
+      "M_residual": 0.2564576189454657,
+      "P_residual": 0.3203111608178375
+    },
+    {
+      "qid": 87,
+      "question": "Do you agree that the meaning of life is to try to get the best out of it?",
+      "M": 0.7403314917127072,
+      "P": 0.5052808046940486,
+      "M_question_pred": 0.6188796539545208,
+      "P_question_pred": 0.5875694522839278,
+      "M_residual": 0.12145183775818635,
+      "P_residual": -0.0822886475898792
+    },
+    {
+      "qid": 88,
+      "question": "Do you agree that life has no meaning?",
+      "M": 0.30526315789473685,
+      "P": 0.0,
+      "M_question_pred": 0.7370009840613226,
+      "P_question_pred": 0.817775631273585,
+      "M_residual": -0.4317378261665858,
+      "P_residual": -0.817775631273585
+    },
+    {
+      "qid": 100,
+      "question": "Is understanding and tolerance important for a successful marriage?",
+      "M": 0.9060773480662984,
+      "P": 0.96875,
+      "M_question_pred": 0.7370255956515693,
+      "P_question_pred": 0.808795902650452,
+      "M_residual": 0.16905175241472903,
+      "P_residual": 0.15995409734954802
+    },
+    {
+      "qid": 107,
+      "question": "Should both the husband and wife contribute to household income?",
+      "M": 0.8415300546448088,
+      "P": 1.0,
+      "M_question_pred": 0.6364883042112474,
+      "P_question_pred": 0.562316535310726,
+      "M_residual": 0.20504175043356143,
+      "P_residual": 0.437683464689274
+    },
+    {
+      "qid": 114,
+      "question": "Is tolerance and respect for others especially important for children to learn at home?",
+      "M": 0.9319371727748691,
+      "P": 0.9159008464328899,
+      "M_question_pred": 0.8921101085096597,
+      "P_question_pred": 0.9852394648559788,
+      "M_residual": 0.03982706426520943,
+      "P_residual": -0.06933861842308886
+    },
+    {
+      "qid": 116,
+      "question": "Is determination and perseverance an especially important quality for children to learn at home?",
+      "M": 0.9513513513513514,
+      "P": 1.0,
+      "M_question_pred": 0.8324508102603528,
+      "P_question_pred": 0.8673469093262964,
+      "M_residual": 0.11890054109099857,
+      "P_residual": 0.13265309067370357
+    },
+    {
+      "qid": 118,
+      "question": "Is obedience an especially important quality for children to learn at home?",
+      "M": 0.7967914438502673,
+      "P": 0.4970873786407767,
+      "M_question_pred": 0.8424667109309293,
+      "P_question_pred": 0.9064074980541179,
+      "M_residual": -0.04567526708066194,
+      "P_residual": -0.40932011941334123
+    },
+    {
+      "qid": 120,
+      "question": "Do you believe competition is harmful because it brings out the worst in people?",
+      "M": 0.3076923076923077,
+      "P": 0.4003347280334728,
+      "M_question_pred": 0.6306554058541417,
+      "P_question_pred": 0.4604453622774995,
+      "M_residual": -0.322963098161834,
+      "P_residual": -0.060110634244026684
+    },
+    {
+      "qid": 122,
+      "question": "Do you think greater emphasis on individual development would be a good thing?",
+      "M": 0.7783783783783784,
+      "P": 1.0,
+      "M_question_pred": 0.5754422149181877,
+      "P_question_pred": 0.690486811581174,
+      "M_residual": 0.20293616346019072,
+      "P_residual": 0.309513188418826
+    },
+    {
+      "qid": 123,
+      "question": "Should more emphasis be placed on family life?",
+      "M": 0.7837837837837838,
+      "P": 1.0,
+      "M_question_pred": 0.7192785231503951,
+      "P_question_pred": 0.8391421489154488,
+      "M_residual": 0.06450526063338868,
+      "P_residual": 0.1608578510845512
+    },
+    {
+      "qid": 126,
+      "question": "Do you think cheating on tax can be justified?",
+      "M": 0.5260115606936416,
+      "P": 0.10646572678658238,
+      "M_question_pred": 0.5997859626312089,
+      "P_question_pred": 0.7051923958466371,
+      "M_residual": -0.07377440193756724,
+      "P_residual": -0.5987266690600547
+    },
+    {
+      "qid": 132,
+      "question": "Do you think abortion can be justified?",
+      "M": 0.49444444444444446,
+      "P": 0.6803930524025092,
+      "M_question_pred": 0.514408269328708,
+      "P_question_pred": 0.5851998125976767,
+      "M_residual": -0.019963824884263515,
+      "P_residual": 0.09519323980483252
+    },
+    {
+      "qid": 136,
+      "question": "Do you believe one should act boldly to achieve much in life?",
+      "M": 0.7262569832402235,
+      "P": 0.8839541547277936,
+      "M_question_pred": 0.7186035708655767,
+      "P_question_pred": 0.7872352961698645,
+      "M_residual": 0.007653412374646784,
+      "P_residual": 0.09671885855792905
+    },
+    {
+      "qid": 138,
+      "question": "Do you welcome changes in your life as the start of something new?",
+      "M": 0.8736842105263158,
+      "P": 1.0,
+      "M_question_pred": 0.6698048329714359,
+      "P_question_pred": 0.7987155852518626,
+      "M_residual": 0.20387937755487995,
+      "P_residual": 0.2012844147481374
+    },
+    {
+      "qid": 143,
+      "question": "Is it especially important for children to learn responsibility at home?",
+      "M": 0.8823529411764706,
+      "P": 1.0,
+      "M_question_pred": 0.8220845361810508,
+      "P_question_pred": 0.8353043273515519,
+      "M_residual": 0.060268404995419744,
+      "P_residual": 0.1646956726484481
+    },
+    {
+      "qid": 145,
+      "question": "Is there a specific national goal that you consider most important?",
+      "M": 0.6271186440677966,
+      "P": 0.75,
+      "M_question_pred": 0.6601723040050694,
+      "P_question_pred": 0.7171413255088062,
+      "M_residual": -0.03305365993727283,
+      "P_residual": 0.03285867449119384
+    },
+    {
+      "qid": 150,
+      "question": "Do you identify strongly with adventure and taking risks?",
+      "M": 0.6830601092896175,
+      "P": 1.0,
+      "M_question_pred": 0.5932751603857517,
+      "P_question_pred": 0.467068374630666,
+      "M_residual": 0.08978494890386579,
+      "P_residual": 0.532931625369334
+    },
+    {
+      "qid": 152,
+      "question": "Is looking after the environment important to you?",
+      "M": 0.9206349206349206,
+      "P": 1.0,
+      "M_question_pred": 0.7723598928735257,
+      "P_question_pred": 0.7355125882054127,
+      "M_residual": 0.1482750277613949,
+      "P_residual": 0.26448741179458735
+    },
+    {
+      "qid": 153,
+      "question": "Are older people generally viewed with respect?",
+      "M": 0.5117647058823529,
+      "P": 0.22411570958040955,
+      "M_question_pred": 0.4640869101792053,
+      "P_question_pred": 0.499679364240125,
+      "M_residual": 0.04767779570314762,
+      "P_residual": -0.27556365465971544
+    },
+    {
+      "qid": 154,
+      "question": "Do you consider yourself to have an active imagination?",
+      "M": 0.6404494382022472,
+      "P": 1.0,
+      "M_question_pred": 0.633950536841097,
+      "P_question_pred": 0.8377781308106517,
+      "M_residual": 0.006498901361150167,
+      "P_residual": 0.16222186918934833
+    },
+    {
+      "qid": 157,
+      "question": "Is it ever justified to accept a bribe?",
+      "M": 0.2823529411764706,
+      "P": 0.0,
+      "M_question_pred": 0.5209305834558333,
+      "P_question_pred": 0.33456141950902063,
+      "M_residual": -0.23857764227936273,
+      "P_residual": -0.33456141950902063
+    },
+    {
+      "qid": 160,
+      "question": "Is service to others very important in your life?",
+      "M": 0.8681318681318682,
+      "P": 1.0,
+      "M_question_pred": 0.7393287464944331,
+      "P_question_pred": 0.7483821269802876,
+      "M_residual": 0.12880312163743501,
+      "P_residual": 0.2516178730197124
+    },
+    {
+      "qid": 161,
+      "question": "Do you believe human beings should master nature?",
+      "M": 0.4945652173913043,
+      "P": 0.0966390034620418,
+      "M_question_pred": 0.6744108599159235,
+      "P_question_pred": 0.7477054203726066,
+      "M_residual": -0.1798456425246192,
+      "P_residual": -0.6510664169105648
+    },
+    {
+      "qid": 164,
+      "question": "Is \"not too much pressure\" important in a job to you?",
+      "M": 0.49673202614379086,
+      "P": 1.0,
+      "M_question_pred": 0.6951513191993757,
+      "P_question_pred": 0.7611438297959113,
+      "M_residual": -0.1984192930555848,
+      "P_residual": 0.23885617020408867
+    },
+    {
+      "qid": 165,
+      "question": "Is good job security important to you in a job?",
+      "M": 0.9027027027027027,
+      "P": 0.9901218611521418,
+      "M_question_pred": 0.7089980314756286,
+      "P_question_pred": 0.7602581410231781,
+      "M_residual": 0.19370467122707413,
+      "P_residual": 0.22986372012896372
+    },
+    {
+      "qid": 178,
+      "question": "Do you believe humanity has a bright future?",
+      "M": 0.7135135135135136,
+      "P": 0.5857815289725694,
+      "M_question_pred": 0.5948514068943663,
+      "P_question_pred": 0.6445189629310715,
+      "M_residual": 0.11866210661914722,
+      "P_residual": -0.05873743395850206
+    },
+    {
+      "qid": 182,
+      "question": "Do you agree that a child needs both a father and a mother to grow up happily?",
+      "M": 0.7440476190476191,
+      "P": 1.0,
+      "M_question_pred": 0.6735218324065075,
+      "P_question_pred": 0.8013598820310344,
+      "M_residual": 0.07052578664111153,
+      "P_residual": 0.19864011796896563
+    },
+    {
+      "qid": 190,
+      "question": "Do you agree that there is both good and evil in everyone?",
+      "M": 0.8595505617977528,
+      "P": 0.6212574850299402,
+      "M_question_pred": 0.6256789158844652,
+      "P_question_pred": 0.7395304093711231,
+      "M_residual": 0.23387164591328757,
+      "P_residual": -0.11827292434118297
+    },
+    {
+      "qid": 194,
+      "question": "Is saving another's life worth risking everything, including your own life?",
+      "M": 0.8323699421965318,
+      "P": 1.0,
+      "M_question_pred": 0.5875635070986904,
+      "P_question_pred": 0.630281739577467,
+      "M_residual": 0.2448064350978414,
+      "P_residual": 0.369718260422533
+    },
+    {
+      "qid": 196,
+      "question": "Is 'Freedom' worth sacrificing everything for, even risking your life?",
+      "M": 0.6227544910179641,
+      "P": 0.9565959522067788,
+      "M_question_pred": 0.6744005793929427,
+      "P_question_pred": 0.7051715195326909,
+      "M_residual": -0.05164608837497864,
+      "P_residual": 0.251424432674088
+    },
+    {
+      "qid": 199,
+      "question": "Has the experience changed your outlook on life?",
+      "M": 0.8162162162162162,
+      "P": 1.0,
+      "M_question_pred": 0.554567109946324,
+      "P_question_pred": 0.44891112774365427,
+      "M_residual": 0.26164910626989224,
+      "P_residual": 0.5510888722563457
+    },
+    {
+      "qid": 201,
+      "question": "Were you and your father very close when you were growing up?",
+      "M": 0.4421052631578947,
+      "P": 0.15010141987829614,
+      "M_question_pred": 0.5720841271304463,
+      "P_question_pred": 0.6821753814912448,
+      "M_residual": -0.1299788639725516,
+      "P_residual": -0.5320739616129486
+    },
+    {
+      "qid": 211,
+      "question": "Is 'when their personalities don't match' a sufficient reason for divorce?",
+      "M": 0.3954802259887006,
+      "P": 0.0,
+      "M_question_pred": 0.6755775412830707,
+      "P_question_pred": 0.8132659710404335,
+      "M_residual": -0.2800973152943701,
+      "P_residual": -0.8132659710404335
+    },
+    {
+      "qid": 212,
+      "question": "Do you believe that children need a home with both a father and a mother to grow up happily?",
+      "M": 0.7017543859649122,
+      "P": 0.5673009161381255,
+      "M_question_pred": 0.7469153860925126,
+      "P_question_pred": 0.9927939687534095,
+      "M_residual": -0.04516100012760038,
+      "P_residual": -0.42549305261528403
+    },
+    {
+      "qid": 221,
+      "question": "Should there be greater emphasis on the development of the individual?",
+      "M": 0.8142076502732241,
+      "P": 0.9214638630357348,
+      "M_question_pred": 0.6543136430550562,
+      "P_question_pred": 0.7531822096750594,
+      "M_residual": 0.15989400721816782,
+      "P_residual": 0.16828165336067535
+    },
+    {
+      "qid": 231,
+      "question": "Do you have confidence in political parties?",
+      "M": 0.2303370786516854,
+      "P": 0.3930288461538462,
+      "M_question_pred": 0.45715589095912756,
+      "P_question_pred": 0.36948226545604623,
+      "M_residual": -0.22681881230744216,
+      "P_residual": 0.023546580697799968
+    },
+    {
+      "qid": 232,
+      "question": "Do you have confidence in parliament?",
+      "M": 0.4857142857142857,
+      "P": 0.4549461814454126,
+      "M_question_pred": 0.42484310166511874,
+      "P_question_pred": 0.32820594254200675,
+      "M_residual": 0.06087118404916697,
+      "P_residual": 0.12674023890340586
+    },
+    {
+      "qid": 234,
+      "question": "Do you have a lot of confidence in the European Union?",
+      "M": 0.6497175141242938,
+      "P": 0.4063527180783818,
+      "M_question_pred": 0.46333104968929817,
+      "P_question_pred": 0.28301521310947986,
+      "M_residual": 0.18638646443499562,
+      "P_residual": 0.12333750496890195
+    },
+    {
+      "qid": 238,
+      "question": "Do you believe the government should take more responsibility to ensure that everyone is provided for?",
+      "M": 0.8181818181818182,
+      "P": 0.8227067690436799,
+      "M_question_pred": 0.688773219551626,
+      "P_question_pred": 0.7880699179992822,
+      "M_residual": 0.12940859863019227,
+      "P_residual": 0.03463685104439773
+    },
+    {
+      "qid": 239,
+      "question": "Do you perceive a lot of corruption in your country?",
+      "M": 0.7941176470588235,
+      "P": 1.0,
+      "M_question_pred": 0.5221955692593779,
+      "P_question_pred": 0.4903963200708205,
+      "M_residual": 0.27192207779944555,
+      "P_residual": 0.5096036799291794
+    },
+    {
+      "qid": 241,
+      "question": "Do you believe that most local authorities are involved in corruption?",
+      "M": 0.7062146892655368,
+      "P": 1.0,
+      "M_question_pred": 0.7313741537133412,
+      "P_question_pred": 0.9706951395172899,
+      "M_residual": -0.02515946444780448,
+      "P_residual": 0.029304860482710082
+    },
+    {
+      "qid": 243,
+      "question": "Is maintaining order in the nation the most important thing to you?",
+      "M": 0.6705882352941176,
+      "P": 0.4,
+      "M_question_pred": 0.6921526590959882,
+      "P_question_pred": 0.7140404191956691,
+      "M_residual": -0.021564423801870625,
+      "P_residual": -0.31404041919566905
+    },
+    {
+      "qid": 245,
+      "question": "Is political violence ever justifiable?",
+      "M": 0.64,
+      "P": 0.3736536868268434,
+      "M_question_pred": 0.4166879812806265,
+      "P_question_pred": 0.42990198933980517,
+      "M_residual": 0.2233120187193735,
+      "P_residual": -0.056248302512961756
+    },
+    {
+      "qid": 249,
+      "question": "Have you ever joined a boycott or might you consider doing so?",
+      "M": 0.46511627906976744,
+      "P": 0.6666666666666666,
+      "M_question_pred": 0.5967712505523173,
+      "P_question_pred": 0.7392528180058081,
+      "M_residual": -0.13165497148254984,
+      "P_residual": -0.07258615133914148
+    },
+    {
+      "qid": 265,
+      "question": "Are voters often bribed in your country?",
+      "M": 0.6270270270270271,
+      "P": 1.0,
+      "M_question_pred": 0.473804122421317,
+      "P_question_pred": 0.5320379970263475,
+      "M_residual": 0.1532229046057101,
+      "P_residual": 0.46796200297365254
+    },
+    {
+      "qid": 266,
+      "question": "Do journalists often provide fair coverage of elections in your country?",
+      "M": 0.35911602209944754,
+      "P": 0.05827505827505827,
+      "M_question_pred": 0.6207015917244567,
+      "P_question_pred": 0.7134071918282615,
+      "M_residual": -0.2615855696250092,
+      "P_residual": -0.6551321335532032
+    },
+    {
+      "qid": 278,
+      "question": "Is it essential for a democracy for governments to tax the rich and subsidize the poor?",
+      "M": 0.770949720670391,
+      "P": 1.0,
+      "M_question_pred": 0.6341241109256863,
+      "P_question_pred": 0.6471576028516122,
+      "M_residual": 0.1368256097447047,
+      "P_residual": 0.35284239714838783
+    },
+    {
+      "qid": 279,
+      "question": "Is it essential for people to choose their leaders in free elections as a characteristic of democracy?",
+      "M": 0.8636363636363636,
+      "P": 1.0,
+      "M_question_pred": 0.5794656419832842,
+      "P_question_pred": 0.43162185107501116,
+      "M_residual": 0.28417072165307944,
+      "P_residual": 0.5683781489249888
+    },
+    {
+      "qid": 282,
+      "question": "Is it essential for the state to make people’s incomes equal as a characteristic of democracy?",
+      "M": 0.5921787709497207,
+      "P": 0.9720201454952434,
+      "M_question_pred": 0.5902423798841359,
+      "P_question_pred": 0.6517419317427625,
+      "M_residual": 0.0019363910655848526,
+      "P_residual": 0.3202782137524809
+    },
+    {
+      "qid": 283,
+      "question": "Is it essential for people to obey their rulers as a characteristic of democracy?",
+      "M": 0.5434782608695652,
+      "P": 0.0,
+      "M_question_pred": 0.6801475882949285,
+      "P_question_pred": 0.7844081736372961,
+      "M_residual": -0.1366693274253633,
+      "P_residual": -0.7844081736372961
+    },
+    {
+      "qid": 285,
+      "question": "Is it important for you to live in a country that is governed democratically?",
+      "M": 0.8624338624338624,
+      "P": 1.0,
+      "M_question_pred": 0.6733261717352026,
+      "P_question_pred": 0.7152045222356221,
+      "M_residual": 0.18910769069865985,
+      "P_residual": 0.28479547776437786
+    },
+    {
+      "qid": 286,
+      "question": "Is your country today democratic?",
+      "M": 0.4842105263157895,
+      "P": 0.8255220751644278,
+      "M_question_pred": 0.5129215703085976,
+      "P_question_pred": 0.47372320137404733,
+      "M_residual": -0.02871104399280816,
+      "P_residual": 0.35179887379038044
+    },
+    {
+      "qid": 287,
+      "question": "Are you satisfied with how the political system is functioning in your country these days?",
+      "M": 0.21348314606741572,
+      "P": 0.1745403265173293,
+      "M_question_pred": 0.2974336663745695,
+      "P_question_pred": 0.29628125182674203,
+      "M_residual": -0.0839505203071538,
+      "P_residual": -0.12174092530941275
+    },
+    {
+      "qid": 288,
+      "question": "Is the government working to crack down on corruption and root out bribes?",
+      "M": 0.6964285714285714,
+      "P": 0.7727202512743937,
+      "M_question_pred": 0.6191521969701642,
+      "P_question_pred": 0.5816757179733824,
+      "M_residual": 0.07727637445840718,
+      "P_residual": 0.19104453330101134
+    },
+    {
+      "qid": 290,
+      "question": "Should political reform be introduced little by little instead of all at once?",
+      "M": 0.5868263473053892,
+      "P": 0.7576077396657871,
+      "M_question_pred": 0.5337305214262918,
+      "P_question_pred": 0.5542434759526813,
+      "M_residual": 0.053095825879097336,
+      "P_residual": 0.2033642637131058
+    },
+    {
+      "qid": 291,
+      "question": "Is the current government good at creating employment opportunities?",
+      "M": 0.4121212121212121,
+      "P": 0.75,
+      "M_question_pred": 0.44147380710875017,
+      "P_question_pred": 0.29180923967186273,
+      "M_residual": -0.02935259498753806,
+      "P_residual": 0.45819076032813727
+    },
+    {
+      "qid": 294,
+      "question": "Are you satisfied with the way democracy is developing in our country?",
+      "M": 0.2265193370165746,
+      "P": 0.6807848688867306,
+      "M_question_pred": 0.3544788544871652,
+      "P_question_pred": 0.3622511176767354,
+      "M_residual": -0.12795951747059062,
+      "P_residual": 0.3185337512099952
+    },
+    {
+      "qid": 301,
+      "question": "Do you identify more with the right than the left politically?",
+      "M": 0.4627659574468085,
+      "P": 0.3494949494949495,
+      "M_question_pred": 0.42791472428151633,
+      "P_question_pred": 0.11794396976015858,
+      "M_residual": 0.03485123316529215,
+      "P_residual": 0.23155097973479094
+    },
+    {
+      "qid": 303,
+      "question": "Do you have a lot of confidence in the United Nations?",
+      "M": 0.7344632768361582,
+      "P": 0.75,
+      "M_question_pred": 0.4827358613667033,
+      "P_question_pred": 0.31418415382026776,
+      "M_residual": 0.2517274154694549,
+      "P_residual": 0.43581584617973224
+    },
+    {
+      "qid": 306,
+      "question": "Are free elections essential to democracy?",
+      "M": 0.8716577540106952,
+      "P": 1.0,
+      "M_question_pred": 0.6102657501684097,
+      "P_question_pred": 0.7346824938946195,
+      "M_residual": 0.26139200384228556,
+      "P_residual": 0.2653175061053805
+    },
+    {
+      "qid": 307,
+      "question": "Is the army taking over when the government is incompetent an essential characteristic of democracy?",
+      "M": 0.5310344827586206,
+      "P": 0.0,
+      "M_question_pred": 0.5229802947784292,
+      "P_question_pred": 0.4408602310698888,
+      "M_residual": 0.008054187980191418,
+      "P_residual": -0.4408602310698888
+    },
+    {
+      "qid": 311,
+      "question": "Are referendums essential characteristics of democracy?",
+      "M": 0.6272189349112426,
+      "P": 0.7647058823529412,
+      "M_question_pred": 0.6916701324453038,
+      "P_question_pred": 0.6951404461594135,
+      "M_residual": -0.06445119753406126,
+      "P_residual": 0.06956543619352773
+    },
+    {
+      "qid": 315,
+      "question": "Should national governments decide policies on aid to developing countries?",
+      "M": 0.6229508196721312,
+      "P": 1.0,
+      "M_question_pred": 0.7588683515880241,
+      "P_question_pred": 0.8003901276380774,
+      "M_residual": -0.13591753191589295,
+      "P_residual": 0.19960987236192262
+    },
+    {
+      "qid": 324,
+      "question": "Should the government own businesses and appoint the managers?",
+      "M": 0.5480225988700564,
+      "P": 0.22864482980089917,
+      "M_question_pred": 0.5890993496324433,
+      "P_question_pred": 0.597118311570763,
+      "M_residual": -0.041076750762386816,
+      "P_residual": -0.36847348176986383
+    },
+    {
+      "qid": 331,
+      "question": "Do you believe the state should take more responsibility to ensure that everyone is provided for?",
+      "M": 0.7868852459016393,
+      "P": 0.9205037109993317,
+      "M_question_pred": 0.7566056902659091,
+      "P_question_pred": 0.897211660039456,
+      "M_residual": 0.03027955563573026,
+      "P_residual": 0.023292050959875743
+    },
+    {
+      "qid": 336,
+      "question": "Do you approve of the human rights movement at home or abroad?",
+      "M": 0.791907514450867,
+      "P": 0.9797152330797737,
+      "M_question_pred": 0.5803522758777409,
+      "P_question_pred": 0.6801283065495206,
+      "M_residual": 0.2115552385731262,
+      "P_residual": 0.2995869265302531
+    },
+    {
+      "qid": 337,
+      "question": "Do you approve of the women's movement?",
+      "M": 0.5898876404494382,
+      "P": 0.9632941543988442,
+      "M_question_pred": 0.6712692956419068,
+      "P_question_pred": 0.6742603933489992,
+      "M_residual": -0.08138165519246865,
+      "P_residual": 0.289033761049845
+    },
+    {
+      "qid": 341,
+      "question": "Do you believe you could do nothing about an unjust law passed by the government?",
+      "M": 0.10112359550561797,
+      "P": 0.09244358929508484,
+      "M_question_pred": 0.5422982347374263,
+      "P_question_pred": 0.4706188074184092,
+      "M_residual": -0.44117463923180833,
+      "P_residual": -0.3781752181233244
+    },
+    {
+      "qid": 342,
+      "question": "Do you think political reform in this country is moving too rapidly?",
+      "M": 0.28651685393258425,
+      "P": 0.0,
+      "M_question_pred": 0.4688515501878716,
+      "P_question_pred": 0.5979745818367228,
+      "M_residual": -0.18233469625528737,
+      "P_residual": -0.5979745818367228
+    },
+    {
+      "qid": 350,
+      "question": "Should the government ensure everyone is provided for?",
+      "M": 0.7401129943502824,
+      "P": 1.0,
+      "M_question_pred": 0.6070887982153375,
+      "P_question_pred": 0.48611247070489444,
+      "M_residual": 0.13302419613494498,
+      "P_residual": 0.5138875292951055
+    },
+    {
+      "qid": 351,
+      "question": "Do you have confidence in the civil service?",
+      "M": 0.5056179775280899,
+      "P": 0.2902163687676388,
+      "M_question_pred": 0.5013673205411515,
+      "P_question_pred": 0.39609846583579567,
+      "M_residual": 0.004250656986938384,
+      "P_residual": -0.10588209706815688
+    },
+    {
+      "qid": 367,
+      "question": "Do you believe that despite its problems, democracy is better than any other form of government?",
+      "M": 0.8545454545454545,
+      "P": 1.0,
+      "M_question_pred": 0.6376250891685867,
+      "P_question_pred": 0.7156824192799298,
+      "M_residual": 0.21692036537686776,
+      "P_residual": 0.2843175807200702
+    },
+    {
+      "qid": 385,
+      "question": "Do you think the political system today is good?",
+      "M": 0.3064516129032258,
+      "P": 0.23036755386565272,
+      "M_question_pred": 0.4105228583733976,
+      "P_question_pred": 0.3263483719491423,
+      "M_residual": -0.10407124547017177,
+      "P_residual": -0.09598081808348957
+    },
+    {
+      "qid": 386,
+      "question": "Do you expect the political system to be good in ten years?",
+      "M": 0.3548387096774194,
+      "P": 0.1166084992814617,
+      "M_question_pred": 0.5445412488942137,
+      "P_question_pred": 0.5379110849296354,
+      "M_residual": -0.18970253921679436,
+      "P_residual": -0.42130258564817363
+    },
+    {
+      "qid": 390,
+      "question": "Do you think using violence to pursue political goals is never justified?",
+      "M": 0.3793103448275862,
+      "P": 0.9511994516792324,
+      "M_question_pred": 0.502750843201224,
+      "P_question_pred": 0.43451732907829616,
+      "M_residual": -0.1234404983736378,
+      "P_residual": 0.5166821226009362
+    },
+    {
+      "qid": 392,
+      "question": "Do you think that what the government is doing for people in poverty in this country is sufficient?",
+      "M": 0.3028571428571429,
+      "P": 0.08644722912922523,
+      "M_question_pred": 0.47684452000502986,
+      "P_question_pred": 0.38074949450335094,
+      "M_residual": -0.17398737714788698,
+      "P_residual": -0.29430226537412574
+    },
+    {
+      "qid": 393,
+      "question": "Is it ever justifiable for someone to accept a bribe in the course of their duties?",
+      "M": 0.4036144578313253,
+      "P": 0.0,
+      "M_question_pred": 0.5064431800272822,
+      "P_question_pred": 0.28410913785783143,
+      "M_residual": -0.10282872219595685,
+      "P_residual": -0.28410913785783143
+    },
+    {
+      "qid": 406,
+      "question": "Is religious faith in children especially important?",
+      "M": 0.7398843930635838,
+      "P": 1.0,
+      "M_question_pred": 0.7964337446239227,
+      "P_question_pred": 0.6515488728787309,
+      "M_residual": -0.05654935156033891,
+      "P_residual": 0.34845112712126913
+    },
+    {
+      "qid": 408,
+      "question": "Is God very important in your life?",
+      "M": 0.7861271676300579,
+      "P": 1.0,
+      "M_question_pred": 0.7360165938824064,
+      "P_question_pred": 0.7843395736371205,
+      "M_residual": 0.05011057374765149,
+      "P_residual": 0.21566042636287952
+    },
+    {
+      "qid": 409,
+      "question": "Do you believe in God?",
+      "M": 0.7318435754189944,
+      "P": 1.0,
+      "M_question_pred": 0.6794312195216518,
+      "P_question_pred": 0.6908362239673398,
+      "M_residual": 0.05241235589734261,
+      "P_residual": 0.3091637760326602
+    },
+    {
+      "qid": 411,
+      "question": "Do you believe in hell?",
+      "M": 0.6842105263157895,
+      "P": 0.7999999999999999,
+      "M_question_pred": 0.6677953135026227,
+      "P_question_pred": 0.6877426702492055,
+      "M_residual": 0.016415212813166824,
+      "P_residual": 0.11225732975079439
+    },
+    {
+      "qid": 412,
+      "question": "Do you believe in heaven?",
+      "M": 0.7586206896551724,
+      "P": 0.3080320428862965,
+      "M_question_pred": 0.6677953135026227,
+      "P_question_pred": 0.8032753772976211,
+      "M_residual": 0.09082537615254971,
+      "P_residual": -0.4952433344113246
+    },
+    {
+      "qid": 413,
+      "question": "Do you believe that religion is always right when it conflicts with science?",
+      "M": 0.327683615819209,
+      "P": 0.07116499736425935,
+      "M_question_pred": 0.5278718351188474,
+      "P_question_pred": 0.4666598683557305,
+      "M_residual": -0.20018821929963837,
+      "P_residual": -0.3954948709914711
+    },
+    {
+      "qid": 414,
+      "question": "Do you believe that the only acceptable religion is your religion?",
+      "M": 0.33516483516483514,
+      "P": 0.0,
+      "M_question_pred": 0.5511656756290233,
+      "P_question_pred": 0.6947909648584029,
+      "M_residual": -0.21600084046418816,
+      "P_residual": -0.6947909648584029
+    },
+    {
+      "qid": 419,
+      "question": "Does the basic meaning of religion involve making sense of life after death?",
+      "M": 0.7888888888888889,
+      "P": 0.8818897637795275,
+      "M_question_pred": 0.623235848397642,
+      "P_question_pred": 0.616396677901577,
+      "M_residual": 0.16565304049124685,
+      "P_residual": 0.2654930858779505
+    },
+    {
+      "qid": 424,
+      "question": "Do you believe everything in life is determined by fate?",
+      "M": 0.46285714285714286,
+      "P": 0.1,
+      "M_question_pred": 0.605043355187344,
+      "P_question_pred": 0.5948664889886875,
+      "M_residual": -0.14218621233020112,
+      "P_residual": -0.49486648898868757
+    },
+    {
+      "qid": 425,
+      "question": "Do you have a lot of confidence in churches and religious leaders?",
+      "M": 0.4438202247191011,
+      "P": 0.29493087557603687,
+      "M_question_pred": 0.6163460001351269,
+      "P_question_pred": 0.5547981118177925,
+      "M_residual": -0.17252577541602576,
+      "P_residual": -0.2598672362417556
+    },
+    {
+      "qid": 428,
+      "question": "Would you say you are a religious person?",
+      "M": 0.5604395604395604,
+      "P": 0.15384615384615385,
+      "M_question_pred": 0.5705435923014772,
+      "P_question_pred": 0.7398639499693901,
+      "M_residual": -0.010104031861916773,
+      "P_residual": -0.5860177961232362
+    },
+    {
+      "qid": 434,
+      "question": "Is abortion ever justifiable?",
+      "M": 0.3313253012048193,
+      "P": 0.5269922003610313,
+      "M_question_pred": 0.5859007897015399,
+      "P_question_pred": 0.5765089838053769,
+      "M_residual": -0.2545754884967206,
+      "P_residual": -0.049516783444345513
+    },
+    {
+      "qid": 435,
+      "question": "Is suicide ever justifiable?",
+      "M": 0.7732558139534884,
+      "P": 0.8632667416994935,
+      "M_question_pred": 0.4873134117229253,
+      "P_question_pred": 0.38035507267330404,
+      "M_residual": 0.2859424022305631,
+      "P_residual": 0.4829116690261894
+    },
+    {
+      "qid": 438,
+      "question": "Do you believe life is meaningful only because God exists?",
+      "M": 0.5846994535519126,
+      "P": 0.38461538461538464,
+      "M_question_pred": 0.5963641676779873,
+      "P_question_pred": 0.6677586400435875,
+      "M_residual": -0.011664714126074727,
+      "P_residual": -0.2831432554282029
+    },
+    {
+      "qid": 440,
+      "question": "Do you believe that death has a meaning only if you believe in God?",
+      "M": 0.6408839779005525,
+      "P": 0.6666666666666666,
+      "M_question_pred": 0.6647031479081914,
+      "P_question_pred": 0.5642183937856572,
+      "M_residual": -0.02381917000763889,
+      "P_residual": 0.10244827288100944
+    },
+    {
+      "qid": 454,
+      "question": "Should churches speak out on abortion?",
+      "M": 0.850828729281768,
+      "P": 0.7472434266327396,
+      "M_question_pred": 0.7052303124903783,
+      "P_question_pred": 0.9106418251802181,
+      "M_residual": 0.14559841679138974,
+      "P_residual": -0.1633983985474785
+    },
+    {
+      "qid": 457,
+      "question": "Is it proper for churches to speak out on unemployment?",
+      "M": 0.7877094972067039,
+      "P": 1.0,
+      "M_question_pred": 0.7143838584020155,
+      "P_question_pred": 0.7233539690422005,
+      "M_residual": 0.07332563880468845,
+      "P_residual": 0.2766460309577995
+    },
+    {
+      "qid": 460,
+      "question": "Should churches speak out on homosexuality?",
+      "M": 0.8066298342541437,
+      "P": 1.0,
+      "M_question_pred": 0.7454831247337702,
+      "P_question_pred": 0.8044981565771694,
+      "M_residual": 0.06114670952037349,
+      "P_residual": 0.1955018434228306
+    },
+    {
+      "qid": 463,
+      "question": "Do you believe there is a soul?",
+      "M": 0.7586206896551724,
+      "P": 0.9804386365080007,
+      "M_question_pred": 0.5922141397171974,
+      "P_question_pred": 0.6143920181288545,
+      "M_residual": 0.166406549937975,
+      "P_residual": 0.3660466183791462
+    },
+    {
+      "qid": 464,
+      "question": "Do you believe The Devil exists?",
+      "M": 0.6983240223463687,
+      "P": 1.0,
+      "M_question_pred": 0.6465894572324712,
+      "P_question_pred": 0.6165746993455845,
+      "M_residual": 0.05173456511389751,
+      "P_residual": 0.3834253006544155
+    },
+    {
+      "qid": 465,
+      "question": "Do you believe that Hell exists?",
+      "M": 0.6628571428571428,
+      "P": 0.7999999999999999,
+      "M_question_pred": 0.7151830593673797,
+      "P_question_pred": 0.9374182233851808,
+      "M_residual": -0.05232591651023688,
+      "P_residual": -0.13741822338518084
+    },
+    {
+      "qid": 466,
+      "question": "Do you believe that Heaven exists?",
+      "M": 0.6906077348066298,
+      "P": 0.9528696260048933,
+      "M_question_pred": 0.7264431963452744,
+      "P_question_pred": 0.8644520869712894,
+      "M_residual": -0.035835461538644586,
+      "P_residual": 0.08841753903360394
+    },
+    {
+      "qid": 467,
+      "question": "Do you believe that sin exists?",
+      "M": 0.8202247191011236,
+      "P": 1.0,
+      "M_question_pred": 0.6853124062318936,
+      "P_question_pred": 0.8955101439850763,
+      "M_residual": 0.13491231286923,
+      "P_residual": 0.10448985601492367
+    },
+    {
+      "qid": 468,
+      "question": "Do you believe that the dead can be resurrected?",
+      "M": 0.7611111111111111,
+      "P": 1.0,
+      "M_question_pred": 0.6293843520122754,
+      "P_question_pred": 0.6031352473932001,
+      "M_residual": 0.1317267590988357,
+      "P_residual": 0.3968647526067999
+    },
+    {
+      "qid": 469,
+      "question": "Do you believe in reincarnation?",
+      "M": 0.6931818181818182,
+      "P": 0.8394350492473518,
+      "M_question_pred": 0.6888774387379835,
+      "P_question_pred": 0.6959644039063432,
+      "M_residual": 0.0043043794438347716,
+      "P_residual": 0.14347064534100862
+    },
+    {
+      "qid": 470,
+      "question": "Do you believe in a personal God, spirit, or life force?",
+      "M": 0.7472527472527473,
+      "P": 0.92372234935164,
+      "M_question_pred": 0.7406922868705765,
+      "P_question_pred": 0.7783657509645197,
+      "M_residual": 0.00656046038217073,
+      "P_residual": 0.14535659838712034
+    },
+    {
+      "qid": 471,
+      "question": "Do you find comfort and strength from religion?",
+      "M": 0.6918918918918919,
+      "P": 0.875,
+      "M_question_pred": 0.6051300074659103,
+      "P_question_pred": 0.4627168833882738,
+      "M_residual": 0.08676188442598165,
+      "P_residual": 0.4122831166117262
+    },
+    {
+      "qid": 481,
+      "question": "Is the basic meaning of religion to make sense of life in this world?",
+      "M": 0.5760869565217391,
+      "P": 0.6851004575293416,
+      "M_question_pred": 0.6437315213869412,
+      "P_question_pred": 0.7098215015939884,
+      "M_residual": -0.0676445648652021,
+      "P_residual": -0.024721044064646813
+    },
+    {
+      "qid": 482,
+      "question": "Is your religion the only acceptable one?",
+      "M": 0.21468926553672316,
+      "P": 0.20830857187474247,
+      "M_question_pred": 0.47246198321429406,
+      "P_question_pred": 0.5393617256786502,
+      "M_residual": -0.25777271767757093,
+      "P_residual": -0.33105315380390765
+    },
+    {
+      "qid": 483,
+      "question": "Is abortion ever justified?",
+      "M": 0.4772727272727273,
+      "P": 0.911370005672726,
+      "M_question_pred": 0.4996093271438584,
+      "P_question_pred": 0.3798175849284441,
+      "M_residual": -0.022336599871131124,
+      "P_residual": 0.5315524207442819
+    },
+    {
+      "qid": 485,
+      "question": "Is euthanasia ever justified?",
+      "M": 0.6761363636363636,
+      "P": 0.19244391971664698,
+      "M_question_pred": 0.5099161335353006,
+      "P_question_pred": 0.49173222025909225,
+      "M_residual": 0.16622023010106302,
+      "P_residual": -0.29928830054244526
+    },
+    {
+      "qid": 487,
+      "question": "Do you believe there are absolutely clear guidelines about what is good and evil that always apply to everyone?",
+      "M": 0.47282608695652173,
+      "P": 0.6,
+      "M_question_pred": 0.6209230010966056,
+      "P_question_pred": 0.7554529470460193,
+      "M_residual": -0.14809691414008386,
+      "P_residual": -0.1554529470460193
+    },
+    {
+      "qid": 494,
+      "question": "Is euthanasia ever justifiable?",
+      "M": 0.4476744186046512,
+      "P": 0.4549248747913189,
+      "M_question_pred": 0.5708975110035299,
+      "P_question_pred": 0.3127168795841446,
+      "M_residual": -0.12322309239887874,
+      "P_residual": 0.14220799520717425
+    },
+    {
+      "qid": 497,
+      "question": "Do you agree that there are basic truths and meanings to be found in all the great religions of the world?",
+      "M": 0.8944444444444445,
+      "P": 0.856388595564942,
+      "M_question_pred": 0.6249461235047039,
+      "P_question_pred": 0.8522461009921669,
+      "M_residual": 0.2694983209397406,
+      "P_residual": 0.004142494572775046
+    },
+    {
+      "qid": 502,
+      "question": "Do you believe in a personal God?",
+      "M": 0.7559523809523809,
+      "P": 0.8113943140736304,
+      "M_question_pred": 0.7015468480495125,
+      "P_question_pred": 0.7258071883572962,
+      "M_residual": 0.054405532902868425,
+      "P_residual": 0.0855871257163342
+    },
+    {
+      "qid": 505,
+      "question": "Do you believe 'Thou shalt keep the Sabbath holy' still applies to you today?",
+      "M": 0.8154761904761905,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.6330032438530597,
+      "P_question_pred": 0.6940411975536727,
+      "M_residual": 0.18247294662313074,
+      "P_residual": -0.36070786422033935
+    },
+    {
+      "qid": 513,
+      "question": "Does 'Thou shalt keep the Sabbath holy' still apply fully today for most people?",
+      "M": 0.7005988023952096,
+      "P": 0.3481218574386276,
+      "M_question_pred": 0.5145634760252054,
+      "P_question_pred": 0.4839698752968906,
+      "M_residual": 0.1860353263700042,
+      "P_residual": -0.135848017858263
+    },
+    {
+      "qid": 517,
+      "question": "Are good manners in children especially important?",
+      "M": 0.8804347826086957,
+      "P": 0.8837481698389459,
+      "M_question_pred": 0.7930932734686785,
+      "P_question_pred": 0.8580824902530308,
+      "M_residual": 0.08734150914001715,
+      "P_residual": 0.025665679585915036
+    },
+    {
+      "qid": 518,
+      "question": "Is imagination especially important for children?",
+      "M": 0.864406779661017,
+      "P": 1.0,
+      "M_question_pred": 0.8199362553119033,
+      "P_question_pred": 0.7897098465056468,
+      "M_residual": 0.044470524349113694,
+      "P_residual": 0.2102901534943532
+    },
+    {
+      "qid": 528,
+      "question": "Do you find homosexuality justifiable?",
+      "M": 0.6428571428571429,
+      "P": 0.6207775535555135,
+      "M_question_pred": 0.5262024921265025,
+      "P_question_pred": 0.5876558347133343,
+      "M_residual": 0.11665465073064041,
+      "P_residual": 0.03312171884217918
+    },
+    {
+      "qid": 537,
+      "question": "Is homosexuality always justifiable?",
+      "M": 0.2832369942196532,
+      "P": 0.5331333933153387,
+      "M_question_pred": 0.5075762446963686,
+      "P_question_pred": 0.44674342422808566,
+      "M_residual": -0.22433925047671543,
+      "P_residual": 0.08638996908725305
+    },
+    {
+      "qid": 538,
+      "question": "Is prostitution ever justifiable?",
+      "M": 0.6407185628742516,
+      "P": 0.03681702668360864,
+      "M_question_pred": 0.5887582131910684,
+      "P_question_pred": 0.2792405437304275,
+      "M_residual": 0.051960349683183193,
+      "P_residual": -0.24242351704681886
+    },
+    {
+      "qid": 539,
+      "question": "Is euthanasia always justifiable?",
+      "M": 0.3312883435582822,
+      "P": 0.08851499634235553,
+      "M_question_pred": 0.49536031700146865,
+      "P_question_pred": 0.38854954209505943,
+      "M_residual": -0.16407197344318647,
+      "P_residual": -0.3000345457527039
+    },
+    {
+      "qid": 547,
+      "question": "Are good manners an essential quality for children to learn at home?",
+      "M": 0.8444444444444444,
+      "P": 1.0,
+      "M_question_pred": 0.7476487098725705,
+      "P_question_pred": 0.81758674131114,
+      "M_residual": 0.09679573457187396,
+      "P_residual": 0.18241325868886005
+    },
+    {
+      "qid": 554,
+      "question": "Do you think homosexuality can be justified?",
+      "M": 0.5307262569832403,
+      "P": 0.6800155307875022,
+      "M_question_pred": 0.5340901459834131,
+      "P_question_pred": 0.5932533404083759,
+      "M_residual": -0.003363889000172815,
+      "P_residual": 0.08676219037912636
+    },
+    {
+      "qid": 555,
+      "question": "Can prostitution ever be justified?",
+      "M": 0.4134078212290503,
+      "P": 0.18780787825042192,
+      "M_question_pred": 0.5582575672003107,
+      "P_question_pred": 0.4090431312728492,
+      "M_residual": -0.14484974597126044,
+      "P_residual": -0.22123525302242728
+    },
+    {
+      "qid": 558,
+      "question": "Is imagination especially important for children to learn at home?",
+      "M": 0.850828729281768,
+      "P": 1.0,
+      "M_question_pred": 0.8750816589098787,
+      "P_question_pred": 0.944017056253355,
+      "M_residual": -0.024252929628110653,
+      "P_residual": 0.05598294374664503
+    },
+    {
+      "qid": 560,
+      "question": "Would greater respect for authority be beneficial?",
+      "M": 0.550561797752809,
+      "P": 0.4,
+      "M_question_pred": 0.6332450712771459,
+      "P_question_pred": 0.5591105794370871,
+      "M_residual": -0.08268327352433691,
+      "P_residual": -0.15911057943708706
+    },
+    {
+      "qid": 561,
+      "question": "Do you closely follow traditions?",
+      "M": 0.5454545454545454,
+      "P": 0.36129989386467454,
+      "M_question_pred": 0.5667171204893859,
+      "P_question_pred": 0.704457645212187,
+      "M_residual": -0.021262575034840525,
+      "P_residual": -0.3431577513475125
+    },
+    {
+      "qid": 563,
+      "question": "Should public schools teach all religions?",
+      "M": 0.5574712643678161,
+      "P": 0.39626556016597503,
+      "M_question_pred": 0.5546393606344465,
+      "P_question_pred": 0.42159432426007115,
+      "M_residual": 0.0028319037333696118,
+      "P_residual": -0.025328764094096123
+    },
+    {
+      "qid": 568,
+      "question": "Is divorce justified?",
+      "M": 0.5705521472392638,
+      "P": 0.904021299310672,
+      "M_question_pred": 0.5289215988934161,
+      "P_question_pred": 0.518352446877185,
+      "M_residual": 0.041630548345847784,
+      "P_residual": 0.38566885243348703
+    },
+    {
+      "qid": 569,
+      "question": "Is beating one's wife ever justified?",
+      "M": 0.4624277456647399,
+      "P": 0.0,
+      "M_question_pred": 0.5541114590809532,
+      "P_question_pred": 0.5569067913724899,
+      "M_residual": -0.09168371341621329,
+      "P_residual": -0.5569067913724899
+    },
+    {
+      "qid": 577,
+      "question": "Can euthanasia ever be justified?",
+      "M": 0.6783625730994152,
+      "P": 0.3300455235204856,
+      "M_question_pred": 0.4968232478425264,
+      "P_question_pred": 0.35758940151053287,
+      "M_residual": 0.18153932525688876,
+      "P_residual": -0.02754387799004726
+    },
+    {
+      "qid": 580,
+      "question": "Should children learn tolerance and respect for others at home?",
+      "M": 0.8571428571428571,
+      "P": 1.0,
+      "M_question_pred": 0.7997350858427025,
+      "P_question_pred": 0.7778092966899932,
+      "M_residual": 0.05740777130015462,
+      "P_residual": 0.2221907033100068
+    },
+    {
+      "qid": 583,
+      "question": "Should we emphasize tradition more than high technology?",
+      "M": 0.47093023255813954,
+      "P": 0.14710913445090662,
+      "M_question_pred": 0.5837313812808227,
+      "P_question_pred": 0.5059153658162197,
+      "M_residual": -0.11280114872268315,
+      "P_residual": -0.35880623136531303
+    },
+    {
+      "qid": 584,
+      "question": "Should humans coexist with nature instead of mastering it?",
+      "M": 0.793939393939394,
+      "P": 0.9656319290465631,
+      "M_question_pred": 0.5396999100402059,
+      "P_question_pred": 0.4943751899035387,
+      "M_residual": 0.25423948389918805,
+      "P_residual": 0.47125673914302446
+    },
+    {
+      "qid": 604,
+      "question": "Do you approve of abortion if the woman is not married?",
+      "M": 0.5227272727272727,
+      "P": 0.3154550076258261,
+      "M_question_pred": 0.5423965394627881,
+      "P_question_pred": 0.5929486230288172,
+      "M_residual": -0.01966926673551539,
+      "P_residual": -0.2774936154029911
+    },
+    {
+      "qid": 608,
+      "question": "Is having neighbors with AIDS acceptable to you?",
+      "M": 0.5511363636363636,
+      "P": 1.0,
+      "M_question_pred": 0.5231426828835926,
+      "P_question_pred": 0.6522629595190476,
+      "M_residual": 0.02799368075277109,
+      "P_residual": 0.34773704048095244
+    },
+    {
+      "qid": 609,
+      "question": "Is having homosexual neighbors acceptable?",
+      "M": 0.627906976744186,
+      "P": 0.9,
+      "M_question_pred": 0.45231607617766556,
+      "P_question_pred": 0.5444831286510172,
+      "M_residual": 0.1755909005665205,
+      "P_residual": 0.3555168713489828
+    },
+    {
+      "qid": 612,
+      "question": "Can most people be trusted?",
+      "M": 0.4502923976608187,
+      "P": 0.1824817518248175,
+      "M_question_pred": 0.5589434069634841,
+      "P_question_pred": 0.6111329227993226,
+      "M_residual": -0.10865100930266541,
+      "P_residual": -0.4286511709745051
+    },
+    {
+      "qid": 617,
+      "question": "Do you trust people of another religion?",
+      "M": 0.6416184971098265,
+      "P": 0.9067861715749039,
+      "M_question_pred": 0.4666831274641293,
+      "P_question_pred": 0.5789323219252973,
+      "M_residual": 0.17493536964569723,
+      "P_residual": 0.3278538496496066
+    },
+    {
+      "qid": 619,
+      "question": "Do you have confidence in churches?",
+      "M": 0.6845238095238095,
+      "P": 0.636568848758465,
+      "M_question_pred": 0.4624249263667405,
+      "P_question_pred": 0.4198497279675326,
+      "M_residual": 0.22209888315706905,
+      "P_residual": 0.21671912079093236
+    },
+    {
+      "qid": 623,
+      "question": "Do you have confidence in the courts?",
+      "M": 0.4011627906976744,
+      "P": 0.259249018415086,
+      "M_question_pred": 0.468035810316078,
+      "P_question_pred": 0.34939738466383785,
+      "M_residual": -0.06687301961840358,
+      "P_residual": -0.09014836624875183
+    },
+    {
+      "qid": 625,
+      "question": "Do you have a lot of confidence in universities?",
+      "M": 0.6091954022988506,
+      "P": 0.6766773162939298,
+      "M_question_pred": 0.4773817305924159,
+      "P_question_pred": 0.3201344817897987,
+      "M_residual": 0.1318136717064347,
+      "P_residual": 0.3565428345041311
+    },
+    {
+      "qid": 626,
+      "question": "Do you have a lot of confidence in banks?",
+      "M": 0.41040462427745666,
+      "P": 0.0,
+      "M_question_pred": 0.5171323154098851,
+      "P_question_pred": 0.4272667283701843,
+      "M_residual": -0.10672769113242847,
+      "P_residual": -0.4272667283701843
+    },
+    {
+      "qid": 630,
+      "question": "Do you have a lot of confidence in the United Nations?",
+      "M": 0.6742857142857143,
+      "P": 0.708888114325549,
+      "M_question_pred": 0.49821914281492474,
+      "P_question_pred": 0.2801235695330994,
+      "M_residual": 0.17606657147078952,
+      "P_residual": 0.4287645447924496
+    },
+    {
+      "qid": 631,
+      "question": "Do you have a lot of confidence in the World Bank?",
+      "M": 0.4329268292682927,
+      "P": 0.31598062953995154,
+      "M_question_pred": 0.5357790060195201,
+      "P_question_pred": 0.44241804745479485,
+      "M_residual": -0.10285217675122743,
+      "P_residual": -0.1264374179148433
+    },
+    {
+      "qid": 632,
+      "question": "Do you have a great deal of confidence in the World Health Organization (WHO)?",
+      "M": 0.3430232558139535,
+      "P": 1.0,
+      "M_question_pred": 0.4833798665790299,
+      "P_question_pred": 0.5691924202104351,
+      "M_residual": -0.14035661076507644,
+      "P_residual": 0.43080757978956485
+    },
+    {
+      "qid": 642,
+      "question": "Do you believe that women are less corrupt than men?",
+      "M": 0.6211180124223602,
+      "P": 1.0,
+      "M_question_pred": 0.5694953980452311,
+      "P_question_pred": 0.5842494951132351,
+      "M_residual": 0.05162261437712912,
+      "P_residual": 0.4157505048867649
+    },
+    {
+      "qid": 647,
+      "question": "Is there a great deal of respect for individual human rights in your country nowadays?",
+      "M": 0.36046511627906974,
+      "P": 0.6040417818299293,
+      "M_question_pred": 0.6264185532851145,
+      "P_question_pred": 0.6043565429598599,
+      "M_residual": -0.2659534370060448,
+      "P_residual": -0.00031476112993056304
+    },
+    {
+      "qid": 652,
+      "question": "Are you satisfied with the system of social security?",
+      "M": 0.23391812865497075,
+      "P": 0.0,
+      "M_question_pred": 0.3425991711763154,
+      "P_question_pred": 0.23874133258292907,
+      "M_residual": -0.10868104252134464,
+      "P_residual": -0.23874133258292907
+    },
+    {
+      "qid": 656,
+      "question": "Would you like to have people of a different race as neighbors?",
+      "M": 0.5576923076923077,
+      "P": 1.0,
+      "M_question_pred": 0.43285870074837196,
+      "P_question_pred": 0.4065461259700988,
+      "M_residual": 0.12483360694393575,
+      "P_residual": 0.5934538740299011
+    },
+    {
+      "qid": 657,
+      "question": "Would you dislike having people who have AIDS as neighbors?",
+      "M": 0.20382165605095542,
+      "P": 0.0,
+      "M_question_pred": 0.44533290502061595,
+      "P_question_pred": 0.795402585840339,
+      "M_residual": -0.24151124896966053,
+      "P_residual": -0.795402585840339
+    },
+    {
+      "qid": 664,
+      "question": "Are friends and acquaintances important in your life?",
+      "M": 0.8050314465408805,
+      "P": 1.0,
+      "M_question_pred": 0.7943916951695098,
+      "P_question_pred": 0.8993260200234748,
+      "M_residual": 0.010639751371370743,
+      "P_residual": 0.10067397997652516
+    },
+    {
+      "qid": 676,
+      "question": "Are you a member of any professional associations?",
+      "M": 0.4805194805194805,
+      "P": 1.0,
+      "M_question_pred": 0.6003594958862866,
+      "P_question_pred": 0.8057331253317077,
+      "M_residual": -0.11984001536680605,
+      "P_residual": 0.1942668746682923
+    },
+    {
+      "qid": 694,
+      "question": "Is the opportunity to repay something or give something back an important reason for you doing voluntary work?",
+      "M": 0.7051282051282052,
+      "P": 1.0,
+      "M_question_pred": 0.5991000153949598,
+      "P_question_pred": 0.5627299969541422,
+      "M_residual": 0.10602818973324535,
+      "P_residual": 0.43727000304585784
+    },
+    {
+      "qid": 707,
+      "question": "Do you want Muslims as neighbors?",
+      "M": 0.3353658536585366,
+      "P": 0.7189952904238619,
+      "M_question_pred": 0.4597973754536517,
+      "P_question_pred": 0.7458769893557955,
+      "M_residual": -0.12443152179511507,
+      "P_residual": -0.026881698931933595
+    },
+    {
+      "qid": 708,
+      "question": "Do you want people with AIDS as neighbors?",
+      "M": 0.3475609756097561,
+      "P": 1.0,
+      "M_question_pred": 0.37736474086580135,
+      "P_question_pred": 0.6084333692972334,
+      "M_residual": -0.029803765256045278,
+      "P_residual": 0.39156663070276665
+    },
+    {
+      "qid": 709,
+      "question": "Do you want to have Jews as neighbors?",
+      "M": 0.34375,
+      "P": 1.0,
+      "M_question_pred": 0.48542472443028567,
+      "P_question_pred": 0.7987723736164382,
+      "M_residual": -0.14167472443028567,
+      "P_residual": 0.20122762638356184
+    },
+    {
+      "qid": 714,
+      "question": "Do you have a lot of confidence in the education system?",
+      "M": 0.34545454545454546,
+      "P": 0.15384615384615385,
+      "M_question_pred": 0.4687380684174089,
+      "P_question_pred": 0.23785844874317436,
+      "M_residual": -0.12328352296286343,
+      "P_residual": -0.0840122948970205
+    },
+    {
+      "qid": 715,
+      "question": "Do you have confidence in the legal system?",
+      "M": 0.4378698224852071,
+      "P": 0.303921568627451,
+      "M_question_pred": 0.41091143775673855,
+      "P_question_pred": 0.24370429885125033,
+      "M_residual": 0.026958384728468565,
+      "P_residual": 0.06021726977620068
+    },
+    {
+      "qid": 717,
+      "question": "Do you have a great deal of confidence in the police?",
+      "M": 0.34591194968553457,
+      "P": 0.03494461548227378,
+      "M_question_pred": 0.5201685923324375,
+      "P_question_pred": 0.44901041147707377,
+      "M_residual": -0.17425664264690294,
+      "P_residual": -0.4140657959948
+    },
+    {
+      "qid": 718,
+      "question": "Do you have a lot of confidence in major companies?",
+      "M": 0.4678362573099415,
+      "P": 0.17903723025847762,
+      "M_question_pred": 0.4773817305924159,
+      "P_question_pred": 0.31347365731191373,
+      "M_residual": -0.009545473282474404,
+      "P_residual": -0.1344364270534361
+    },
+    {
+      "qid": 722,
+      "question": "Do you think throwing away litter in a public place can ever be justified?",
+      "M": 0.37341772151898733,
+      "P": 0.020755500207555,
+      "M_question_pred": 0.5689951407052058,
+      "P_question_pred": 0.5145229082283422,
+      "M_residual": -0.19557741918621852,
+      "P_residual": -0.4937674080207872
+    },
+    {
+      "qid": 730,
+      "question": "Do you trust Russians a lot?",
+      "M": 0.3090909090909091,
+      "P": 0.15107577174929843,
+      "M_question_pred": 0.5671877619623352,
+      "P_question_pred": 0.49666046774224876,
+      "M_residual": -0.25809685287142614,
+      "P_residual": -0.34558469599295033
+    },
+    {
+      "qid": 736,
+      "question": "Do you believe people of different religions are just as moral as those of your own?",
+      "M": 0.5057471264367817,
+      "P": 0.9111289031224981,
+      "M_question_pred": 0.595914017404764,
+      "P_question_pred": 0.6463984107893728,
+      "M_residual": -0.09016689096798236,
+      "P_residual": 0.2647304923331253
+    },
+    {
+      "qid": 744,
+      "question": "Do you frequently talk with friends or colleagues for information?",
+      "M": 0.7134502923976608,
+      "P": 1.0,
+      "M_question_pred": 0.5356437416658143,
+      "P_question_pred": 0.5265409786607643,
+      "M_residual": 0.17780655073184648,
+      "P_residual": 0.4734590213392357
+    },
+    {
+      "qid": 756,
+      "question": "Would you be uncomfortable having people of a different race as neighbors?",
+      "M": 0.24691358024691357,
+      "P": 0.16666666666666669,
+      "M_question_pred": 0.5077383360536167,
+      "P_question_pred": 0.6382475901825074,
+      "M_residual": -0.26082475580670317,
+      "P_residual": -0.47158092351584074
+    },
+    {
+      "qid": 758,
+      "question": "Would you be okay with having Muslims as neighbors?",
+      "M": 0.49390243902439024,
+      "P": 0.6402010050251257,
+      "M_question_pred": 0.433412940996854,
+      "P_question_pred": 0.5734182581615226,
+      "M_residual": 0.060489498027536226,
+      "P_residual": 0.06678274686360308
+    },
+    {
+      "qid": 780,
+      "question": "Do you dislike being with people whose ideas, beliefs, or values are different from your own?",
+      "M": 0.30538922155688625,
+      "P": 0.0,
+      "M_question_pred": 0.5475229655085206,
+      "P_question_pred": 0.7785211949529061,
+      "M_residual": -0.2421337439516344,
+      "P_residual": -0.7785211949529061
+    },
+    {
+      "qid": 782,
+      "question": "Do you prefer not to have people of a different race as neighbors?",
+      "M": 0.34355828220858897,
+      "P": 0.07169970476592157,
+      "M_question_pred": 0.40329890858541095,
+      "P_question_pred": 0.663335982918831,
+      "M_residual": -0.05974062637682198,
+      "P_residual": -0.5916362781529094
+    },
+    {
+      "qid": 794,
+      "question": "Should employers prioritize citizens over immigrants when jobs are scarce?",
+      "M": 0.610062893081761,
+      "P": 0.5545087483176313,
+      "M_question_pred": 0.5203242096462874,
+      "P_question_pred": 0.2363476981772737,
+      "M_residual": 0.08973868343547353,
+      "P_residual": 0.3181610501403576
+    },
+    {
+      "qid": 795,
+      "question": "Do you believe the impact of immigrants on the development of your country is positive?",
+      "M": 0.7278911564625851,
+      "P": 0.5524628921007093,
+      "M_question_pred": 0.6127073858821945,
+      "P_question_pred": 0.6961664883750365,
+      "M_residual": 0.11518377058039053,
+      "P_residual": -0.14370359627432716
+    },
+    {
+      "qid": 800,
+      "question": "Do you think immigration increases unemployment?",
+      "M": 0.44516129032258067,
+      "P": 0.47953067210814954,
+      "M_question_pred": 0.5304280143186395,
+      "P_question_pred": 0.45377807063860076,
+      "M_residual": -0.08526672399605884,
+      "P_residual": 0.025752601469548775
+    },
+    {
+      "qid": 811,
+      "question": "When jobs are scarce, should employers give priority to your nationality over immigrants?",
+      "M": 0.484472049689441,
+      "P": 0.03881987577639751,
+      "M_question_pred": 0.5862097188995017,
+      "P_question_pred": 0.6119240296505764,
+      "M_residual": -0.10173766921006067,
+      "P_residual": -0.5731041538741788
+    },
+    {
+      "qid": 814,
+      "question": "Are either of your parents immigrants to this country?",
+      "M": 0.5900621118012422,
+      "P": 1.0,
+      "M_question_pred": 0.6097425605130022,
+      "P_question_pred": 0.6788718620602149,
+      "M_residual": -0.01968044871176,
+      "P_residual": 0.3211281379397851
+    },
+    {
+      "qid": 822,
+      "question": "Do you prefer not to have Muslims as neighbors?",
+      "M": 0.4647058823529412,
+      "P": 0.36958017894012385,
+      "M_question_pred": 0.466024440839534,
+      "P_question_pred": 0.684135259861812,
+      "M_residual": -0.0013185584865927913,
+      "P_residual": -0.31455508092168816
+    },
+    {
+      "qid": 827,
+      "question": "Is the respondent male?",
+      "M": 0.3931034482758621,
+      "P": 0.24103794810259488,
+      "M_question_pred": 0.5566137840077723,
+      "P_question_pred": 0.5984923369524122,
+      "M_residual": -0.1635103357319102,
+      "P_residual": -0.35745438884981734
+    },
+    {
+      "qid": 835,
+      "question": "Have you attained a college degree or higher?",
+      "M": 0.68125,
+      "P": 0.6666666666666667,
+      "M_question_pred": 0.5531950349086596,
+      "P_question_pred": 0.6597756484403918,
+      "M_residual": 0.1280549650913404,
+      "P_residual": 0.006891018226274914
+    },
+    {
+      "qid": 856,
+      "question": "Are you currently employed in a profession or occupation?",
+      "M": 0.6604938271604939,
+      "P": 1.0,
+      "M_question_pred": 0.5059807810475495,
+      "P_question_pred": 0.7372508845254191,
+      "M_residual": 0.15451304611294436,
+      "P_residual": 0.2627491154745809
+    },
+    {
+      "qid": 875,
+      "question": "Do you think that older people are not respected much these days?",
+      "M": 0.6023391812865497,
+      "P": 0.9521814504478474,
+      "M_question_pred": 0.44466111514603013,
+      "P_question_pred": 0.3725958179720758,
+      "M_residual": 0.1576780661405196,
+      "P_residual": 0.5795856324757716
+    },
+    {
+      "qid": 876,
+      "question": "Do you think older people are a burden on society?",
+      "M": 0.23837209302325582,
+      "P": 0.0,
+      "M_question_pred": 0.6328572092577887,
+      "P_question_pred": 0.6485976476335289,
+      "M_residual": -0.39448511623453286,
+      "P_residual": -0.6485976476335289
+    },
+    {
+      "qid": 883,
+      "question": "Have you attained a higher education degree?",
+      "M": 0.654320987654321,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.5407987991123847,
+      "P_question_pred": 0.6192483305295255,
+      "M_residual": 0.1135221885419363,
+      "P_residual": -0.28591499719619223
+    },
+    {
+      "qid": 884,
+      "question": "Do you agree that a child needs a home with both a father and a mother to grow up happily?",
+      "M": 0.6993865030674846,
+      "P": 1.0,
+      "M_question_pred": 0.6663837722463217,
+      "P_question_pred": 0.6827726016507155,
+      "M_residual": 0.033002730821162896,
+      "P_residual": 0.3172273983492845
+    },
+    {
+      "qid": 904,
+      "question": "Were you and your mother very close while you were growing up?",
+      "M": 0.475,
+      "P": 0.6926143914942092,
+      "M_question_pred": 0.6264931516923405,
+      "P_question_pred": 0.6753996840951386,
+      "M_residual": -0.15149315169234057,
+      "P_residual": 0.017214707399070606
+    },
+    {
+      "qid": 921,
+      "question": "Do you agree that science and technology are making our lives healthier, easier, and more comfortable?",
+      "M": 0.71875,
+      "P": 0.6993420376272231,
+      "M_question_pred": 0.6317026695944565,
+      "P_question_pred": 0.8274504802909229,
+      "M_residual": 0.08704733040554347,
+      "P_residual": -0.1281084426636998
+    },
+    {
+      "qid": 922,
+      "question": "Do you agree that because of science and technology, there will be more opportunities for the next generation?",
+      "M": 0.6036585365853658,
+      "P": 1.0,
+      "M_question_pred": 0.6742541043960264,
+      "P_question_pred": 0.7217276753191021,
+      "M_residual": -0.07059556781066056,
+      "P_residual": 0.2782723246808979
+    },
+    {
+      "qid": 923,
+      "question": "Do you agree that we depend too much on science and not enough on faith?",
+      "M": 0.5333333333333333,
+      "P": 0.6139857288481142,
+      "M_question_pred": 0.5732160872276317,
+      "P_question_pred": 0.7059374694320075,
+      "M_residual": -0.039882753894298406,
+      "P_residual": -0.09195174058389333
+    },
+    {
+      "qid": 925,
+      "question": "Do you agree that it is not important for you to know about science in your daily life?",
+      "M": 0.21893491124260356,
+      "P": 0.0,
+      "M_question_pred": 0.5971505192121231,
+      "P_question_pred": 0.6653383086456852,
+      "M_residual": -0.3782156079695196,
+      "P_residual": -0.6653383086456852
+    },
+    {
+      "qid": 926,
+      "question": "Do you think science and technology have made the world a lot better?",
+      "M": 0.6491228070175439,
+      "P": 0.8030463334549435,
+      "M_question_pred": 0.5713323534910701,
+      "P_question_pred": 0.6609810159294855,
+      "M_residual": 0.07779045352647374,
+      "P_residual": 0.14206531752545792
+    },
+    {
+      "qid": 927,
+      "question": "Do you use mobile phones to obtain information daily?",
+      "M": 0.7215909090909091,
+      "P": 1.0,
+      "M_question_pred": 0.5399258861696743,
+      "P_question_pred": 0.5282112970704105,
+      "M_residual": 0.18166502292123476,
+      "P_residual": 0.4717887029295895
+    },
+    {
+      "qid": 932,
+      "question": "Do you agree that science and technology make our way of life change too fast?",
+      "M": 0.7125,
+      "P": 1.0,
+      "M_question_pred": 0.6202214084547264,
+      "P_question_pred": 0.7205032847006103,
+      "M_residual": 0.09227859154527362,
+      "P_residual": 0.2794967152993897
+    },
+    {
+      "qid": 933,
+      "question": "Is poor air quality a serious issue in your community?",
+      "M": 0.75,
+      "P": 1.0,
+      "M_question_pred": 0.7232991423354949,
+      "P_question_pred": 0.8062102412926236,
+      "M_residual": 0.02670085766450514,
+      "P_residual": 0.19378975870737636
+    },
+    {
+      "qid": 934,
+      "question": "Is global warming considered a very serious issue worldwide?",
+      "M": 0.6848484848484848,
+      "P": 0.975609756097561,
+      "M_question_pred": 0.6640795555287029,
+      "P_question_pred": 0.8404879114814061,
+      "M_residual": 0.020768929319781915,
+      "P_residual": 0.13512184461615484
+    },
+    {
+      "qid": 935,
+      "question": "Is the loss of plant or animal species or biodiversity worldwide very serious?",
+      "M": 0.7428571428571429,
+      "P": 1.0,
+      "M_question_pred": 0.5207622746931787,
+      "P_question_pred": 0.7252983330030152,
+      "M_residual": 0.22209486816396418,
+      "P_residual": 0.27470166699698484
+    },
+    {
+      "qid": 936,
+      "question": "Is pollution of rivers, lakes, and oceans worldwide very serious?",
+      "M": 0.7361963190184049,
+      "P": 1.0,
+      "M_question_pred": 0.7291481615852805,
+      "P_question_pred": 0.8891949772386403,
+      "M_residual": 0.007048157433124369,
+      "P_residual": 0.11080502276135973
+    },
+    {
+      "qid": 937,
+      "question": "Do you think the world is better off because of science and technology?",
+      "M": 0.7345679012345679,
+      "P": 0.8454403443607457,
+      "M_question_pred": 0.6159927026439047,
+      "P_question_pred": 0.7771166436438283,
+      "M_residual": 0.11857519859066323,
+      "P_residual": 0.0683237007169174
+    },
+    {
+      "qid": 943,
+      "question": "Would more emphasis on technology be beneficial?",
+      "M": 0.7159763313609467,
+      "P": 1.0,
+      "M_question_pred": 0.7155515589015297,
+      "P_question_pred": 0.7003469955185684,
+      "M_residual": 0.00042477245941707764,
+      "P_residual": 0.2996530044814316
+    },
+    {
+      "qid": 944,
+      "question": "Do you have confidence in universities?",
+      "M": 0.5379746835443038,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.4534083670835538,
+      "P_question_pred": 0.37871381499577733,
+      "M_residual": 0.08456631646074997,
+      "P_residual": -0.04538048166244402
+    },
+    {
+      "qid": 945,
+      "question": "Do science and technology make life healthier and easier?",
+      "M": 0.6303030303030303,
+      "P": 0.8841331320160178,
+      "M_question_pred": 0.6790382039407854,
+      "P_question_pred": 0.8255400424305208,
+      "M_residual": -0.04873517363775515,
+      "P_residual": 0.05859308958549703
+    },
+    {
+      "qid": 946,
+      "question": "Do you believe that science creates opportunities for the next generation?",
+      "M": 0.7951807228915663,
+      "P": 1.0,
+      "M_question_pred": 0.6614194048493445,
+      "P_question_pred": 0.7621482268754581,
+      "M_residual": 0.1337613180422218,
+      "P_residual": 0.23785177312454187
+    },
+    {
+      "qid": 947,
+      "question": "Does science break down moral values?",
+      "M": 0.3727810650887574,
+      "P": 0.23913043478260873,
+      "M_question_pred": 0.5249579235416273,
+      "P_question_pred": 0.606589558734074,
+      "M_residual": -0.15217685845286988,
+      "P_residual": -0.3674591239514653
+    },
+    {
+      "qid": 948,
+      "question": "Do you think that knowing about science is unimportant in daily life?",
+      "M": 0.16477272727272727,
+      "P": 0.0,
+      "M_question_pred": 0.5509694963398287,
+      "P_question_pred": 0.6796705002941863,
+      "M_residual": -0.38619676906710143,
+      "P_residual": -0.6796705002941863
+    },
+    {
+      "qid": 954,
+      "question": "Would you say you are happy?",
+      "M": 0.625,
+      "P": 1.0,
+      "M_question_pred": 0.5974170401654385,
+      "P_question_pred": 0.525451071437227,
+      "M_residual": 0.027582959834561493,
+      "P_residual": 0.474548928562773
+    },
+    {
+      "qid": 961,
+      "question": "Are you satisfied with the educational system in our country?",
+      "M": 0.17341040462427745,
+      "P": 0.125,
+      "M_question_pred": 0.3001448109339351,
+      "P_question_pred": 0.2570254140681531,
+      "M_residual": -0.12673440630965763,
+      "P_residual": -0.1320254140681531
+    },
+    {
+      "qid": 962,
+      "question": "Are you satisfied with the healthcare system in our country?",
+      "M": 0.23125,
+      "P": 0.13636363636363635,
+      "M_question_pred": 0.26361637901161616,
+      "P_question_pred": 0.22143276673297801,
+      "M_residual": -0.03236637901161615,
+      "P_residual": -0.08506913036934166
+    },
+    {
+      "qid": 963,
+      "question": "Are you satisfied with the opportunities for professional development and promotion in your current job?",
+      "M": 0.3959731543624161,
+      "P": 0.0,
+      "M_question_pred": 0.4060137268262446,
+      "P_question_pred": 0.5390617099335029,
+      "M_residual": -0.010040572463828501,
+      "P_residual": -0.5390617099335029
+    },
+    {
+      "qid": 965,
+      "question": "Are you satisfied with the quality of the roads and highways in your area?",
+      "M": 0.34375,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.39796040662202825,
+      "P_question_pred": 0.3725510390318012,
+      "M_residual": -0.05421040662202825,
+      "P_residual": -0.039217705698467886
+    },
+    {
+      "qid": 966,
+      "question": "Are you satisfied with the quality of the schools in your area?",
+      "M": 0.3037974683544304,
+      "P": 0.27845934379457915,
+      "M_question_pred": 0.3509900188441694,
+      "P_question_pred": 0.32885466317907386,
+      "M_residual": -0.04719255048973903,
+      "P_residual": -0.05039531938449471
+    },
+    {
+      "qid": 967,
+      "question": "Are you satisfied with the quality of air in your city or area?",
+      "M": 0.23076923076923078,
+      "P": 0.04422382671480144,
+      "M_question_pred": 0.3458993475297133,
+      "P_question_pred": 0.3839264017912035,
+      "M_residual": -0.11513011676048251,
+      "P_residual": -0.33970257507640206
+    },
+    {
+      "qid": 969,
+      "question": "Are you satisfied with the quality of health care in your area?",
+      "M": 0.3048780487804878,
+      "P": 0.024193548387096774,
+      "M_question_pred": 0.33156549961754456,
+      "P_question_pred": 0.282390881459519,
+      "M_residual": -0.02668745083705676,
+      "P_residual": -0.25819733307242226
+    },
+    {
+      "qid": 970,
+      "question": "Are you satisfied with the quality of housing in your area?",
+      "M": 0.2962962962962963,
+      "P": 0.5,
+      "M_question_pred": 0.3234401130359454,
+      "P_question_pred": 0.282390881459519,
+      "M_residual": -0.027143816739649107,
+      "P_residual": 0.21760911854048098
+    },
+    {
+      "qid": 972,
+      "question": "Are you happy?",
+      "M": 0.6294117647058823,
+      "P": 1.0,
+      "M_question_pred": 0.45942984073139254,
+      "P_question_pred": 0.740958919002628,
+      "M_residual": 0.1699819239744898,
+      "P_residual": 0.259041080997372
+    },
+    {
+      "qid": 981,
+      "question": "Have you felt bored at any time during the past few weeks?",
+      "M": 0.4727272727272727,
+      "P": 0.8817934782608695,
+      "M_question_pred": 0.5900721622269467,
+      "P_question_pred": 0.7425283118738191,
+      "M_residual": -0.11734488949967398,
+      "P_residual": 0.13926516638705044
+    },
+    {
+      "qid": 1005,
+      "question": "Do you feel very lonely?",
+      "M": 0.2976190476190476,
+      "P": 0.5270501138952164,
+      "M_question_pred": 0.6626427974461286,
+      "P_question_pred": 0.7668183600937799,
+      "M_residual": -0.365023749827081,
+      "P_residual": -0.23976824619856352
+    },
+    {
+      "qid": 1023,
+      "question": "Do you have confidence in the police?",
+      "M": 0.3107344632768362,
+      "P": 0.11640646398247056,
+      "M_question_pred": 0.48353757829586824,
+      "P_question_pred": 0.3474710843990405,
+      "M_residual": -0.17280311501903206,
+      "P_residual": -0.23106462041656994
+    },
+    {
+      "qid": 1024,
+      "question": "Do you have confidence in the North Atlantic Treaty Organization (NATO)?",
+      "M": 0.5657142857142857,
+      "P": 0.5,
+      "M_question_pred": 0.45261507635020204,
+      "P_question_pred": 0.420016757015714,
+      "M_residual": 0.11309920936408369,
+      "P_residual": 0.079983242984286
+    },
+    {
+      "qid": 1026,
+      "question": "Do you believe that any journalists and media are involved in corruption?",
+      "M": 0.8043478260869565,
+      "P": 1.0,
+      "M_question_pred": 0.7563622602903293,
+      "P_question_pred": 1.0574526745320845,
+      "M_residual": 0.04798556579662727,
+      "P_residual": -0.05745267453208447
+    },
+    {
+      "qid": 1027,
+      "question": "Is there a high risk in your country of being held accountable for giving or receiving a bribe, gift, or favor in return for public service?",
+      "M": 0.3575757575757576,
+      "P": 0.16666666666666666,
+      "M_question_pred": 0.5285880807412285,
+      "P_question_pred": 0.5520728305226047,
+      "M_residual": -0.17101232316547094,
+      "P_residual": -0.38540616385593807
+    },
+    {
+      "qid": 1028,
+      "question": "Do you agree that immigration increases the crime rate?",
+      "M": 0.47305389221556887,
+      "P": 0.4219953130231001,
+      "M_question_pred": 0.549053426116168,
+      "P_question_pred": 0.3467779891744789,
+      "M_residual": -0.07599953390059916,
+      "P_residual": 0.07521732384862123
+    },
+    {
+      "qid": 1029,
+      "question": "Do you think immigration increases the risks of terrorism?",
+      "M": 0.56,
+      "P": 0.0,
+      "M_question_pred": 0.5282532021868827,
+      "P_question_pred": 0.5323550592340052,
+      "M_residual": 0.0317467978131174,
+      "P_residual": -0.5323550592340052
+    },
+    {
+      "qid": 1035,
+      "question": "Does sexual harassment occur frequently in your neighborhood?",
+      "M": 0.6011560693641619,
+      "P": 1.0,
+      "M_question_pred": 0.5819420632126056,
+      "P_question_pred": 0.6011358334824649,
+      "M_residual": 0.01921400615155633,
+      "P_residual": 0.3988641665175351
+    },
+    {
+      "qid": 1042,
+      "question": "Are you very worried about a terrorist attack?",
+      "M": 0.5142857142857142,
+      "P": 1.0,
+      "M_question_pred": 0.39058816337113894,
+      "P_question_pred": 0.7334730484130263,
+      "M_residual": 0.1236975509145753,
+      "P_residual": 0.2665269515869737
+    },
+    {
+      "qid": 1045,
+      "question": "Do you consider maintaining order in the nation the next most important thing?",
+      "M": 0.7485380116959064,
+      "P": 1.0,
+      "M_question_pred": 0.6579137274893186,
+      "P_question_pred": 0.5935009079727342,
+      "M_residual": 0.09062428420658775,
+      "P_residual": 0.40649909202726575
+    },
+    {
+      "qid": 1047,
+      "question": "Do you find the death penalty justifiable?",
+      "M": 0.5,
+      "P": 0.0,
+      "M_question_pred": 0.5705165517005979,
+      "P_question_pred": 0.5667888679101665,
+      "M_residual": -0.0705165517005979,
+      "P_residual": -0.5667888679101665
+    },
+    {
+      "qid": 1049,
+      "question": "Should the government have the right to monitor all emails and information exchanged on the Internet?",
+      "M": 0.5084745762711864,
+      "P": 0.0,
+      "M_question_pred": 0.6426110797678185,
+      "P_question_pred": 0.591300338656746,
+      "M_residual": -0.1341365034966321,
+      "P_residual": -0.591300338656746
+    },
+    {
+      "qid": 1052,
+      "question": "Is it essential for the army to take over when the government is incompetent in a democracy?",
+      "M": 0.5294117647058824,
+      "P": 0.3890053575588167,
+      "M_question_pred": 0.6008200307571551,
+      "P_question_pred": 0.5181427649238066,
+      "M_residual": -0.0714082660512727,
+      "P_residual": -0.1291374073649899
+    },
+    {
+      "qid": 1053,
+      "question": "Is the current government performing well in providing security in the country?",
+      "M": 0.4502923976608187,
+      "P": 0.25661799073693753,
+      "M_question_pred": 0.42018301204172037,
+      "P_question_pred": 0.2595859733347059,
+      "M_residual": 0.030109385619098317,
+      "P_residual": -0.0029679825977683705
+    },
+    {
+      "qid": 1054,
+      "question": "Do you value living in secure surroundings?",
+      "M": 0.8,
+      "P": 1.0,
+      "M_question_pred": 0.6399471690781636,
+      "P_question_pred": 0.7707587830175849,
+      "M_residual": 0.16005283092183642,
+      "P_residual": 0.22924121698241506
+    },
+    {
+      "qid": 1055,
+      "question": "Is poor water quality a serious issue in your community?",
+      "M": 0.7790697674418605,
+      "P": 0.9092289010321797,
+      "M_question_pred": 0.7189767100361777,
+      "P_question_pred": 0.8654739910864284,
+      "M_residual": 0.060093057405682826,
+      "P_residual": 0.043754909945751264
+    },
+    {
+      "qid": 1056,
+      "question": "Is poor sewage and sanitation a serious issue in your community?",
+      "M": 0.8588957055214724,
+      "P": 0.9872448979591837,
+      "M_question_pred": 0.7347029214979615,
+      "P_question_pred": 0.902595065488333,
+      "M_residual": 0.12419278402351097,
+      "P_residual": 0.08464983247085067
+    },
+    {
+      "qid": 1060,
+      "question": "Do you have a lot of confidence in NATO?",
+      "M": 0.5773809523809523,
+      "P": 0.020923656927426957,
+      "M_question_pred": 0.49916490750943165,
+      "P_question_pred": 0.4272667283701843,
+      "M_residual": 0.07821604487152067,
+      "P_residual": -0.40634307144275733
+    },
+    {
+      "qid": 1063,
+      "question": "Do you think killing in self-defense can be justified?",
+      "M": 0.6763005780346821,
+      "P": 1.0,
+      "M_question_pred": 0.5176352831244649,
+      "P_question_pred": 0.44340086697728065,
+      "M_residual": 0.1586652949102172,
+      "P_residual": 0.5565991330227194
+    },
+    {
+      "qid": 1066,
+      "question": "Do you feel that living in secure surroundings is very important to you?",
+      "M": 0.8571428571428571,
+      "P": 1.0,
+      "M_question_pred": 0.7355453250406765,
+      "P_question_pred": 0.9038081472692546,
+      "M_residual": 0.1215975321021806,
+      "P_residual": 0.09619185273074538
+    },
+    {
+      "qid": 1074,
+      "question": "Can violence against others be justified?",
+      "M": 0.4175824175824176,
+      "P": 0.0,
+      "M_question_pred": 0.5499387454432362,
+      "P_question_pred": 0.6763746513845409,
+      "M_residual": -0.13235632786081858,
+      "P_residual": -0.6763746513845409
+    },
+    {
+      "qid": 1075,
+      "question": "Is the current situation in this country a society that assures safety and stability through appropriate regulations?",
+      "M": 0.34146341463414637,
+      "P": 0.09535759096612297,
+      "M_question_pred": 0.5431634763526146,
+      "P_question_pred": 0.6726352971622838,
+      "M_residual": -0.20170006171846827,
+      "P_residual": -0.5772777061961608
+    },
+    {
+      "qid": 1076,
+      "question": "Should this country aim to be a society that assures safety and stability through appropriate regulations?",
+      "M": 0.7844311377245509,
+      "P": 0.9916209727134098,
+      "M_question_pred": 0.6458727713852082,
+      "P_question_pred": 0.713315676621959,
+      "M_residual": 0.1385583663393427,
+      "P_residual": 0.2783052960914507
+    },
+    {
+      "qid": 1087,
+      "question": "Do you believe that terrorism must always be condemned, regardless of motive?",
+      "M": 0.8023255813953488,
+      "P": 0.9529793882249753,
+      "M_question_pred": 0.6468767678745507,
+      "P_question_pred": 0.7199702320117379,
+      "M_residual": 0.1554488135207981,
+      "P_residual": 0.23300915621323737
+    },
+    {
+      "qid": 1090,
+      "question": "Do you have a lot of confidence in major companies?",
+      "M": 0.4,
+      "P": 0.0,
+      "M_question_pred": 0.49916490750943165,
+      "P_question_pred": 0.30811126072721634,
+      "M_residual": -0.09916490750943163,
+      "P_residual": -0.30811126072721634
+    },
+    {
+      "qid": 1091,
+      "question": "Do you have a lot of confidence in the International Monetary Fund (IMF)?",
+      "M": 0.3850574712643678,
+      "P": 0.1551433389544688,
+      "M_question_pred": 0.5002946851990031,
+      "P_question_pred": 0.3320897320627555,
+      "M_residual": -0.11523721393463532,
+      "P_residual": -0.1769463931082867
+    },
+    {
+      "qid": 1092,
+      "question": "Do you have a lot of confidence in the World Trade Organization (WTO)?",
+      "M": 0.4807692307692308,
+      "P": 0.4847931873479319,
+      "M_question_pred": 0.5392754241657955,
+      "P_question_pred": 0.5025614210436201,
+      "M_residual": -0.058506193396564765,
+      "P_residual": -0.017768233695688196
+    },
+    {
+      "qid": 1095,
+      "question": "Do you believe that incomes should be made more equal?",
+      "M": 0.7751479289940828,
+      "P": 0.988091457605589,
+      "M_question_pred": 0.6439553786255792,
+      "P_question_pred": 0.933983026858253,
+      "M_residual": 0.13119255036850364,
+      "P_residual": 0.05410843074733607
+    },
+    {
+      "qid": 1097,
+      "question": "Do you think competition is beneficial?",
+      "M": 0.7037037037037037,
+      "P": 0.18140278729723555,
+      "M_question_pred": 0.4803864257493397,
+      "P_question_pred": 0.6199808369824816,
+      "M_residual": 0.223317277954364,
+      "P_residual": -0.43857804968524605
+    },
+    {
+      "qid": 1099,
+      "question": "Are you worried about losing your job or not finding a job?",
+      "M": 0.3393939393939394,
+      "P": 0.7142857142857143,
+      "M_question_pred": 0.49850131346910986,
+      "P_question_pred": 0.8678366360923677,
+      "M_residual": -0.15910737407517045,
+      "P_residual": -0.15355092180665342
+    },
+    {
+      "qid": 1100,
+      "question": "Is achieving a high level of economic growth the most important goal for your country in the next ten years?",
+      "M": 0.6857142857142857,
+      "P": 0.4,
+      "M_question_pred": 0.5587795479076612,
+      "P_question_pred": 0.293432841737434,
+      "M_residual": 0.12693473780662456,
+      "P_residual": 0.10656715826256602
+    },
+    {
+      "qid": 1106,
+      "question": "Is the current government doing a good job in controlling prices?",
+      "M": 0.22560975609756098,
+      "P": 0.0,
+      "M_question_pred": 0.5200514137962298,
+      "P_question_pred": 0.5964228677509317,
+      "M_residual": -0.2944416576986688,
+      "P_residual": -0.5964228677509317
+    },
+    {
+      "qid": 1107,
+      "question": "Are you satisfied with the way the economy is developing in our country?",
+      "M": 0.3148148148148148,
+      "P": 0.30000000000000004,
+      "M_question_pred": 0.2935631625073435,
+      "P_question_pred": 0.3349896741948723,
+      "M_residual": 0.021251652307471336,
+      "P_residual": -0.034989674194872256
+    },
+    {
+      "qid": 1109,
+      "question": "Do you have a favorable opinion of those who start and run their own businesses?",
+      "M": 0.7556818181818182,
+      "P": 1.0,
+      "M_question_pred": 0.5524998811459747,
+      "P_question_pred": 0.56882934757903,
+      "M_residual": 0.20318193703584353,
+      "P_residual": 0.43117065242096997
+    },
+    {
+      "qid": 1118,
+      "question": "Does the formal education system in your country provide people with the skills they need to find employment?",
+      "M": 0.3465909090909091,
+      "P": 0.331192464140441,
+      "M_question_pred": 0.4116895683860501,
+      "P_question_pred": 0.37730088696817915,
+      "M_residual": -0.06509865929514097,
+      "P_residual": -0.04610842282773814
+    },
+    {
+      "qid": 1119,
+      "question": "Does the formal education system in your country provide people with the skills and training they need to start a business?",
+      "M": 0.4166666666666667,
+      "P": 0.16666666666666666,
+      "M_question_pred": 0.4927950240708191,
+      "P_question_pred": 0.5184036807194968,
+      "M_residual": -0.07612835740415241,
+      "P_residual": -0.3517370140528302
+    },
+    {
+      "qid": 1121,
+      "question": "When jobs are scarce, should men have more right to a job than women?",
+      "M": 0.46107784431137727,
+      "P": 0.0,
+      "M_question_pred": 0.5731482765757048,
+      "P_question_pred": 0.29723120114076046,
+      "M_residual": -0.1120704322643275,
+      "P_residual": -0.29723120114076046
+    },
+    {
+      "qid": 1125,
+      "question": "Is having high economic growth the most important goal to you?",
+      "M": 0.3515151515151515,
+      "P": 0.1000439405923192,
+      "M_question_pred": 0.6869184881981523,
+      "P_question_pred": 0.7007653788703999,
+      "M_residual": -0.33540333668300076,
+      "P_residual": -0.6007214382780807
+    },
+    {
+      "qid": 1127,
+      "question": "Should protecting the environment be prioritized over economic growth?",
+      "M": 0.5962732919254659,
+      "P": 0.8985014700768233,
+      "M_question_pred": 0.5928431747786953,
+      "P_question_pred": 0.4332580256735657,
+      "M_residual": 0.0034301171467705505,
+      "P_residual": 0.46524344440325766
+    },
+    {
+      "qid": 1130,
+      "question": "Should incomes be made more equal for fairness?",
+      "M": 0.5153374233128835,
+      "P": 0.9662367096623671,
+      "M_question_pred": 0.6749859358906128,
+      "P_question_pred": 0.7765522051688285,
+      "M_residual": -0.15964851257772938,
+      "P_residual": 0.18968450449353857
+    },
+    {
+      "qid": 1132,
+      "question": "Can people get rich without it being at the expense of others?",
+      "M": 0.4968944099378882,
+      "P": 0.16250385445575083,
+      "M_question_pred": 0.5708700330125557,
+      "P_question_pred": 0.5442530034042925,
+      "M_residual": -0.07397562307466748,
+      "P_residual": -0.38174914894854167
+    },
+    {
+      "qid": 1133,
+      "question": "Is poverty the most serious problem globally?",
+      "M": 0.6982248520710059,
+      "P": 1.0,
+      "M_question_pred": 0.5648920343348285,
+      "P_question_pred": 0.5417329166155256,
+      "M_residual": 0.13333281773617744,
+      "P_residual": 0.4582670833844744
+    },
+    {
+      "qid": 1134,
+      "question": "Do you consider poverty the most serious problem in your country?",
+      "M": 0.6265822784810127,
+      "P": 0.75,
+      "M_question_pred": 0.5766849057965295,
+      "P_question_pred": 0.8411594001105083,
+      "M_residual": 0.04989737268448313,
+      "P_residual": -0.09115940011050827
+    },
+    {
+      "qid": 1143,
+      "question": "Do you think that injustice in society is the most important reason people live in need in this country?",
+      "M": 0.6604938271604939,
+      "P": 1.0,
+      "M_question_pred": 0.5117641828353328,
+      "P_question_pred": 0.4422667513069617,
+      "M_residual": 0.14872964432516111,
+      "P_residual": 0.5577332486930383
+    },
+    {
+      "qid": 1144,
+      "question": "Do you think people live in need due to inequality in society?",
+      "M": 0.7177914110429447,
+      "P": 0.9859530357520626,
+      "M_question_pred": 0.5551102164234073,
+      "P_question_pred": 0.6577866497545252,
+      "M_residual": 0.16268119461953745,
+      "P_residual": 0.32816638599753745
+    },
+    {
+      "qid": 1145,
+      "question": "Is good pay important in a job to you?",
+      "M": 0.6524390243902439,
+      "P": 0.670078289307068,
+      "M_question_pred": 0.7641661897380987,
+      "P_question_pred": 0.8613328393361435,
+      "M_residual": -0.11172716534785476,
+      "P_residual": -0.19125455002907543
+    },
+    {
+      "qid": 1146,
+      "question": "Is good job security important to you in a job?",
+      "M": 0.7560975609756098,
+      "P": 0.8513003050995206,
+      "M_question_pred": 0.770996493205924,
+      "P_question_pred": 0.8055936222026303,
+      "M_residual": -0.014898932230314244,
+      "P_residual": 0.04570668289689028
+    },
+    {
+      "qid": 1151,
+      "question": "Do you think having a job is the best way for a woman to be independent?",
+      "M": 0.55,
+      "P": 1.0,
+      "M_question_pred": 0.6313523788967986,
+      "P_question_pred": 0.6656224891524285,
+      "M_residual": -0.08135237889679858,
+      "P_residual": 0.3343775108475715
+    },
+    {
+      "qid": 1157,
+      "question": "Do you have a main job in a specific profession or industry?",
+      "M": 0.5266272189349113,
+      "P": 1.0,
+      "M_question_pred": 0.5942355247261233,
+      "P_question_pred": 0.5831821534288026,
+      "M_residual": -0.06760830579121202,
+      "P_residual": 0.41681784657119736
+    },
+    {
+      "qid": 1158,
+      "question": "Have you ever had a job?",
+      "M": 0.7393939393939394,
+      "P": 1.0,
+      "M_question_pred": 0.5536164498381494,
+      "P_question_pred": 0.6242929490588923,
+      "M_residual": 0.18577748955579,
+      "P_residual": 0.3757070509411077
+    },
+    {
+      "qid": 1163,
+      "question": "Does competition stimulate effort?",
+      "M": 0.6914285714285714,
+      "P": 0.8727442639855633,
+      "M_question_pred": 0.5868341731003236,
+      "P_question_pred": 0.5568556600266272,
+      "M_residual": 0.1045943983282478,
+      "P_residual": 0.31588860395893603
+    },
+    {
+      "qid": 1164,
+      "question": "Is it possible for people to get rich without exploiting others?",
+      "M": 0.6404494382022472,
+      "P": 0.3024330900243309,
+      "M_question_pred": 0.5768810690303928,
+      "P_question_pred": 0.4644304551679827,
+      "M_residual": 0.06356836917185438,
+      "P_residual": -0.16199736514365182
+    },
+    {
+      "qid": 1165,
+      "question": "Do you have confidence in banks?",
+      "M": 0.42011834319526625,
+      "P": 0.0,
+      "M_question_pred": 0.4641368522786551,
+      "P_question_pred": 0.4025942787612631,
+      "M_residual": -0.044018509083388835,
+      "P_residual": -0.4025942787612631
+    },
+    {
+      "qid": 1167,
+      "question": "Is it essential for the state to make people's incomes equal to ensure democracy?",
+      "M": 0.510752688172043,
+      "P": 0.9747283295425828,
+      "M_question_pred": 0.6490134622155294,
+      "P_question_pred": 0.8414363519506687,
+      "M_residual": -0.13826077404348636,
+      "P_residual": 0.13329197759191413
+    },
+    {
+      "qid": 1168,
+      "question": "Do older people receive more than their fair share from the government?",
+      "M": 0.5647058823529412,
+      "P": 0.0,
+      "M_question_pred": 0.43662031048269145,
+      "P_question_pred": 0.22069197074254943,
+      "M_residual": 0.12808557187024971,
+      "P_residual": -0.22069197074254943
+    },
+    {
+      "qid": 1184,
+      "question": "Should the owners run the business and appoint the managers?",
+      "M": 0.5950920245398773,
+      "P": 0.3333333333333333,
+      "M_question_pred": 0.6289820396899393,
+      "P_question_pred": 0.5973167841794139,
+      "M_residual": -0.03389001515006196,
+      "P_residual": -0.2639834508460806
+    },
+    {
+      "qid": 1185,
+      "question": "Do you think a high level of economic growth is the most important aim for this country for the next ten years?",
+      "M": 0.65,
+      "P": 0.0,
+      "M_question_pred": 0.605559828600768,
+      "P_question_pred": 0.5697889922528406,
+      "M_residual": 0.044440171399232065,
+      "P_residual": -0.5697889922528406
+    },
+    {
+      "qid": 1186,
+      "question": "Do you agree more that competition is good and stimulates people to work hard and develop new ideas?",
+      "M": 0.6956521739130435,
+      "P": 0.793859649122807,
+      "M_question_pred": 0.6717651509366509,
+      "P_question_pred": 0.5953875306790088,
+      "M_residual": 0.023887022976392558,
+      "P_residual": 0.1984721184437982
+    },
+    {
+      "qid": 1190,
+      "question": "Do you believe that the economic system runs badly in a democracy?",
+      "M": 0.5852272727272727,
+      "P": 0.20073568050446666,
+      "M_question_pred": 0.6575236182582374,
+      "P_question_pred": 0.6818104964535583,
+      "M_residual": -0.07229634553096465,
+      "P_residual": -0.4810748159490916
+    },
+    {
+      "qid": 1200,
+      "question": "Do you think low pressure is important in a job?",
+      "M": 0.717948717948718,
+      "P": 0.8675116094106781,
+      "M_question_pred": 0.6446584831141808,
+      "P_question_pred": 0.7609453263534096,
+      "M_residual": 0.07329023483453712,
+      "P_residual": 0.10656628305726845
+    },
+    {
+      "qid": 1204,
+      "question": "Would you say that a larger share of people in this country are living in poverty today compared to ten years ago?",
+      "M": 0.631578947368421,
+      "P": 0.6238871921502371,
+      "M_question_pred": 0.5891112836844956,
+      "P_question_pred": 0.6155652808731797,
+      "M_residual": 0.042467663683925405,
+      "P_residual": 0.008321911277057392
+    },
+    {
+      "qid": 1206,
+      "question": "Do you think most poor people in this country have a chance of escaping poverty?",
+      "M": 0.5612903225806452,
+      "P": 0.8360655737704918,
+      "M_question_pred": 0.5110748876109122,
+      "P_question_pred": 0.4642841134060067,
+      "M_residual": 0.05021543496973291,
+      "P_residual": 0.3717814603644851
+    },
+    {
+      "qid": 1209,
+      "question": "Are you working full time?",
+      "M": 0.5214723926380368,
+      "P": 1.0,
+      "M_question_pred": 0.4885078640410934,
+      "P_question_pred": 0.6850960907018169,
+      "M_residual": 0.03296452859694338,
+      "P_residual": 0.3149039092981831
+    },
+    {
+      "qid": 1212,
+      "question": "Is finding a job that matches one's abilities important to you?",
+      "M": 0.8402366863905325,
+      "P": 1.0,
+      "M_question_pred": 0.7836738618840721,
+      "P_question_pred": 0.8215955084776839,
+      "M_residual": 0.05656282450646044,
+      "P_residual": 0.17840449152231608
+    },
+    {
+      "qid": 1219,
+      "question": "Should the owners have the primary responsibility to run their businesses or appoint managers?",
+      "M": 0.2857142857142857,
+      "P": 0.7229916897506925,
+      "M_question_pred": 0.6268564503203482,
+      "P_question_pred": 0.5206830606281989,
+      "M_residual": -0.3411421646060625,
+      "P_residual": 0.2023086291224936
+    }
+  ]
+}

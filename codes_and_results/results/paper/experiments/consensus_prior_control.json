@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "n": 314,
+    "judges": [
+      "claude46",
+      "gemini31pro",
+      "gpt54"
+    ],
+    "outer_folds": 10,
+    "inner_folds": 5,
+    "bootstrap_resamples": 10000,
+    "seed": 20260714,
+    "blocks": {
+      "t": "train-fold English unigram/bigram TF-IDF",
+      "q": "elicited human-consensus prior, one column per judge",
+      "p": "measured pooled corpus stance"
+    }
+  },
+  "prior_descriptives": {
+    "mean_prior_rho_with_M": 0.6289263633866928,
+    "mean_prior_rho_with_P": 0.6267785200350691,
+    "inter_judge_rho": {
+      "claude46|gemini31pro": 0.8843124840343568,
+      "claude46|gpt54": 0.867805407907975,
+      "gemini31pro|gpt54": 0.9098500638667224
+    },
+    "prior_mean": 0.5465711252653928,
+    "prior_sd": 0.20619241712960407
+  },
+  "models": {
+    "t": {
+      "rho_oof": 0.6250080623133428,
+      "r2_oof": 0.388941726949364,
+      "mae_oof": 0.12201995104082806,
+      "rmse_oof": 0.15066797216656155
+    },
+    "q": {
+      "rho_oof": 0.6714626505473607,
+      "r2_oof": 0.4507325929702042,
+      "mae_oof": 0.11312557442599205,
+      "rmse_oof": 0.14284713801486396
+    },
+    "tq": {
+      "rho_oof": 0.7691395715108531,
+      "r2_oof": 0.5904226318341856,
+      "mae_oof": 0.09754355082278784,
+      "rmse_oof": 0.12335240021569108
+    },
+    "p": {
+      "rho_oof": 0.6814261534730985,
+      "r2_oof": 0.4643086618286285,
+      "mae_oof": 0.11283144274107078,
+      "rmse_oof": 0.1410707388869345
+    },
+    "tp": {
+      "rho_oof": 0.7865294950411021,
+      "r2_oof": 0.6185788629967961,
+      "mae_oof": 0.09317131326077692,
+      "rmse_oof": 0.11903700933665962
+    },
+    "tqp": {
+      "rho_oof": 0.8187534259256648,
+      "r2_oof": 0.6697776394346073,
+      "mae_oof": 0.08696864850563092,
+      "rmse_oof": 0.11075997977897699
+    }
+  },
+  "incremental": {
+    "P_over_text_plus_prior": {
+      "delta_r2": {
+        "estimate": 0.07935500760042169,
+        "ci95": [
+          0.04048558556154852,
+          0.12120238116358018
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      },
+      "delta_rho": {
+        "estimate": 0.0496138544148117,
+        "ci95": [
+          0.025317150862173916,
+          0.07583586651818984
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      }
+    },
+    "P_over_text": {
+      "delta_r2": {
+        "estimate": 0.22963713604743208,
+        "ci95": [
+          0.15542748854864918,
+          0.3047031082882493
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      },
+      "delta_rho": {
+        "estimate": 0.16152143272775932,
+        "ci95": [
+          0.10461013130294798,
+          0.223440595704055
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      }
+    },
+    "prior_over_text": {
+      "delta_r2": {
+        "estimate": 0.20148090488482162,
+        "ci95": [
+          0.11821283196486432,
+          0.2825568449847931
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      },
+      "delta_rho": {
+        "estimate": 0.14413150919751028,
+        "ci95": [
+          0.0842955110861792,
+          0.20736495534479488
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      }
+    }
+  },
+  "residual_after_text_and_prior": {
+    "rho": 0.45406150473603585,
+    "permutation_p": 9.999000099990002e-05
+  },
+  "per_judge": {
+    "claude46": {
+      "prior_rho_with_M": 0.6850193032689939,
+      "prior_rho_with_P": 0.6337189971996193,
+      "r2_text_plus_prior": 0.5967421812978275,
+      "r2_text_plus_prior_plus_P": 0.6739518259283823,
+      "delta_r2": 0.0772096446305548
+    },
+    "gemini31pro": {
+      "prior_rho_with_M": 0.5709847641543703,
+      "prior_rho_with_P": 0.6051163386245714,
+      "r2_text_plus_prior": 0.5366816887946819,
+      "r2_text_plus_prior_plus_P": 0.6423414121145627,
+      "delta_r2": 0.10565972331988083
+    },
+    "gpt54": {
+      "prior_rho_with_M": 0.5650488231631772,
+      "prior_rho_with_P": 0.5713301768232779,
+      "r2_text_plus_prior": 0.5242380433516547,
+      "r2_text_plus_prior_plus_P": 0.6431143993629751,
+      "delta_r2": 0.1188763560113204
+    }
+  }
+}

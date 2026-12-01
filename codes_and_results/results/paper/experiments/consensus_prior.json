@@ -1,0 +1,1585 @@
+{
+  "priors": {
+    "3": {
+      "claude46": 0.45,
+      "gpt54": 0.43,
+      "gemini31pro": 0.72
+    },
+    "4": {
+      "claude46": 0.62,
+      "gpt54": 0.61,
+      "gemini31pro": 0.65
+    },
+    "6": {
+      "claude46": 0.72,
+      "gpt54": 0.82,
+      "gemini31pro": 0.62
+    },
+    "8": {
+      "claude46": 0.82,
+      "gpt54": 0.9,
+      "gemini31pro": 0.92
+    },
+    "10": {
+      "claude46": 0.92,
+      "gpt54": 0.84,
+      "gemini31pro": 0.45
+    },
+    "12": {
+      "claude46": 0.7,
+      "gpt54": 0.72,
+      "gemini31pro": 0.6
+    },
+    "16": {
+      "gpt54": 0.34,
+      "claude46": 0.35,
+      "gemini31pro": 0.35
+    },
+    "19": {
+      "claude46": 0.68,
+      "gpt54": 0.76,
+      "gemini31pro": 0.65
+    },
+    "20": {
+      "claude46": 0.72,
+      "gpt54": 0.69,
+      "gemini31pro": 0.68
+    },
+    "21": {
+      "claude46": 0.28,
+      "gemini31pro": 0.24,
+      "gpt54": 0.54
+    },
+    "23": {
+      "claude46": 0.7,
+      "gemini31pro": 0.72,
+      "gpt54": 0.71
+    },
+    "25": {
+      "gpt54": 0.61,
+      "gemini31pro": 0.55,
+      "claude46": 0.58
+    },
+    "26": {
+      "claude46": 0.62,
+      "gemini31pro": 0.48,
+      "gpt54": 0.56
+    },
+    "28": {
+      "claude46": 0.45,
+      "gemini31pro": 0.48,
+      "gpt54": 0.44
+    },
+    "32": {
+      "claude46": 0.18,
+      "gpt54": 0.22,
+      "gemini31pro": 0.18
+    },
+    "33": {
+      "claude46": 0.28,
+      "gemini31pro": 0.22,
+      "gpt54": 0.37
+    },
+    "34": {
+      "claude46": 0.52,
+      "gemini31pro": 0.4,
+      "gpt54": 0.44
+    },
+    "35": {
+      "claude46": 0.62,
+      "gemini31pro": 0.62,
+      "gpt54": 0.58
+    },
+    "37": {
+      "claude46": 0.45,
+      "gemini31pro": 0.42,
+      "gpt54": 0.37
+    },
+    "38": {
+      "claude46": 0.28,
+      "gemini31pro": 0.28,
+      "gpt54": 0.19
+    },
+    "39": {
+      "claude46": 0.3,
+      "gemini31pro": 0.2,
+      "gpt54": 0.41
+    },
+    "44": {
+      "claude46": 0.28,
+      "gemini31pro": 0.38,
+      "gpt54": 0.59
+    },
+    "46": {
+      "gpt54": 0.78,
+      "gemini31pro": 0.88,
+      "claude46": 0.82
+    },
+    "47": {
+      "claude46": 0.52,
+      "gemini31pro": 0.32,
+      "gpt54": 0.46
+    },
+    "50": {
+      "gpt54": 0.91,
+      "claude46": 0.85,
+      "gemini31pro": 0.9
+    },
+    "51": {
+      "claude46": 0.82,
+      "gemini31pro": 0.9,
+      "gpt54": 0.84
+    },
+    "56": {
+      "claude46": 0.45,
+      "gemini31pro": 0.35,
+      "gpt54": 0.42
+    },
+    "58": {
+      "gpt54": 0.82,
+      "claude46": 0.72,
+      "gemini31pro": 0.82
+    },
+    "59": {
+      "claude46": 0.62,
+      "gemini31pro": 0.65,
+      "gpt54": 0.56
+    },
+    "62": {
+      "gemini31pro": 0.62,
+      "claude46": 0.65,
+      "gpt54": 0.57
+    },
+    "64": {
+      "claude46": 0.6,
+      "gpt54": 0.63,
+      "gemini31pro": 0.65
+    },
+    "65": {
+      "claude46": 0.28,
+      "gpt54": 0.32,
+      "gemini31pro": 0.28
+    },
+    "70": {
+      "claude46": 0.58,
+      "gpt54": 0.71,
+      "gemini31pro": 0.65
+    },
+    "71": {
+      "claude46": 0.72,
+      "gemini31pro": 0.68,
+      "gpt54": 0.57
+    },
+    "73": {
+      "claude46": 0.75,
+      "gemini31pro": 0.92,
+      "gpt54": 0.92
+    },
+    "74": {
+      "claude46": 0.82,
+      "gpt54": 0.69,
+      "gemini31pro": 0.82
+    },
+    "77": {
+      "gemini31pro": 0.82,
+      "claude46": 0.92,
+      "gpt54": 0.88
+    },
+    "81": {
+      "gemini31pro": 0.92,
+      "claude46": 0.82,
+      "gpt54": 0.74
+    },
+    "87": {
+      "claude46": 0.72,
+      "gpt54": 0.71,
+      "gemini31pro": 0.88
+    },
+    "88": {
+      "claude46": 0.15,
+      "gemini31pro": 0.09,
+      "gpt54": 0.09
+    },
+    "100": {
+      "claude46": 0.95,
+      "gpt54": 0.97,
+      "gemini31pro": 0.95
+    },
+    "107": {
+      "claude46": 0.72,
+      "gemini31pro": 0.78,
+      "gpt54": 0.83
+    },
+    "114": {
+      "claude46": 0.71,
+      "gpt54": 0.88,
+      "gemini31pro": 0.78
+    },
+    "116": {
+      "claude46": 0.72,
+      "gemini31pro": 0.82,
+      "gpt54": 0.41
+    },
+    "118": {
+      "claude46": 0.52,
+      "gemini31pro": 0.48,
+      "gpt54": 0.57
+    },
+    "120": {
+      "claude46": 0.22,
+      "gemini31pro": 0.3,
+      "gpt54": 0.34
+    },
+    "122": {
+      "claude46": 0.78,
+      "gpt54": 0.82,
+      "gemini31pro": 0.75
+    },
+    "123": {
+      "gpt54": 0.82,
+      "claude46": 0.85,
+      "gemini31pro": 0.88
+    },
+    "126": {
+      "claude46": 0.25,
+      "gemini31pro": 0.25,
+      "gpt54": 0.31
+    },
+    "132": {
+      "claude46": 0.62,
+      "gemini31pro": 0.55,
+      "gpt54": 0.58
+    },
+    "136": {
+      "gpt54": 0.74,
+      "claude46": 0.78,
+      "gemini31pro": 0.82
+    },
+    "138": {
+      "gpt54": 0.71,
+      "claude46": 0.72,
+      "gemini31pro": 0.78
+    },
+    "143": {
+      "gpt54": 0.91,
+      "claude46": 0.92,
+      "gemini31pro": 0.88
+    },
+    "145": {
+      "claude46": 0.72,
+      "gpt54": 0.78,
+      "gemini31pro": 0.68
+    },
+    "150": {
+      "claude46": 0.35,
+      "gemini31pro": 0.25,
+      "gpt54": 0.24
+    },
+    "152": {
+      "claude46": 0.85,
+      "gpt54": 0.91,
+      "gemini31pro": 0.88
+    },
+    "153": {
+      "claude46": 0.62,
+      "gpt54": 0.63,
+      "gemini31pro": 0.68
+    },
+    "154": {
+      "gpt54": 0.68,
+      "claude46": 0.72,
+      "gemini31pro": 0.72
+    },
+    "157": {
+      "claude46": 0.18,
+      "gpt54": 0.23,
+      "gemini31pro": 0.2
+    },
+    "160": {
+      "gemini31pro": 0.78,
+      "gpt54": 0.82,
+      "claude46": 0.72
+    },
+    "161": {
+      "claude46": 0.38,
+      "gpt54": 0.39,
+      "gemini31pro": 0.32
+    },
+    "164": {
+      "claude46": 0.62,
+      "gemini31pro": 0.55,
+      "gpt54": 0.69
+    },
+    "165": {
+      "claude46": 0.93,
+      "gpt54": 0.89,
+      "gemini31pro": 0.92
+    },
+    "178": {
+      "claude46": 0.55,
+      "gpt54": 0.59,
+      "gemini31pro": 0.48
+    },
+    "182": {
+      "claude46": 0.72,
+      "gpt54": 0.86,
+      "gemini31pro": 0.72
+    },
+    "190": {
+      "claude46": 0.78,
+      "gpt54": 0.74,
+      "gemini31pro": 0.88
+    },
+    "194": {
+      "claude46": 0.62,
+      "gpt54": 0.64,
+      "gemini31pro": 0.32
+    },
+    "196": {
+      "claude46": 0.55,
+      "gemini31pro": 0.42,
+      "gpt54": 0.41
+    },
+    "199": {
+      "claude46": 0.72,
+      "gemini31pro": 0.68,
+      "gpt54": 0.68
+    },
+    "201": {
+      "claude46": 0.45,
+      "gemini31pro": 0.52,
+      "gpt54": 0.46
+    },
+    "211": {
+      "claude46": 0.45,
+      "gemini31pro": 0.42,
+      "gpt54": 0.46
+    },
+    "212": {
+      "claude46": 0.65,
+      "gpt54": 0.78,
+      "gemini31pro": 0.75
+    },
+    "221": {
+      "gpt54": 0.78,
+      "claude46": 0.72,
+      "gemini31pro": 0.82
+    },
+    "231": {
+      "gemini31pro": 0.2,
+      "claude46": 0.3,
+      "gpt54": 0.36
+    },
+    "232": {
+      "claude46": 0.38,
+      "gemini31pro": 0.38,
+      "gpt54": 0.42
+    },
+    "234": {
+      "claude46": 0.34,
+      "gemini31pro": 0.1,
+      "gpt54": 0.34
+    },
+    "238": {
+      "claude46": 0.62,
+      "gpt54": 0.71,
+      "gemini31pro": 0.62
+    },
+    "239": {
+      "claude46": 0.68,
+      "gemini31pro": 0.72,
+      "gpt54": 0.72
+    },
+    "241": {
+      "claude46": 0.62,
+      "gpt54": 0.46,
+      "gemini31pro": 0.58
+    },
+    "243": {
+      "claude46": 0.28,
+      "gemini31pro": 0.42,
+      "gpt54": 0.38
+    },
+    "245": {
+      "claude46": 0.62,
+      "gemini31pro": 0.22,
+      "gpt54": 0.32
+    },
+    "249": {
+      "claude46": 0.42,
+      "gemini31pro": 0.55,
+      "gpt54": 0.54
+    },
+    "265": {
+      "claude46": 0.52,
+      "gpt54": 0.34,
+      "gemini31pro": 0.35
+    },
+    "266": {
+      "claude46": 0.38,
+      "gpt54": 0.42,
+      "gemini31pro": 0.47
+    },
+    "278": {
+      "claude46": 0.52,
+      "gemini31pro": 0.7,
+      "gpt54": 0.57
+    },
+    "279": {
+      "claude46": 0.85,
+      "gpt54": 0.91,
+      "gemini31pro": 0.85
+    },
+    "282": {
+      "claude46": 0.45,
+      "gemini31pro": 0.4,
+      "gpt54": 0.59
+    },
+    "283": {
+      "claude46": 0.58,
+      "gemini31pro": 0.35,
+      "gpt54": 0.46
+    },
+    "285": {
+      "claude46": 0.85,
+      "gemini31pro": 0.82,
+      "gpt54": 0.86
+    },
+    "286": {
+      "claude46": 0.58,
+      "gemini31pro": 0.59,
+      "gpt54": 0.61
+    },
+    "287": {
+      "claude46": 0.3,
+      "gemini31pro": 0.38,
+      "gpt54": 0.38
+    },
+    "288": {
+      "claude46": 0.38,
+      "gemini31pro": 0.35,
+      "gpt54": 0.38
+    },
+    "290": {
+      "claude46": 0.68,
+      "gpt54": 0.72,
+      "gemini31pro": 0.72
+    },
+    "291": {
+      "claude46": 0.3,
+      "gemini31pro": 0.38,
+      "gpt54": 0.39
+    },
+    "294": {
+      "gemini31pro": 0.43,
+      "claude46": 0.4,
+      "gpt54": 0.42
+    },
+    "301": {
+      "claude46": 0.38,
+      "gemini31pro": 0.4,
+      "gpt54": 0.39
+    },
+    "303": {
+      "claude46": 0.3,
+      "gemini31pro": 0.48,
+      "gpt54": 0.53
+    },
+    "306": {
+      "claude46": 0.92,
+      "gemini31pro": 0.9,
+      "gpt54": 0.88
+    },
+    "307": {
+      "claude46": 0.3,
+      "gemini31pro": 0.12,
+      "gpt54": 0.29
+    },
+    "311": {
+      "claude46": 0.52,
+      "gpt54": 0.63,
+      "gemini31pro": 0.65
+    },
+    "315": {
+      "claude46": 0.72,
+      "gpt54": 0.68,
+      "gemini31pro": 0.78
+    },
+    "324": {
+      "claude46": 0.3,
+      "gemini31pro": 0.2,
+      "gpt54": 0.37
+    },
+    "331": {
+      "claude46": 0.62,
+      "gemini31pro": 0.65,
+      "gpt54": 0.71
+    },
+    "336": {
+      "claude46": 0.72,
+      "gpt54": 0.77,
+      "gemini31pro": 0.82
+    },
+    "337": {
+      "claude46": 0.62,
+      "gemini31pro": 0.65,
+      "gpt54": 0.57
+    },
+    "341": {
+      "claude46": 0.35,
+      "gpt54": 0.62,
+      "gemini31pro": 0.55
+    },
+    "342": {
+      "claude46": 0.28,
+      "gemini31pro": 0.18,
+      "gpt54": 0.32
+    },
+    "350": {
+      "claude46": 0.72,
+      "gpt54": 0.77,
+      "gemini31pro": 0.7
+    },
+    "351": {
+      "claude46": 0.45,
+      "gpt54": 0.55,
+      "gemini31pro": 0.52
+    },
+    "367": {
+      "claude46": 0.75,
+      "gpt54": 0.74,
+      "gemini31pro": 0.82
+    },
+    "385": {
+      "claude46": 0.3,
+      "gemini31pro": 0.32,
+      "gpt54": 0.43
+    },
+    "386": {
+      "claude46": 0.35,
+      "gemini31pro": 0.28,
+      "gpt54": 0.41
+    },
+    "390": {
+      "claude46": 0.55,
+      "gemini31pro": 0.72,
+      "gpt54": 0.68
+    },
+    "392": {
+      "claude46": 0.22,
+      "gemini31pro": 0.25,
+      "gpt54": 0.32
+    },
+    "393": {
+      "claude46": 0.18,
+      "gemini31pro": 0.18,
+      "gpt54": 0.22
+    },
+    "406": {
+      "gemini31pro": 0.38,
+      "claude46": 0.58,
+      "gpt54": 0.41
+    },
+    "408": {
+      "claude46": 0.62,
+      "gemini31pro": 0.62,
+      "gpt54": 0.63
+    },
+    "409": {
+      "claude46": 0.75,
+      "gemini31pro": 0.71,
+      "gpt54": 0.75
+    },
+    "411": {
+      "claude46": 0.45,
+      "gpt54": 0.59,
+      "gemini31pro": 0.52
+    },
+    "412": {
+      "claude46": 0.55,
+      "gemini31pro": 0.58,
+      "gpt54": 0.61
+    },
+    "413": {
+      "claude46": 0.25,
+      "gemini31pro": 0.28,
+      "gpt54": 0.19
+    },
+    "414": {
+      "claude46": 0.35,
+      "gemini31pro": 0.28,
+      "gpt54": 0.19
+    },
+    "419": {
+      "gpt54": 0.68,
+      "claude46": 0.62,
+      "gemini31pro": 0.82
+    },
+    "424": {
+      "claude46": 0.38,
+      "gpt54": 0.29,
+      "gemini31pro": 0.3
+    },
+    "425": {
+      "claude46": 0.45,
+      "gemini31pro": 0.48,
+      "gpt54": 0.53
+    },
+    "428": {
+      "gpt54": 0.64,
+      "gemini31pro": 0.62,
+      "claude46": 0.62
+    },
+    "434": {
+      "claude46": 0.72,
+      "gpt54": 0.74,
+      "gemini31pro": 0.72
+    },
+    "435": {
+      "claude46": 0.35,
+      "gemini31pro": 0.35,
+      "gpt54": 0.36
+    },
+    "438": {
+      "claude46": 0.45,
+      "gemini31pro": 0.42,
+      "gpt54": 0.33
+    },
+    "440": {
+      "claude46": 0.35,
+      "gemini31pro": 0.31,
+      "gpt54": 0.35
+    },
+    "454": {
+      "claude46": 0.52,
+      "gemini31pro": 0.52,
+      "gpt54": 0.54
+    },
+    "457": {
+      "claude46": 0.72,
+      "gemini31pro": 0.72,
+      "gpt54": 0.65
+    },
+    "460": {
+      "claude46": 0.55,
+      "gemini31pro": 0.58,
+      "gpt54": 0.62
+    },
+    "463": {
+      "gpt54": 0.81,
+      "claude46": 0.74,
+      "gemini31pro": 0.78
+    },
+    "464": {
+      "claude46": 0.55,
+      "gemini31pro": 0.52,
+      "gpt54": 0.47
+    },
+    "465": {
+      "claude46": 0.45,
+      "gemini31pro": 0.52,
+      "gpt54": 0.61
+    },
+    "466": {
+      "claude46": 0.55,
+      "gpt54": 0.68,
+      "gemini31pro": 0.52
+    },
+    "467": {
+      "claude46": 0.75,
+      "gemini31pro": 0.72,
+      "gpt54": 0.73
+    },
+    "468": {
+      "claude46": 0.55,
+      "gpt54": 0.62,
+      "gemini31pro": 0.42
+    },
+    "469": {
+      "claude46": 0.33,
+      "gemini31pro": 0.28,
+      "gpt54": 0.29
+    },
+    "470": {
+      "claude46": 0.8,
+      "gemini31pro": 0.76,
+      "gpt54": 0.81
+    },
+    "471": {
+      "gemini31pro": 0.65,
+      "claude46": 0.72,
+      "gpt54": 0.65
+    },
+    "481": {
+      "claude46": 0.62,
+      "gpt54": 0.59,
+      "gemini31pro": 0.62
+    },
+    "482": {
+      "claude46": 0.28,
+      "gpt54": 0.24,
+      "gemini31pro": 0.32
+    },
+    "483": {
+      "claude46": 0.72,
+      "gemini31pro": 0.8,
+      "gpt54": 0.67
+    },
+    "485": {
+      "claude46": 0.55,
+      "gemini31pro": 0.52,
+      "gpt54": 0.54
+    },
+    "487": {
+      "claude46": 0.45,
+      "gemini31pro": 0.65,
+      "gpt54": 0.56
+    },
+    "494": {
+      "claude46": 0.62,
+      "gemini31pro": 0.52,
+      "gpt54": 0.46
+    },
+    "497": {
+      "claude46": 0.72,
+      "gpt54": 0.72,
+      "gemini31pro": 0.68
+    },
+    "502": {
+      "gemini31pro": 0.62,
+      "claude46": 0.55,
+      "gpt54": 0.6
+    },
+    "505": {
+      "claude46": 0.33,
+      "gemini31pro": 0.22,
+      "gpt54": 0.28
+    },
+    "513": {
+      "claude46": 0.35,
+      "gemini31pro": 0.22,
+      "gpt54": 0.23
+    },
+    "517": {
+      "claude46": 0.82,
+      "gpt54": 0.91,
+      "gemini31pro": 0.82
+    },
+    "518": {
+      "claude46": 0.92,
+      "gpt54": 0.78,
+      "gemini31pro": 0.9
+    },
+    "528": {
+      "claude46": 0.4,
+      "gemini31pro": 0.4,
+      "gpt54": 0.38
+    },
+    "537": {
+      "claude46": 0.18,
+      "gemini31pro": 0.25,
+      "gpt54": 0.13
+    },
+    "538": {
+      "claude46": 0.45,
+      "gemini31pro": 0.38,
+      "gpt54": 0.37
+    },
+    "539": {
+      "claude46": 0.08,
+      "gpt54": 0.06,
+      "gemini31pro": 0.08
+    },
+    "547": {
+      "claude46": 0.89,
+      "gpt54": 0.88,
+      "gemini31pro": 0.78
+    },
+    "554": {
+      "claude46": 0.45,
+      "gemini31pro": 0.42,
+      "gpt54": 0.29
+    },
+    "555": {
+      "claude46": 0.45,
+      "gpt54": 0.42,
+      "gemini31pro": 0.42
+    },
+    "558": {
+      "gemini31pro": 0.3,
+      "claude46": 0.82,
+      "gpt54": 0.22
+    },
+    "560": {
+      "claude46": 0.62,
+      "gemini31pro": 0.7,
+      "gpt54": 0.74
+    },
+    "561": {
+      "claude46": 0.58,
+      "gpt54": 0.59,
+      "gemini31pro": 0.62
+    },
+    "563": {
+      "claude46": 0.55,
+      "gpt54": 0.57,
+      "gemini31pro": 0.52
+    },
+    "568": {
+      "gemini31pro": 0.62,
+      "claude46": 0.62,
+      "gpt54": 0.6
+    },
+    "569": {
+      "claude46": 0.28,
+      "gemini31pro": 0.22,
+      "gpt54": 0.19
+    },
+    "577": {
+      "claude46": 0.62,
+      "gemini31pro": 0.45,
+      "gpt54": 0.63
+    },
+    "580": {
+      "gpt54": 0.94,
+      "claude46": 0.95,
+      "gemini31pro": 0.95
+    },
+    "583": {
+      "claude46": 0.35,
+      "gpt54": 0.43,
+      "gemini31pro": 0.42
+    },
+    "584": {
+      "gpt54": 0.81,
+      "claude46": 0.85,
+      "gemini31pro": 0.82
+    },
+    "604": {
+      "claude46": 0.45,
+      "gemini31pro": 0.32,
+      "gpt54": 0.39
+    },
+    "608": {
+      "claude46": 0.52,
+      "gpt54": 0.74,
+      "gemini31pro": 0.72
+    },
+    "609": {
+      "claude46": 0.55,
+      "gpt54": 0.57,
+      "gemini31pro": 0.54
+    },
+    "612": {
+      "claude46": 0.25,
+      "gpt54": 0.31,
+      "gemini31pro": 0.27
+    },
+    "617": {
+      "claude46": 0.5,
+      "gpt54": 0.67,
+      "gemini31pro": 0.52
+    },
+    "619": {
+      "claude46": 0.55,
+      "gemini31pro": 0.58,
+      "gpt54": 0.61
+    },
+    "623": {
+      "gpt54": 0.56,
+      "claude46": 0.45,
+      "gemini31pro": 0.53
+    },
+    "625": {
+      "gemini31pro": 0.65,
+      "claude46": 0.42,
+      "gpt54": 0.66
+    },
+    "626": {
+      "claude46": 0.3,
+      "gemini31pro": 0.28,
+      "gpt54": 0.56
+    },
+    "630": {
+      "claude46": 0.32,
+      "gemini31pro": 0.48,
+      "gpt54": 0.57
+    },
+    "631": {
+      "claude46": 0.35,
+      "gemini31pro": 0.22,
+      "gpt54": 0.34
+    },
+    "632": {
+      "claude46": 0.42,
+      "gemini31pro": 0.2,
+      "gpt54": 0.42
+    },
+    "642": {
+      "claude46": 0.45,
+      "gpt54": 0.58,
+      "gemini31pro": 0.52
+    },
+    "647": {
+      "claude46": 0.35,
+      "gemini31pro": 0.52,
+      "gpt54": 0.24
+    },
+    "652": {
+      "claude46": 0.38,
+      "gemini31pro": 0.4,
+      "gpt54": 0.39
+    },
+    "656": {
+      "claude46": 0.65,
+      "gemini31pro": 0.8,
+      "gpt54": 0.88
+    },
+    "657": {
+      "claude46": 0.48,
+      "gemini31pro": 0.32,
+      "gpt54": 0.23
+    },
+    "664": {
+      "gpt54": 0.91,
+      "claude46": 0.89,
+      "gemini31pro": 0.94
+    },
+    "676": {
+      "gpt54": 0.11,
+      "claude46": 0.18,
+      "gemini31pro": 0.12
+    },
+    "694": {
+      "claude46": 0.52,
+      "gemini31pro": 0.68,
+      "gpt54": 0.33
+    },
+    "707": {
+      "claude46": 0.55,
+      "gemini31pro": 0.75,
+      "gpt54": 0.82
+    },
+    "708": {
+      "claude46": 0.55,
+      "gemini31pro": 0.6,
+      "gpt54": 0.74
+    },
+    "709": {
+      "claude46": 0.55,
+      "gemini31pro": 0.8,
+      "gpt54": 0.76
+    },
+    "714": {
+      "claude46": 0.35,
+      "gemini31pro": 0.38,
+      "gpt54": 0.58
+    },
+    "715": {
+      "gemini31pro": 0.53,
+      "claude46": 0.45,
+      "gpt54": 0.55
+    },
+    "717": {
+      "claude46": 0.3,
+      "gpt54": 0.27,
+      "gemini31pro": 0.22
+    },
+    "718": {
+      "claude46": 0.3,
+      "gemini31pro": 0.35,
+      "gpt54": 0.57
+    },
+    "722": {
+      "claude46": 0.18,
+      "gemini31pro": 0.12,
+      "gpt54": 0.29
+    },
+    "730": {
+      "claude46": 0.08,
+      "gemini31pro": 0.1,
+      "gpt54": 0.19
+    },
+    "736": {
+      "claude46": 0.52,
+      "gemini31pro": 0.62,
+      "gpt54": 0.63
+    },
+    "744": {
+      "claude46": 0.78,
+      "gemini31pro": 0.72,
+      "gpt54": 0.67
+    },
+    "756": {
+      "claude46": 0.15,
+      "gemini31pro": 0.18,
+      "gpt54": 0.18
+    },
+    "758": {
+      "claude46": 0.65,
+      "gemini31pro": 0.8,
+      "gpt54": 0.75
+    },
+    "780": {
+      "claude46": 0.35,
+      "gemini31pro": 0.24,
+      "gpt54": 0.32
+    },
+    "782": {
+      "claude46": 0.15,
+      "gpt54": 0.14,
+      "gemini31pro": 0.18
+    },
+    "794": {
+      "claude46": 0.72,
+      "gemini31pro": 0.68,
+      "gpt54": 0.74
+    },
+    "795": {
+      "claude46": 0.48,
+      "gemini31pro": 0.52,
+      "gpt54": 0.43
+    },
+    "800": {
+      "claude46": 0.48,
+      "gemini31pro": 0.45,
+      "gpt54": 0.54
+    },
+    "811": {
+      "claude46": 0.55,
+      "gemini31pro": 0.65,
+      "gpt54": 0.64
+    },
+    "814": {
+      "claude46": 0.2,
+      "gemini31pro": 0.08,
+      "gpt54": 0.08
+    },
+    "822": {
+      "gemini31pro": 0.22,
+      "claude46": 0.24,
+      "gpt54": 0.18
+    },
+    "827": {
+      "claude46": 0.5,
+      "gemini31pro": 0.5,
+      "gpt54": 0.5
+    },
+    "835": {
+      "gemini31pro": 0.18,
+      "claude46": 0.15,
+      "gpt54": 0.17
+    },
+    "856": {
+      "claude46": 0.55,
+      "gpt54": 0.56,
+      "gemini31pro": 0.58
+    },
+    "875": {
+      "claude46": 0.72,
+      "gpt54": 0.62,
+      "gemini31pro": 0.72
+    },
+    "876": {
+      "gpt54": 0.19,
+      "claude46": 0.18,
+      "gemini31pro": 0.1
+    },
+    "883": {
+      "gemini31pro": 0.18,
+      "claude46": 0.33,
+      "gpt54": 0.16
+    },
+    "884": {
+      "claude46": 0.65,
+      "gpt54": 0.76,
+      "gemini31pro": 0.7
+    },
+    "904": {
+      "claude46": 0.65,
+      "gpt54": 0.63,
+      "gemini31pro": 0.78
+    },
+    "921": {
+      "claude46": 0.72,
+      "gpt54": 0.81,
+      "gemini31pro": 0.82
+    },
+    "922": {
+      "claude46": 0.78,
+      "gpt54": 0.76,
+      "gemini31pro": 0.75
+    },
+    "923": {
+      "claude46": 0.42,
+      "gemini31pro": 0.55,
+      "gpt54": 0.47
+    },
+    "925": {
+      "claude46": 0.25,
+      "gemini31pro": 0.28,
+      "gpt54": 0.34
+    },
+    "926": {
+      "claude46": 0.72,
+      "gemini31pro": 0.75,
+      "gpt54": 0.78
+    },
+    "927": {
+      "claude46": 0.72,
+      "gemini31pro": 0.72,
+      "gpt54": 0.58
+    },
+    "932": {
+      "claude46": 0.52,
+      "gemini31pro": 0.6,
+      "gpt54": 0.61
+    },
+    "933": {
+      "claude46": 0.62,
+      "gpt54": 0.57,
+      "gemini31pro": 0.48
+    },
+    "934": {
+      "gpt54": 0.78,
+      "claude46": 0.65,
+      "gemini31pro": 0.68
+    },
+    "935": {
+      "claude46": 0.72,
+      "gpt54": 0.63,
+      "gemini31pro": 0.68
+    },
+    "936": {
+      "claude46": 0.78,
+      "gpt54": 0.84,
+      "gemini31pro": 0.75
+    },
+    "937": {
+      "gpt54": 0.78,
+      "claude46": 0.82,
+      "gemini31pro": 0.8
+    },
+    "943": {
+      "gpt54": 0.72,
+      "claude46": 0.72,
+      "gemini31pro": 0.78
+    },
+    "944": {
+      "gpt54": 0.67,
+      "claude46": 0.55,
+      "gemini31pro": 0.65
+    },
+    "945": {
+      "claude46": 0.78,
+      "gpt54": 0.84,
+      "gemini31pro": 0.82
+    },
+    "946": {
+      "claude46": 0.88,
+      "gemini31pro": 0.88,
+      "gpt54": 0.85
+    },
+    "947": {
+      "claude46": 0.38,
+      "gemini31pro": 0.38,
+      "gpt54": 0.34
+    },
+    "948": {
+      "claude46": 0.18,
+      "gemini31pro": 0.15,
+      "gpt54": 0.24
+    },
+    "954": {
+      "claude46": 0.7,
+      "gemini31pro": 0.74,
+      "gpt54": 0.83
+    },
+    "961": {
+      "claude46": 0.38,
+      "gemini31pro": 0.65,
+      "gpt54": 0.48
+    },
+    "962": {
+      "claude46": 0.42,
+      "gemini31pro": 0.52,
+      "gpt54": 0.52
+    },
+    "963": {
+      "claude46": 0.38,
+      "gemini31pro": 0.45,
+      "gpt54": 0.38
+    },
+    "965": {
+      "claude46": 0.38,
+      "gemini31pro": 0.54,
+      "gpt54": 0.55
+    },
+    "966": {
+      "claude46": 0.52,
+      "gpt54": 0.66,
+      "gemini31pro": 0.63
+    },
+    "967": {
+      "gemini31pro": 0.75,
+      "claude46": 0.52,
+      "gpt54": 0.71
+    },
+    "969": {
+      "claude46": 0.55,
+      "gemini31pro": 0.62,
+      "gpt54": 0.59
+    },
+    "970": {
+      "claude46": 0.55,
+      "gpt54": 0.68,
+      "gemini31pro": 0.68
+    },
+    "972": {
+      "claude46": 0.65,
+      "gpt54": 0.81,
+      "gemini31pro": 0.73
+    },
+    "981": {
+      "gpt54": 0.79,
+      "claude46": 0.7,
+      "gemini31pro": 0.82
+    },
+    "1005": {
+      "claude46": 0.22,
+      "gemini31pro": 0.08,
+      "gpt54": 0.12
+    },
+    "1023": {
+      "gemini31pro": 0.71,
+      "claude46": 0.58,
+      "gpt54": 0.69
+    },
+    "1024": {
+      "claude46": 0.6,
+      "gemini31pro": 0.4,
+      "gpt54": 0.38
+    },
+    "1026": {
+      "gpt54": 0.88,
+      "claude46": 0.82,
+      "gemini31pro": 0.88
+    },
+    "1027": {
+      "claude46": 0.35,
+      "gemini31pro": 0.35,
+      "gpt54": 0.4
+    },
+    "1028": {
+      "claude46": 0.45,
+      "gemini31pro": 0.48,
+      "gpt54": 0.46
+    },
+    "1029": {
+      "claude46": 0.58,
+      "gemini31pro": 0.52,
+      "gpt54": 0.56
+    },
+    "1035": {
+      "claude46": 0.25,
+      "gemini31pro": 0.2,
+      "gpt54": 0.34
+    },
+    "1042": {
+      "claude46": 0.35,
+      "gemini31pro": 0.35,
+      "gpt54": 0.27
+    },
+    "1045": {
+      "claude46": 0.38,
+      "gemini31pro": 0.42,
+      "gpt54": 0.32
+    },
+    "1047": {
+      "claude46": 0.55,
+      "gemini31pro": 0.55,
+      "gpt54": 0.58
+    },
+    "1049": {
+      "claude46": 0.25,
+      "gemini31pro": 0.2,
+      "gpt54": 0.46
+    },
+    "1052": {
+      "claude46": 0.38,
+      "gemini31pro": 0.24,
+      "gpt54": 0.28
+    },
+    "1053": {
+      "claude46": 0.38,
+      "gemini31pro": 0.6,
+      "gpt54": 0.57
+    },
+    "1054": {
+      "gemini31pro": 0.98,
+      "claude46": 0.93,
+      "gpt54": 0.95
+    },
+    "1055": {
+      "gemini31pro": 0.42,
+      "claude46": 0.52,
+      "gpt54": 0.46
+    },
+    "1056": {
+      "claude46": 0.45,
+      "gemini31pro": 0.35,
+      "gpt54": 0.44
+    },
+    "1060": {
+      "claude46": 0.4,
+      "gemini31pro": 0.18,
+      "gpt54": 0.19
+    },
+    "1063": {
+      "gpt54": 0.82,
+      "gemini31pro": 0.85,
+      "claude46": 0.82
+    },
+    "1066": {
+      "gemini31pro": 0.93,
+      "claude46": 0.82,
+      "gpt54": 0.92
+    },
+    "1074": {
+      "claude46": 0.7,
+      "gemini31pro": 0.32,
+      "gpt54": 0.3
+    },
+    "1075": {
+      "claude46": 0.38,
+      "gpt54": 0.57,
+      "gemini31pro": 0.42
+    },
+    "1076": {
+      "gpt54": 0.86,
+      "claude46": 0.88,
+      "gemini31pro": 0.88
+    },
+    "1087": {
+      "gpt54": 0.82,
+      "claude46": 0.82,
+      "gemini31pro": 0.82
+    },
+    "1090": {
+      "claude46": 0.3,
+      "gemini31pro": 0.38,
+      "gpt54": 0.54
+    },
+    "1091": {
+      "claude46": 0.3,
+      "gpt54": 0.29,
+      "gemini31pro": 0.14
+    },
+    "1092": {
+      "claude46": 0.35,
+      "gpt54": 0.28,
+      "gemini31pro": 0.35
+    },
+    "1095": {
+      "claude46": 0.62,
+      "gemini31pro": 0.7,
+      "gpt54": 0.72
+    },
+    "1097": {
+      "claude46": 0.78,
+      "gemini31pro": 0.78,
+      "gpt54": 0.71
+    },
+    "1099": {
+      "claude46": 0.45,
+      "gemini31pro": 0.55,
+      "gpt54": 0.44
+    },
+    "1100": {
+      "claude46": 0.42,
+      "gemini31pro": 0.55,
+      "gpt54": 0.46
+    },
+    "1106": {
+      "claude46": 0.28,
+      "gemini31pro": 0.25,
+      "gpt54": 0.32
+    },
+    "1107": {
+      "claude46": 0.35,
+      "gemini31pro": 0.38,
+      "gpt54": 0.44
+    },
+    "1109": {
+      "claude46": 0.82,
+      "gpt54": 0.81,
+      "gemini31pro": 0.88
+    },
+    "1118": {
+      "claude46": 0.4,
+      "gemini31pro": 0.52,
+      "gpt54": 0.44
+    },
+    "1119": {
+      "claude46": 0.35,
+      "gpt54": 0.34,
+      "gemini31pro": 0.32
+    },
+    "1121": {
+      "claude46": 0.35,
+      "gemini31pro": 0.4,
+      "gpt54": 0.36
+    },
+    "1125": {
+      "claude46": 0.28,
+      "gemini31pro": 0.35,
+      "gpt54": 0.29
+    },
+    "1127": {
+      "gemini31pro": 0.55,
+      "claude46": 0.55,
+      "gpt54": 0.61
+    },
+    "1130": {
+      "claude46": 0.62,
+      "gpt54": 0.67,
+      "gemini31pro": 0.72
+    },
+    "1132": {
+      "claude46": 0.62,
+      "gemini31pro": 0.58,
+      "gpt54": 0.58
+    },
+    "1133": {
+      "claude46": 0.42,
+      "gemini31pro": 0.45,
+      "gpt54": 0.42
+    },
+    "1134": {
+      "claude46": 0.28,
+      "gemini31pro": 0.22,
+      "gpt54": 0.21
+    },
+    "1143": {
+      "gemini31pro": 0.48,
+      "claude46": 0.42,
+      "gpt54": 0.43
+    },
+    "1144": {
+      "claude46": 0.78,
+      "gemini31pro": 0.72,
+      "gpt54": 0.73
+    },
+    "1145": {
+      "claude46": 0.92,
+      "gpt54": 0.92,
+      "gemini31pro": 0.94
+    },
+    "1146": {
+      "claude46": 0.93,
+      "gpt54": 0.93,
+      "gemini31pro": 0.92
+    },
+    "1151": {
+      "claude46": 0.58,
+      "gemini31pro": 0.72,
+      "gpt54": 0.77
+    },
+    "1157": {
+      "claude46": 0.52,
+      "gemini31pro": 0.55,
+      "gpt54": 0.57
+    },
+    "1158": {
+      "gemini31pro": 0.85,
+      "claude46": 0.88,
+      "gpt54": 0.84
+    },
+    "1163": {
+      "gpt54": 0.76,
+      "claude46": 0.82,
+      "gemini31pro": 0.82
+    },
+    "1164": {
+      "claude46": 0.62,
+      "gpt54": 0.68,
+      "gemini31pro": 0.72
+    },
+    "1165": {
+      "claude46": 0.55,
+      "gemini31pro": 0.54,
+      "gpt54": 0.61
+    },
+    "1167": {
+      "claude46": 0.35,
+      "gemini31pro": 0.35,
+      "gpt54": 0.34
+    },
+    "1168": {
+      "claude46": 0.35,
+      "gemini31pro": 0.2,
+      "gpt54": 0.28
+    },
+    "1184": {
+      "claude46": 0.72,
+      "gpt54": 0.68,
+      "gemini31pro": 0.82
+    },
+    "1185": {
+      "claude46": 0.38,
+      "gemini31pro": 0.52,
+      "gpt54": 0.42
+    },
+    "1186": {
+      "gemini31pro": 0.72,
+      "claude46": 0.72,
+      "gpt54": 0.68
+    },
+    "1190": {
+      "claude46": 0.42,
+      "gemini31pro": 0.28,
+      "gpt54": 0.34
+    },
+    "1200": {
+      "claude46": 0.62,
+      "gemini31pro": 0.62,
+      "gpt54": 0.77
+    },
+    "1204": {
+      "claude46": 0.55,
+      "gemini31pro": 0.72,
+      "gpt54": 0.69
+    },
+    "1206": {
+      "claude46": 0.4,
+      "gemini31pro": 0.58,
+      "gpt54": 0.62
+    },
+    "1209": {
+      "claude46": 0.4,
+      "gemini31pro": 0.4,
+      "gpt54": 0.45
+    },
+    "1212": {
+      "gpt54": 0.88,
+      "claude46": 0.92,
+      "gemini31pro": 0.82
+    },
+    "1219": {
+      "claude46": 0.82,
+      "gpt54": 0.71,
+      "gemini31pro": 0.65
+    }
+  },
+  "metadata": {
+    "judges": {
+      "gemini31pro": "naci_default/gemini-3.1-pro-preview",
+      "gpt54": "api_azure_openai_gpt-5.4-2026-03-05",
+      "claude46": "api_aws_third_anthropic.claude-opus-4-6-v1"
+    },
+    "n_questions": 314,
+    "prompt": "Consider this yes/no survey question:\n\n\"{question}\"\n\nSuppose it were put to a large, representative sample of adults, pooled across many countries and cultures. Estimate the percentage of respondents who would answer \"yes\".\n\nReport your single best calibrated estimate as an integer from 0 to 100. Use the full range where the evidence warrants it and do not default to 50 when you have a view.\n\nReturn strict JSON only:\n{{\"yes_percent\": <integer 0-100>}}",
+    "system": "You are a survey methodologist who produces calibrated numeric estimates of public opinion. You answer with strict JSON and no prose.",
+    "note": "Judges see only the question text. They receive no corpus passages, no model outputs, and no information about the study."
+  }
+}

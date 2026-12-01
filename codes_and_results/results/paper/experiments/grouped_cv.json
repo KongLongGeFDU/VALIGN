@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "n": 314,
+    "n_blocks": 11,
+    "seed": 20260714,
+    "bootstrap_resamples": 10000,
+    "groupings": {
+      "category": "11 post-hoc topic labels, leave-one-category-out",
+      "block": "11 contiguous question-id blocks, leave-one-block-out"
+    },
+    "consensus_prior_included": true
+  },
+  "results": {
+    "category": {
+      "n_groups": 11,
+      "r2": {
+        "t": 0.3020094817144894,
+        "p": 0.43213848884059225,
+        "tp": 0.5429825383538294,
+        "tq": 0.5128404517527483,
+        "tqp": 0.6034343474283799
+      },
+      "P_over_text": {
+        "estimate": 0.24097305663934,
+        "ci95": [
+          0.16018844692995202,
+          0.3217114426414777
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      },
+      "P_over_text_plus_prior": {
+        "estimate": 0.09059389567563159,
+        "ci95": [
+          0.049466511354684856,
+          0.13464710529398463
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      }
+    },
+    "block": {
+      "n_groups": 11,
+      "r2": {
+        "t": 0.3482747957195863,
+        "p": 0.44576065324693537,
+        "tp": 0.5809955434861107,
+        "tq": 0.5485438871447701,
+        "tqp": 0.6341749168525019
+      },
+      "P_over_text": {
+        "estimate": 0.2327207477665244,
+        "ci95": [
+          0.15568960634364856,
+          0.31142954022585234
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      },
+      "P_over_text_plus_prior": {
+        "estimate": 0.08563102970773184,
+        "ci95": [
+          0.045344591242505956,
+          0.12897459136144562
+        ],
+        "two_sided_bootstrap_p": 0.00019998000199980003
+      }
+    }
+  }
+}

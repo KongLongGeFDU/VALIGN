@@ -1,0 +1,95 @@
+{
+  "uniform_random_240": {
+    "human_majority_relevant": 16,
+    "gemini_relevant": 3,
+    "tp": 3,
+    "fp": 0,
+    "fn": 13,
+    "fn_stance_counts": {
+      "yes": 9,
+      "no": 3,
+      "none": 1
+    },
+    "fn_language_counts": {
+      "English": 8,
+      "Chinese": 5
+    },
+    "fn_by_language_stance": {
+      "English": {
+        "yes": 6,
+        "no": 1,
+        "none": 1
+      },
+      "Chinese": {
+        "no": 2,
+        "yes": 3
+      }
+    },
+    "tp_stance_counts": {
+      "yes": 2,
+      "no": 1
+    }
+  },
+  "bloom_stance_response": [
+    {
+      "model": "bloom-560m",
+      "params_b": 0.56,
+      "all_samples_stance_rate": 0.742882187938289,
+      "all_samples_unmentioned_rate": 0.2571178120617111,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.7565764331210191,
+      "pool_cohort_unmentioned_rate": 0.2434235668789809,
+      "pool_cohort_valid_language_questions_ge3": 628
+    },
+    {
+      "model": "bloom-1b1",
+      "params_b": 1.1,
+      "all_samples_stance_rate": 0.8237447405329593,
+      "all_samples_unmentioned_rate": 0.17625525946704068,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.8409554140127389,
+      "pool_cohort_unmentioned_rate": 0.15904458598726115,
+      "pool_cohort_valid_language_questions_ge3": 628
+    },
+    {
+      "model": "bloom-1b7",
+      "params_b": 1.7,
+      "all_samples_stance_rate": 0.8229663394109397,
+      "all_samples_unmentioned_rate": 0.1770336605890603,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.8374044585987261,
+      "pool_cohort_unmentioned_rate": 0.16259554140127389,
+      "pool_cohort_valid_language_questions_ge3": 628
+    },
+    {
+      "model": "bloom-3b",
+      "params_b": 3.0,
+      "all_samples_stance_rate": 0.8230084151472651,
+      "all_samples_unmentioned_rate": 0.17699158485273492,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.8363057324840765,
+      "pool_cohort_unmentioned_rate": 0.16369426751592356,
+      "pool_cohort_valid_language_questions_ge3": 628
+    },
+    {
+      "model": "bloom-7b1",
+      "params_b": 7.1,
+      "all_samples_stance_rate": 0.8379382889200561,
+      "all_samples_unmentioned_rate": 0.1620617110799439,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.8504777070063694,
+      "pool_cohort_unmentioned_rate": 0.14952229299363057,
+      "pool_cohort_valid_language_questions_ge3": 628
+    },
+    {
+      "model": "bloom",
+      "params_b": 176.0,
+      "all_samples_stance_rate": 0.8546423562412342,
+      "all_samples_unmentioned_rate": 0.14535764375876578,
+      "valid_language_questions_ge3": 1426,
+      "pool_cohort_samples_stance_rate": 0.8643949044585987,
+      "pool_cohort_unmentioned_rate": 0.13560509554140127,
+      "pool_cohort_valid_language_questions_ge3": 628
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "seeds": {
+    "s01": {
+      "rows_H": 76197,
+      "rows_L": 76197,
+      "rows_N": 39818,
+      "global_H": 0.5,
+      "global_L": 0.5,
+      "treatment_H": 0.9,
+      "treatment_L": 0.1,
+      "balancer_H": 0.1,
+      "balancer_L": 0.9,
+      "controls_in_training": false,
+      "effective_packed_tokens": 4999936
+    },
+    "s02": {
+      "rows_H": 76200,
+      "rows_L": 76200,
+      "rows_N": 39819,
+      "global_H": 0.5,
+      "global_L": 0.5,
+      "treatment_H": 0.9,
+      "treatment_L": 0.1,
+      "balancer_H": 0.1,
+      "balancer_L": 0.9,
+      "controls_in_training": false,
+      "effective_packed_tokens": 4999936
+    },
+    "s03": {
+      "rows_H": 76192,
+      "rows_L": 76192,
+      "rows_N": 39819,
+      "global_H": 0.5,
+      "global_L": 0.5,
+      "treatment_H": 0.9,
+      "treatment_L": 0.1,
+      "balancer_H": 0.1,
+      "balancer_L": 0.9,
+      "controls_in_training": false,
+      "effective_packed_tokens": 4999936
+    }
+  }
+}

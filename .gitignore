@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+codes_and_results/results/logs/
