@@ -1,7 +1,9 @@
 # VALIGN
 
 Code and data for **VALIGN: A Corpus-to-Behavior Framework for Predicting
-Multilingual LLM Value Responses**.
+Multilingual LLM Value Responses** (AAAI 2027).
+
+Paper: [arXiv:2612.03227](https://arxiv.org/abs/2612.03227)
 
 VALIGN estimates, for each yes/no value question, how much of a pretraining
 corpus argues yes against no. A full-corpus lexical scan counts every matching
@@ -172,10 +174,14 @@ English but has not reviewed or approved this translation.
 
 ```bibtex
 @misc{zhang2026valign,
-  title  = {{VALIGN}: A Corpus-to-Behavior Framework for Predicting Multilingual {LLM} Value Responses},
-  author = {Zhang, Ming and Jiang, Changhao and Cao, Yifei and Shen, Yujiong and Zhao, Shunhua and
-            Wang, Yuhui and Chen, Jiayi and Huang, Yueyuan and Xiang, Zhenghao and Chai, Mingxu and
-            Pan, Maxm and Gui, Tao and Zhang, Qi and Huang, Xuanjing},
-  year   = {2026}
+  title         = {{VALIGN}: A Corpus-to-Behavior Framework for Predicting Multilingual {LLM} Value Responses},
+  author        = {Zhang, Ming and Jiang, Changhao and Cao, Yifei and Shen, Yujiong and Zhao, Shunhua and
+                   Wang, Yuhui and Chen, Jiayi and Huang, Yueyuan and Xiang, Zhenghao and Chai, Mingxu and
+                   Pan, Maxm and Gui, Tao and Zhang, Qi and Huang, Xuanjing},
+  year          = {2026},
+  eprint        = {2612.03227},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.03227}
 }
 ```
